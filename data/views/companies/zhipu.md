@@ -4,7 +4,7 @@
 
 [返回索引](../README.md) · [原始 JSON](../../companies/zhipu.json)
 
-机构／项目 ID：`zhipu` · 主赛道：01 基础模型 · 核查日期：2026-11-11
+机构／项目 ID：`zhipu` · 主赛道：01 基础模型 · 核查日期：2026-12-12
 
 **目标标记：** 第一波候选 · new_entrant（编辑归类，2026-11-11）
 
@@ -18,7 +18,7 @@
 
 **细分方向：** 通用基座模型、模型服务与智能体
 
-GLM、BigModel、智谱清言、CogAgent、CodeGeeX
+GLM 系列（代表模型 GLM-5.4）、BigModel、智谱清言、AutoClaw、CogAgent、CodeGeeX
 
 **城市记录：** 北京；招聘页另列上海、杭州、深圳、成都、吉隆坡
 
@@ -86,3 +86,5 @@ GLM、BigModel、智谱清言、CogAgent、CodeGeeX
 | s12 | [智谱 全球发售招股章程（北京智谱华章科技股份有限公司）](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf) | 港交所招股章程：列示天使轮至B6轮的首次公开发售前投资，逐轮载明认购人、代价金额与完成时间；并载公司自首次公开发售前投资收取所得款项约人民币8,364.20百万元。 | 2025-12-30 | 2026-11-11 |
 | s13 | [智谱 發售價及配發結果公告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0107/2026010701799_c.pdf) | 港交所公告：股份代号2513；全球发售37,419,500股H股，发行价每股H股116.20港元；预期H股于2026年1月8日上午九时正在联交所开始买卖。 | 2026-01-07 | 2026-11-11 |
 | s14 | [智谱官网「关于我们」](https://zhipuai.cn/zh/about) | 官网关于页：智谱（Z.AI）成立于2019年，由清华大学计算机系知识工程实验室（KEG）技术成果转化而来；页脚主体为北京智谱华章科技股份有限公司，并提供投资者关系邮箱。 | 未标明 | 2026-11-11 |
+| s15 | [Z.ai 官方研究博客｜GLM-5.4](https://z.ai/blog/glm-5.4?lang=en) | 介绍旗舰模型 GLM-5.4 及其 Loop Transformer 架构，研发方向涵盖通用编程任务。 | 2026-11-23 | 2026-12-12 |
+| s16 | [Z.ai AutoClaw 官方博客｜GLM-5.4 上线 AutoClaw](https://autoclaw.z.ai/en/blog/model/GLM-5.4) | GLM-5.4 上线 AutoClaw，支持原生视觉、1M token 上下文，并可通过 GLM Coding Plan 使用。 | 2026-12-03 | 2026-12-12 |

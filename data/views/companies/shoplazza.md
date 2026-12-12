@@ -4,7 +4,7 @@
 
 [返回索引](../README.md) · [原始 JSON](../../companies/shoplazza.json)
 
-机构／项目 ID：`shoplazza` · 主赛道：07 零售、电商与营销应用 · 核查日期：2026-10-30
+机构／项目 ID：`shoplazza` · 主赛道：07 零售、电商与营销应用 · 核查日期：2026-12-12
 
 **目标标记：** 观察候选 · unresolved（编辑归类，2026-10-31）
 
@@ -18,7 +18,7 @@
 
 **细分方向：** 跨境独立站与零售商业基础设施
 
-独立站SaaS、订单/支付/营销、POS、AI运营
+独立站建站、订单、支付、营销与 POS。AI 产品包括运营助手 Athena 和生成商品主图、模特图及营销海报的 Lazzastudio。
 
 **城市记录：** 深圳及海外
 
@@ -52,12 +52,13 @@
 | --- | --- | --- | --- | --- | --- |
 | Layer 2 招聘平台 | boss_zhipin / recruitment | [入口](https://www.zhipin.com/gongsi/3b06f8258c8d70971nd60ty0EQ~~.html) | 店匠科技 / Shoplazza | 2026-10-31 | confirmed / s05 |
 | Layer 2 招聘平台 | liepin / recruitment | [入口](https://www.liepin.com/company/9397306/) | 店匠科技 / Shoplazza | 2026-10-31 | confirmed / s06 |
+| Layer 1 官方 | careers / recruitment | [入口](https://www.shoplazza.cn/pages/join-us) | 店匠科技 / Shoplazza | 2026-12-12 | confirmed / s08；具体开放岗位以招聘页为准。 |
 
 核验的是公开入口与主体归属，不表示岗位仍开放，也不授权发送或投递。
 
 ## 核查备注
 
-原表将部分机构如云启列入，现按官方历史披露名单写。；未查到当前公开招聘投递邮箱，优先使用官方招聘入口。
+原表将部分机构如云启列入，现按官方历史披露名单写。未查到当前公开招聘投递邮箱，优先使用官方招聘入口。
 
 ## 证据与来源
 
@@ -69,3 +70,5 @@
 | s04 | [店匠官网页脚](https://www.shoplazza.cn/) | 公开客户支持邮箱 | 未标明 | 2026-10-30 |
 | s05 | [店匠科技招聘-BOSS直聘 公司页(工商信息已核对)](https://www.zhipin.com/gongsi/3b06f8258c8d70971nd60ty0EQ~~.html) | 公开企业主页主体：店匠科技；只核验入口归属，不表示具体岗位开放。 | 未标明 | 2026-10-31 |
 | s06 | [【Shoplazza招聘】-猎聘](https://www.liepin.com/company/9397306/) | 公开企业主页主体：Shoplazza；只核验入口归属，不表示具体岗位开放。 | 未标明 | 2026-10-31 |
+| s07 | [店匠官网｜AI 电商产品](https://www.shoplazza.cn/) | AI 建站、运营助手 Athena 与电商生图产品 Lazzastudio 的功能。 | 未标明 | 2026-12-12 |
+| s08 | [店匠招聘｜加入我们](https://www.shoplazza.cn/pages/join-us) | 社会招聘和校园招聘入口。 | 未标明 | 2026-12-12 |

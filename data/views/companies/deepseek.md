@@ -4,7 +4,7 @@
 
 [返回索引](../README.md) · [原始 JSON](../../companies/deepseek.json)
 
-机构／项目 ID：`deepseek` · 主赛道：01 基础模型 · 核查日期：2026-11-12
+机构／项目 ID：`deepseek` · 主赛道：01 基础模型 · 核查日期：2026-12-12
 
 **目标标记：** 第一波候选 · new_entrant（编辑归类，2026-10-31）
 
@@ -18,7 +18,7 @@
 
 **细分方向：** 通用与推理基础模型、开源模型与API
 
-DeepSeek模型、聊天应用、开发者API
+DeepSeek-V4.1-Flash、DeepSeek-V4-Pro、DeepSeek 聊天网页及 App、开发者模型与应用 API
 
 **城市记录：** 杭州；岗位城市以招聘官网为准
 
@@ -81,3 +81,5 @@ DeepSeek模型、聊天应用、开发者API
 | s08 | [新浪财经转载：DeepSeek创始人梁文锋的独家采访（暗涌2024年7月）](https://www.sohu.com/a/857400339_122014422) | 梁文锋为DeepSeek创始人；受访谈模型架构、开源策略与团队组织。 | 2025-02-10 | 2026-11-11 |
 | s09 | [暗涌Waves/Founder Park 采访转载：DeepSeek创始人专访](https://www.sohu.com/a/853953863_121124362) | 转载暗涌对梁文锋的采访，明确其为DeepSeek创始人，并述其“只做研究、坚持开源”的表述。 | 2025-01-28 | 2026-11-11 |
 | s10 | [投资界｜DeepSeek B轮详情](https://vc.pedaily.cn/invest/447445.html) | 2026-10-30 B 轮 1055 亿元，投资方含 CPE源峰、博裕资本、中芯聚源 | 未标明 | 2026-11-12 |
+| s11 | [DeepSeek 官方 API 文档｜变更日志](https://api-docs.deepseek.com/updates/) | 2026-11-13 开放联网搜索、文件输入和网址读取等应用 API，另提供独立的搜索、网页抓取、OCR、语音识别及语音合成接口。2026-10-17 的记录注明网页、App 与 Flash API 升级至 DeepSeek-V4.1-Flash-1017。 | 未标明 | 2026-12-12 |
+| s12 | [DeepSeek 官方 API 文档｜模型与定价](https://api-docs.deepseek.com/quick_start/pricing/) | API 列出 DeepSeek-V4.1-Flash-1017 与 DeepSeek-V4-Pro-0813，均支持 1M token 上下文，其中 Flash 支持视觉输入。 | 未标明 | 2026-12-12 |

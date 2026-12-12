@@ -4,7 +4,7 @@
 
 [返回索引](../README.md) · [原始 JSON](../../companies/dify.json)
 
-机构／项目 ID：`dify` · 主赛道：03 开发平台与编程工具 · 核查日期：2026-11-11
+机构／项目 ID：`dify` · 主赛道：03 开发平台与编程工具 · 核查日期：2026-12-12
 
 **目标标记：** 第一波候选 · new_entrant（编辑归类，2026-10-31）
 
@@ -18,7 +18,7 @@
 
 **细分方向：** 开源LLM应用开发与Agent编排平台
 
-Dify Workflow、Agent、RAG、模型管理、企业版
+Dify Workflow、Chatflow、Agent、RAG、模型管理与企业版。社区版 1.21.0 支持通过 MCP 调用 Dify 应用，并可选择启用外部 A2A Agent 编排。
 
 **城市记录：** Menlo Park总部、东京、苏州、上海；部分岗位远程
 
@@ -80,3 +80,4 @@ Dify Workflow、Agent、RAG、模型管理、企业版
 | s07 | [GitHub API：用户 goocarlos](https://api.github.com/users/goocarlos) | API 返回 type=User、name=Luyu Zhang、company=@langgenius。 | 未标明 | 2026-11-11 |
 | s08 | [GitHub 账号 goocarlos](https://github.com/goocarlos) | 个人账号主页，与个人主页 luyu.us 链接的 GitHub 账号一致。 | 未标明 | 2026-11-11 |
 | s09 | [LinkedIn：John Wang（Dify 联合创始人）](https://cn.linkedin.com/in/john-wang-takatost) | 档案自述为 Dify.AI Co-founder / Chief Engineer。 | 未标明 | 2026-11-11 |
+| s10 | [Dify 社区版 1.21.0 发布说明](https://github.com/langgenius/dify/releases/tag/1.21.0) | MCP 客户端可调用 Workflow、Chatflow 和 Agent，部署可选择启用外部 A2A Agent 编排 | 2026-12-11 | 2026-12-12 |

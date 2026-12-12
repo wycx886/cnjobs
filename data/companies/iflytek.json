@@ -69,11 +69,29 @@
         "s04"
       ],
       "notes": "待核实：页面观察主体为“科大讯飞”；不能作为“科大讯飞苏州研究院”本地团队、法人或岗位归属已确认的证据。"
+    },
+    {
+      "id": "ch-careers-iflytek",
+      "layer": "official",
+      "platform": "careers",
+      "url": "https://iflytekresearch.iflytek.com/career",
+      "purpose": "recruitment",
+      "owner": {
+        "scope": "organization",
+        "name": "科大讯飞",
+        "role": null
+      },
+      "verification_status": "confirmed",
+      "checked_at": "2026-12-12",
+      "source_ids": [
+        "s07"
+      ],
+      "notes": "讯飞研究院的校招和社招入口，不代表苏州研究院有开放岗位。"
     }
   ],
   "contacts": {
     "website": null,
-    "careers_url": null,
+    "careers_url": "https://iflytekresearch.iflytek.com/career",
     "recruitment_email": null,
     "other_email": null,
     "other_email_purpose": null
@@ -133,6 +151,15 @@
       "published_date": "2019-05-15",
       "checked_at": "2026-11-03",
       "supports": "科大讯飞苏州研究院在苏州工业园区人工智能产业园开业，科大讯飞苏州科技有限公司自2018年2月成立，下设苏州研究院和双创中心。"
+    },
+    {
+      "id": "s07",
+      "scope": "channel",
+      "title": "讯飞研究院｜加入我们",
+      "url": "https://iflytekresearch.iflytek.com/career",
+      "supports": "讯飞研究院的校招和社招入口，不代表苏州研究院有开放岗位。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "notes": "历史公开机构候选批次导入；渠道与人物核验状态以各自结构化条目为准。 主体边界：2019年报道记载苏州科技有限公司下设苏州研究院；研究院不等同集团上市主体，当前架构待核实。 集团／品牌入口仅供关联寻源，不计为本地区单元已确认渠道。 原采集关联名称（不再作为同一主体别名匹配）：iFLYTEK Suzhou R&D、iFLYTEK Suzhou、科大讯飞。 原 contacts.website 入口 https://www.iflytek.com 保留为关联／历史线索，未确认属于本研究单元。 本次仅将原地区条目 iflytek-suzhou 规范为公司主体，原地区组织边界、线索与核查日期保留于 regional_notes；不因此确认集团与当地法人的同一性，不提升 partial 渠道，不新增集团业务事实。",

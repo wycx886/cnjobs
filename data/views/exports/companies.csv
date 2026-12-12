@@ -1,5 +1,5 @@
 id,name,category_id,category,focus,products,comparison,peers,investment,investment_status,locations,website,careers_url,recruitment_email,other_email,other_email_purpose,notes,checked_at,sources
-01-ai,零一万物 01.AI,01,基础模型,产业模型与企业决策AI,Yi模型、老板AI、投资官AI、销冠AI,分析：从通用基座转向企业决策场景与FDE共创；区别于Dify提供通用可视化编排底座，偏应用交付与业务结果。,Dify；澜舟科技；智谱,创新工场孵化（2023-05成立），阿里云有历史投资；2025年与阿里云建立产业大模型联合实验室，合作不等于被收购。结构化轮次按36氪项目库记录填写：天使轮、A轮、战略融资，其中A轮投资方未具名；2026-10战略融资据科创板日报为杭州市、临平区两级国资，未披露具体出资平台；金额为报道口径。,partial,北京、上海（原表；当前具体岗位待招聘页核对）,https://www.lingyiwanwu.com/,https://www.lingyiwanwu.com/careers.html,,,,原表careers.html入口本次读取失败，暂保留历史链接并标待确认；未查到可核验公开投递邮箱，勿凭命名规则猜测。,2026-11-12,"https://www.lingyiwanwu.com/yi
+01-ai,零一万物 01.AI,01,基础模型,面向企业决策与产业智能体的全栈解决方案，覆盖行业及主权大模型训练与部署。,Yi 系列模型、万智企业大模型平台与万策企业 AI 决策中枢。万策于 2026 年 7 月发布，面向经营管理、投资和销售推出老板 AI、投资官 AI、销冠 AI。,分析：从通用基座转向企业决策场景与FDE共创；区别于Dify提供通用可视化编排底座，偏应用交付与业务结果。,Dify；澜舟科技；智谱,创新工场孵化（2023-05成立），阿里云有历史投资；2025年与阿里云建立产业大模型联合实验室，合作不等于被收购。结构化轮次按36氪项目库记录填写：天使轮、A轮、战略融资，其中A轮投资方未具名；2026-10战略融资据科创板日报为杭州市、临平区两级国资，未披露具体出资平台；金额为报道口径。,partial,北京、上海（原表；当前具体岗位待招聘页核对）,https://www.lingyiwanwu.com/,https://www.lingyiwanwu.com/careers.html,,,,原表careers.html入口本次读取失败，暂保留历史链接并标待确认；未查到可核验公开投递邮箱，勿凭命名规则猜测。,2026-12-12,"https://www.lingyiwanwu.com/yi
 https://pitchhub.36kr.com/project/2506385361198722
 https://36kr.com/p/3115390169927685
 https://www.zhipin.com/gongsi/6604fa28d0b480c11X1y09-6FFc~.html
@@ -7,7 +7,9 @@ https://www.liepin.com/company/13948001/
 https://www.lingyiwanwu.com/about.html
 https://m.36kr.com/p/3526684698713219
 https://x.com/kaifulee
-https://news.qq.com/rain/a/20261102A0A8Z100"
+https://news.qq.com/rain/a/20261102A0A8Z100
+https://www.01.ai/Yi
+https://www.lingyiwanwu.com/en/about.html"
 360-zhinao,360 智脑 / 三六零,01,基础模型,三六零自研大模型与 AI 助手产品，覆盖生成创作、阅读理解、多轮对话、推理、代码与多模态,360 智脑 App：官方应用页列出生成与创作、阅读理解、多轮对话、逻辑与推理、代码能力、知识问答、多语种互译、多模态文生图、文本改写、文本分类十大能力；官网另有 AI 搜索、浏览器、智绘、数字员工等产品入口。,分析：以搜索语料和安全能力为背景的通用助手，与独立模型创业公司路径不同；本条不采用应用页「核心技术领跑业界」等营销表述作排名。,文心 / 百度；豆包 / 字节跳动,三六零内部大模型产品线，未见独立主体股权融资披露；不适用独立机构融资核验。,not_applicable,,https://ai.360.com/,https://hr.360.cn/,,,,只研究 360 智脑具名大模型与助手产品，不重复建三六零集团档案，也不把 360AI 搜索、家庭大脑等其他产品并入本条。App Store 应用页确认产品、开发者与 2023-07-21 首发；ai.360.com 本次为 JS 应用，仅确认品牌入口。,2026-11-13,"https://apps.apple.com/cn/app/360%E6%99%BA%E8%84%91-%E4%BD%A0%E7%9A%84ai%E6%99%BA%E5%9B%8A%E5%9B%A2/id6450328586
 https://ai.360.com/"
 alibaba,阿里巴巴集团 Alibaba,01,基础模型,电商与云计算等综合互联网集团；AI 切面以通义千问／阿里云百炼等模型与云侧服务为主,淘宝天猫等电商、阿里云、通义千问／百炼模型服务、钉钉等,分析：与腾讯、字节同属综合母平台；公开 AI 证据偏云侧千问／百炼 MaaS。蚂蚁集团另建档案，不因生态联系合并法人。,腾讯；字节跳动；京东,港交所／纽交所上市集团（阿里巴巴集团控股）；股权与财报以投资者关系披露为准。,confirmed_disclosure,杭州；岗位城市以招聘官网为准；上海徐汇滨江（s11 为2024年总部启用报道）；其他办公点与团队现址待核实,https://www.alibabagroup.com/,https://talent.alibaba.com/,,,,category_id=01 取千问／百炼基础模型与云模型服务切面；零售主业另属电商。蚂蚁集团见 ant-group。talent.alibaba.com 为公开检索确认的集团招聘入口（页面为强前端应用）。 地区资料已由 alibaba-shanghai 归入本公司 regional_notes；不另计公司，不改变原业务核查日或渠道归属判断。,2026-11-02,"https://www.alibabagroup.com/
@@ -32,14 +34,19 @@ https://developer.ant-ling.com/zh-CN/docs
 https://www.antgroup.com/en/news-media/press-releases/1759982400000
 https://www.ant-ling.com/zh/
 https://www.ccf.org.cn/Media_list/cncc/2025-11-07/852833.shtml"
-baichuan,百川智能 Baichuan,01,基础模型,医疗增强模型与AI家庭医生,百小医、Baichuan-M3、模型API,分析：与通用助手公司相比，当前官网明确聚焦就医准备、医嘱解读和家庭健康管理。,智谱；月之暗面；面壁智能,2024-07-25公司向第一财经确认完成A轮，总融资金额50亿元人民币，并将以200亿估值开启B轮；A轮投资方包括阿里、小米、腾讯、亚投资本、中金，以及北京市人工智能产业投资基金、上海人工智能产业投资基金、深创投。更早轮次本轮未取得官方披露，未结构化。,confirmed_disclosure,北京,https://www.baichuan-ai.com/,https://careers.baichuan-inc.com/,,bd@baichuan-inc.com,商务联系（非招聘；公开档案所列）,未查到可核验的公开招聘投递邮箱；优先使用招聘入口。,2026-11-11,"https://www.baichuan-ai.com/
+baichuan,百川智能 Baichuan,01,基础模型,医疗增强模型与AI家庭医生,百小医、医疗增强模型 Baichuan-M3、M3 Plus、M4 及模型 API。M4 面向连续医疗服务，36 氪于 2026 年 11 月报道其接入山东省医疗健康人工智能服务平台。,分析：与通用助手公司相比，当前官网明确聚焦就医准备、医嘱解读和家庭健康管理。,智谱；月之暗面；面壁智能,2024-07-25公司向第一财经确认完成A轮，总融资金额50亿元人民币，并将以200亿估值开启B轮；A轮投资方包括阿里、小米、腾讯、亚投资本、中金，以及北京市人工智能产业投资基金、上海人工智能产业投资基金、深创投。更早轮次本轮未取得官方披露，未结构化。,confirmed_disclosure,北京,https://www.baichuan-ai.com/,https://careers.baichuan-inc.com/,,bd@baichuan-inc.com,商务联系（非招聘；公开档案所列）,未查到可核验的公开招聘投递邮箱；优先使用招聘入口。,2026-12-12,"https://www.baichuan-ai.com/
 https://careers.baichuan-inc.com/
 https://www.yicai.com/news/102205877.html
 https://www.crunchbase.com/organization/baichuan-intelligence
 https://www.zhipin.com/gongsi/8d42a94fe13be56c03N43t-7GVU~.html
 https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%B0%8F%E5%B7%9D
-https://careers.baichuan-inc.com/"
-baidu,百度 Baidu,01,基础模型,搜索与智能云等互联网集团；AI 切面以文心／ERNIE 与千帆大模型平台为主,百度搜索、百度智能云、文心大模型、千帆平台等,分析：与阿里云、腾讯云同在云＋模型赛道公开产品；文心／千帆是其对外具名旗舰，区别于华为昇腾偏算力基础设施叙事。,阿里巴巴集团；腾讯；华为,纳斯达克／港交所上市；股权与财报以投资者关系披露为准。,confirmed_disclosure,北京；岗位城市以招聘官网为准；上海浦东张江（s10 历史研发中心资料）；当前办公点／团队待核实,https://home.baidu.com/,https://talent.baidu.com/,,,,BOSS 直聘仍未写入：公开搜索至少出现 ab9fdc6f043679990HY~（标题「百度招聘」，职位量很大）与 1fcce9a1d32b4fa61Xd40t28EVM~（亦标「百度」）两套 gongsi 路径，集团级主页未能在无浏览器条件下唯一定位；猎聘采用 Baidu 主页 884492（另有百度网讯 1384197 等实体页，不重复写入）。 地区资料已由 baidu-shanghai 归入本公司 regional_notes；不另计公司，不改变原业务核查日或渠道归属判断。,2026-11-02,"https://home.baidu.com/
+https://careers.baichuan-inc.com/
+https://arxiv.org/abs/2606.08982
+https://www.36kr.com/newsflashes/4092199518667529
+https://platform.baichuan-ai.com/prices"
+baidu,百度 Baidu,01,基础模型,搜索与智能云等互联网集团；AI 切面以文心／ERNIE 与千帆大模型平台为主,百度搜索、百度智能云、文心大模型、千帆 MaaS 平台、萝卜快跑等。百度于 2026 年 11 月公布 ERNIE 5.5 Flash Preview，并在百度世界大会介绍连接模型服务商与客户的 Token Exchange。,分析：与阿里云、腾讯云同在云＋模型赛道公开产品；文心／千帆是其对外具名旗舰，区别于华为昇腾偏算力基础设施叙事。,阿里巴巴集团；腾讯；华为,纳斯达克／港交所上市；股权与财报以投资者关系披露为准。,confirmed_disclosure,北京；岗位城市以招聘官网为准；上海浦东张江（s10 历史研发中心资料）；当前办公点／团队待核实,https://home.baidu.com/,https://talent.baidu.com/,,,,"BOSS 直聘仍未写入：公开搜索至少出现 ab9fdc6f043679990HY~（标题「百度招聘」，职位量很大）与 1fcce9a1d32b4fa61Xd40t28EVM~（亦标「百度」）两套 gongsi 路径，集团级主页未能在无浏览器条件下唯一定位；猎聘采用 Baidu 主页 884492（另有百度网讯 1384197 等实体页，不重复写入）。 地区资料已由 baidu-shanghai 归入本公司 regional_notes；不另计公司，不改变原业务核查日或渠道归属判断。
+
+2026 年第三季度公告披露，百度 AI 云基础设施（AI Cloud Infra）收入为人民币 82 亿元，同比增长 94%；千帆 MaaS 外部客户 token 用量对应的收入同比增长 1,159%。以上为公司未经审计的内部管理口径（s12）。",2026-12-12,"https://home.baidu.com/
 https://talent.baidu.com/
 https://cloud.baidu.com/product/model.html
 https://www.liepin.com/company/884492/
@@ -49,7 +56,8 @@ https://talent.baidu.com/
 https://www.liepin.com/company/884492/
 https://www.zhipin.com/gongsi/ab9fdc6f043679990HY~.html
 https://zh.wikipedia.org/zh-hans/%E7%99%BE%E5%BA%A6
-https://www.zhipin.com/gongsi/ab9fdc6f043679990HY~.html"
+https://www.zhipin.com/gongsi/ab9fdc6f043679990HY~.html
+https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results"
 benzhi,本智激活,01,基础模型,端侧原生 AI 大模型全栈软硬件,端侧大模型、个人 AI 大脑,分析：聚焦端侧原生大模型与全栈软硬件，团队来自上海交大 IPADS；与云端通用模型公司形成端侧差异。,MiniMax；智谱 Z.ai,2025-07-24 种子轮数千万人民币，云启资本领投，BV 百度风投、光源 L2F 创业者基金跟投。,confirmed_disclosure,上海（孵化自上海交通大学 IPADS）,https://www.tiiny.ai/,,,,未见公开官网／招聘页,创始人兼 CEO 糜泽羽，上海交通大学副教授、博导；团队核心成员来自上海交大 IPADS。,2026-11-12,"https://www.pedaily.cn/first/129328.shtml
 https://www.tiiny.ai/"
 bilibili-index,Index 模型 / 哔哩哔哩,01,基础模型,哔哩哔哩自研的轻量级多语言基础模型系列，覆盖对话、角色扮演与长上下文,Index-1.9B 系列：Base、Pure、Chat、Character（RAG 角色扮演）、32K 长上下文版本；官方仓库提供 Hugging Face、ModelScope、Gradio 演示与微调说明，模型权重可免费商用。,分析：以 1.9B 轻量模型和社区语料形成的角色扮演能力为特点；本条只记录公开模型与许可，不采用 README 中的评测排名作市场结论。,Qwen / 阿里巴巴；MiniCPM / 面壁智能,哔哩哔哩内部模型项目，未见独立主体股权融资披露；不适用独立机构融资核验。,not_applicable,,https://github.com/bilibili/Index-1.9B,,,,,只研究 Index 具名模型项目，不重复建哔哩哔哩集团档案。README 未披露团队负责人和准确首发日期；模型清单与「由哔哩哔哩自主研发」表述来自官方仓库。,2026-11-13,https://raw.githubusercontent.com/bilibili/Index-1.9B/main/README.md
@@ -70,7 +78,7 @@ damo-academy,达摩院 / 阿里巴巴,01,基础模型,基础科学与应用技�
 https://www.chinanews.com/business/2017/10-11/8349851.shtml
 https://damo.alibaba.com/
 https://finance.sina.com.cn/roll/2026-10-15/doc-inivhyaq1414229.shtml"
-deepseek,深度求索 DeepSeek,01,基础模型,通用与推理基础模型、开源模型与API,DeepSeek模型、聊天应用、开发者API,分析：与应用聚合型Agent公司不同，自研和开放模型权重；初创资金来自幻方背景，不能视作普通VC孵化。,智谱；月之暗面；MiniMax,幻方/梁文锋创办并支持；路透2026年10月22日报道称约1000亿元新融资接近完成，参与者包括兆易创新、美团、吉利等，消息源为知情人士，并非公司公告。投资界融资事件页另记2026-10-30 B轮1055亿元人民币，投资方含CPE源峰、博裕资本、中芯聚源、腾讯投资、宁德时代、国家人工智能产业投资基金。,partial,杭州；岗位城市以招聘官网为准,https://www.deepseek.com/,https://talent.deepseek.com/,,api-service@deepseek.com,API服务咨询（非招聘）,融资是媒体引述知情人士，不能写成公司已官宣；原表国家基金/腾讯等名单及CFO说法未逐项确认。API邮箱非招聘，来自公开产品服务资料；本次未写入结构化融资轮次：路透2026-10-22报道的约1000亿元融资为知情人士消息、非公司公告，不符合写入条件。,2026-11-12,"https://apnews.com/article/0673d5c39d90108189cc31b88d85b9f8
+deepseek,深度求索 DeepSeek,01,基础模型,通用与推理基础模型、开源模型与API,DeepSeek-V4.1-Flash、DeepSeek-V4-Pro、DeepSeek 聊天网页及 App、开发者模型与应用 API,分析：与应用聚合型Agent公司不同，自研和开放模型权重；初创资金来自幻方背景，不能视作普通VC孵化。,智谱；月之暗面；MiniMax,幻方/梁文锋创办并支持；路透2026年10月22日报道称约1000亿元新融资接近完成，参与者包括兆易创新、美团、吉利等，消息源为知情人士，并非公司公告。投资界融资事件页另记2026-10-30 B轮1055亿元人民币，投资方含CPE源峰、博裕资本、中芯聚源、腾讯投资、宁德时代、国家人工智能产业投资基金。,partial,杭州；岗位城市以招聘官网为准,https://www.deepseek.com/,https://talent.deepseek.com/,,api-service@deepseek.com,API服务咨询（非招聘）,融资是媒体引述知情人士，不能写成公司已官宣；原表国家基金/腾讯等名单及CFO说法未逐项确认。API邮箱非招聘，来自公开产品服务资料；本次未写入结构化融资轮次：路透2026-10-22报道的约1000亿元融资为知情人士消息、非公司公告，不符合写入条件。,2026-12-12,"https://apnews.com/article/0673d5c39d90108189cc31b88d85b9f8
 https://uk.marketscreener.com/news/deepseek-raises-15-billion-in-challenge-to-leading-us-labs-bloomberg-news-reports-ce785cd9df8afe20
 https://talent.deepseek.com/
 https://api-docs.deepseek.com/
@@ -79,7 +87,9 @@ https://www.zhipin.com/gongsi/ffd531b0cbd4133f1XN92Nm0EFU~.html
 https://www.liepin.com/company/21147967/
 https://www.sohu.com/a/857400339_122014422
 https://www.sohu.com/a/853953863_121124362
-https://vc.pedaily.cn/invest/447445.html"
+https://vc.pedaily.cn/invest/447445.html
+https://api-docs.deepseek.com/updates/
+https://api-docs.deepseek.com/quick_start/pricing/"
 diffusion,扩散智能（DiffuSpace）,01,基础模型,扩散语言模型（dLLM）研发,扩散语言模型训练与推理；计划开源新一代更大参数模型,分析：选择与主流自回归模型不同的扩散语言模型路线，公开称可并行解码与全局迭代；公司成立时间短，产品与商业化尚待验证。,智谱 Z.ai；月之暗面；MiniMax,2026-10-09 宣布连续完成两轮融资，总金额数亿元；经纬创投、顺为资本、君联资本联合领投，中科创星、华为哈勃、地平线等跟投。,confirmed_disclosure,深圳,https://diffuspace.ai/,,,,未见公开官网／招聘页,2026 年 5 月由香港大学 NLP 实验室联合主管孔令鹏教授与在读博士龚珊三、叶佳成等在深圳联合创立。,2026-11-12,"https://www.163.com/dy/article/L8QJM36C0519QIKK.html
 https://diffuspace.ai/"
 guangnian-zhiwai,光年之外 Guangnian Zhiwai,01,基础模型,AI 大模型创业项目，公开产品与模型信息披露有限,媒体披露为AI大模型创业项目；本轮未找到公司官网、产品页或模型发布页，具体产品名称与上线时间留空。,分析：光年之外由美团联合创始人王慧文在退休后创办，2023年被美团收购并全资持有；本条记录其创业与并入美团的沿革，不把它当作当前独立创业公司。,月之暗面 Moonshot AI；百川智能 Baichuan,2023年6月媒体报道美团宣布约20.65亿元收购光年之外100%权益；2023年8月王慧文退出股东，2025年12月报道称公司由美团旗下天津三快科技有限公司全资持股。本轮未取得美团官方公告原文或独立融资轮次，金额为媒体转述。,partial,北京（报道中的公司注册名称为北京光年之外科技有限公司）。,,,,,,本条是前美团联合创始人创办、后被美团全资收购的 AI 项目档案，不修改美团集团档案。公开信息以媒体转述和工商信息报道为主：本轮未找到官网、产品页、招聘入口、独立融资轮次或官方收购公告原文；contacts 为空，相关字段留空。媒体对成立年份存在矛盾表述（另有报道写作2018年），本条采用2023年“成立4个多月”的同期报道口径并注明未核注册日期。,2026-11-13,"https://finance.sina.com.cn/7x24/2023-06-25/doc-imyyphhh4754663.shtml
@@ -136,7 +146,7 @@ metacircle,元环智能（MetaCircle）,01,基础模型,元模型（meta-model�
 https://meta-circle.com/"
 mimo,MiMo / 小米,01,基础模型,小米通用智能基座模型家族，覆盖语言、多模态、语音与编程 Agent,MiMo 官网当前展示 Xiaomi MiMo-V2.6-Series、MiMo-V2.5-TTS Series、MiMo Code 与 MiMo 桌面版，并提供 Web 体验与 API 接入；论文与博客列出 MiMo-V2.6、MiMo-V2-Flash、MiMo-Audio、MiMo-VL 等模型报告。页面同时列出算法研究员（预训练／后训练）、AI Infra、音频语音、多模态、数据等招聘方向。,分析：MiMo 以“小米通用智能基座”定位，同时提供模型、编程 Agent 与语音系列；本条只记录官网公开模型和招聘方向，不作模型能力排名。,混元 / 腾讯；文心 / 百度；盘古 / 华为,MiMo 为小米集团官方模型团队与产品线，官网未披露独立法人或独立融资；不适用独立主体股权融资字段，不表示没有集团内部研发投入。,not_applicable,,https://mimo.xiaomi.com/zh/,https://mimo.xiaomi.com/zh/#joinUs,,mimo@xiaomi.com,MiMo 官网公开联系邮箱（页面提示“有任何问题咨询，请通过邮箱联系我们”）,本条是小米集团 AI 业务单元档案，不重复建集团档案。MiMo 官网署名为“小米MiMo团队”，页脚版权为 Xiaomi，支持内部团队与集团归属判断；页面未公开具名负责人、团队人数和用户量，相关字段留空。招聘入口是官网同一页面的“加入我们”锚点，页面列出具体岗位方向，但不表示岗位当前仍开放。,2026-11-13,"https://mimo.xiaomi.com/zh/
 https://mimo.xiaomi.com/zh/#joinUs"
-minimax,MiniMax,01,基础模型,多模态基础模型与全球消费应用,MiniMax 模型/API、海螺AI、Talkie/星野,分析：同时做底层模型、音视频生成和消费产品；与面壁的端侧小模型路线、百川的医疗聚焦不同。,智谱；月之暗面；百川智能,2024-12-28 B+ 轮 1.23 亿美元，中金资本、视觉中国、上海国资母基金、基石资本参与；2025-12-31 基石投资轮 3.5 亿美元，博裕资本、阿里巴巴、阿布扎比投资局、IDG资本参与；2026-01-09 在港交所主板上市（00100.HK，MINIMAX-W），發售價 165.00 港元。招股书相关报道列阿里、米哈游、IDG、腾讯等历史投资方，属部分投资背景，不等于完整当前股东表。,confirmed_disclosure,上海、北京,https://www.minimax.io/,https://www.minimax.io/careers,,ir@minimax.io,投资者关系邮箱（非招聘）,未查到可核验的公开招聘投递邮箱；优先使用招聘入口。,2026-11-12,"https://www.minimax.io/careers
+minimax,MiniMax,01,基础模型,多模态基础模型与全球消费应用,MiniMax M4、H3-Image、MiniMax Code 与开发者 API、海螺 AI、Talkie/星野,分析：同时做底层模型、音视频生成和消费产品；与面壁的端侧小模型路线、百川的医疗聚焦不同。,智谱；月之暗面；百川智能,2024-12-28 B+ 轮 1.23 亿美元，中金资本、视觉中国、上海国资母基金、基石资本参与；2025-12-31 基石投资轮 3.5 亿美元，博裕资本、阿里巴巴、阿布扎比投资局、IDG资本参与；2026-01-09 在港交所主板上市（00100.HK，MINIMAX-W），發售價 165.00 港元。招股书相关报道列阿里、米哈游、IDG、腾讯等历史投资方，属部分投资背景，不等于完整当前股东表。,confirmed_disclosure,上海、北京,https://www.minimax.io/,https://www.minimax.io/careers,,ir@minimax.io,投资者关系邮箱（非招聘）,未查到可核验的公开招聘投递邮箱；优先使用招聘入口。,2026-12-12,"https://www.minimax.io/careers
 https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042202119_c.pdf
 https://www2.yicaiglobal.com/news/chinese-ai-startup-minimaxs-stock-pops-in-hong-kong-trading-debut
 https://ir.minimax.cn/corporate-information/management
@@ -144,7 +154,9 @@ https://ir.minimax.cn/en/corporate-information/management
 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0108/2026010801343_c.pdf
 https://ir.minimax.cn/
 https://vc.pedaily.cn/invest/442446.html
-https://vc.pedaily.cn/invest/405386.html"
+https://vc.pedaily.cn/invest/405386.html
+https://www.minimax.io/blog/m4
+https://www.minimax.io/blog/minimax-h3-image"
 modelbest,面壁智能 ModelBest,01,基础模型,高效端侧模型与多模态,MiniCPM、MiniCPM-V、MiniCPM-o、ChatDev,分析：聚焦有限内存和设备算力下的模型效率，区别于主要依赖云端大模型API的通用模型公司。,智谱；阶跃星辰；DeepSeek,36氪项目库列 2024-12 A+ 至 2026-04 D+ 五轮均为「数亿人民币」，投资方含龙芯创投、京国瑞、中国电信投资、中信金石、深创投、汇川产投等；更早的种子／天使轮与 2026-07 新一轮未逐项核到，不补造。,partial,北京、上海,https://www.modelbest.cn/en/,https://modelbest.jobs.feishu.cn/career,career@modelbest.cn,,,招聘邮箱来自高校公开招聘资料；飞书入口由公开招聘索引确认，具体开放岗位需看实时页面。,2026-11-11,"https://www.modelbest.cn/en/
 https://ccs.cuc.edu.cn/2025/0918/c5547a260190/page.htm
 https://pitchhub.36kr.com/project/2214864842159235
@@ -156,7 +168,7 @@ https://www.sohu.com/a/943788678_439726
 https://zhuanlan.zhihu.com/p/696698347
 https://www.infoq.cn/article/Qc2Wfg8X8No3R7QpQlR7
 https://nlp.csai.tsinghua.edu.cn/~lzy/"
-moonshot,月之暗面 Kimi,01,基础模型,通用模型、个人助手与代码Agent,Kimi、Kimi Code、模型API,分析：将自研模型与Kimi用户产品、代码Agent衔接；与Dify开放编排平台不同，直接提供模型与终端体验。,智谱；MiniMax；Dify,36氪项目库列 2024-08 B 轮（超 3 亿美元）至 2026-06 D+ 轮，投资方含阿里、腾讯、高榕、五源、IDG、美团龙珠、中国移动等；更早的 2023 首轮与 2024 年初融资未逐项写入，非完整股东名单。,partial,北京、上海,https://www.moonshot.cn/,https://careers.kimi.com/,,growth@moonshot.cn,官网一般联系/增长邮箱（未明确招聘）,未查到可核验的公开招聘投递邮箱；优先使用招聘入口。,2026-11-11,"https://www.moonshot.cn/about
+moonshot,月之暗面 Kimi,01,基础模型,通用模型、个人助手与代码Agent,Kimi、Kimi Work、Kimi Code、Kimi API，代表模型 Kimi K3.1 Pro 及其 Highspeed 版,分析：将自研模型与Kimi用户产品、代码Agent衔接；与Dify开放编排平台不同，直接提供模型与终端体验。,智谱；MiniMax；Dify,36氪项目库列 2024-08 B 轮（超 3 亿美元）至 2026-06 D+ 轮，投资方含阿里、腾讯、高榕、五源、IDG、美团龙珠、中国移动等；更早的 2023 首轮与 2024 年初融资未逐项写入，非完整股东名单。,partial,北京、上海,https://www.moonshot.cn/,https://careers.kimi.com/,,growth@moonshot.cn,官网一般联系/增长邮箱（未明确招聘）,未查到可核验的公开招聘投递邮箱；优先使用招聘入口。,2026-12-12,"https://www.moonshot.cn/about
 https://careers.kimi.com/about-us
 https://www.nbd.com.cn/articles/2024-02-19/3247754.html
 https://github.com/MoonshotAI/kimi-code/issues/2628
@@ -166,7 +178,9 @@ https://github.com/kimiyoung
 https://api.github.com/users/kimiyoung
 https://zh.wikipedia.org/wiki/%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2_(%E5%85%AC%E5%8F%B8)
 https://en.wikipedia.org/wiki/Moonshot_AI
-https://pitchhub.36kr.com/project/2298265962431748"
+https://pitchhub.36kr.com/project/2298265962431748
+https://www.kimi.com/en/blog/kimi-k3-1-pro
+https://www.kimi.com/code/docs/en/kimi-code/whats-new.html"
 naive-ai,Naive.ai,01,基础模型,Agentic AI 与持续学习、开源模型后训练,开源模型后训练技术与 Agentic AI 模型；具体产品尚未公开,分析：Naive.ai 聚焦模型后训练与持续学习，定位接近基础模型层的新型研发公司，与月之暗面、MiniMax 等通用模型公司相比更强调后训练与开源权重；公司成立时间很短，产品与商业化仍待验证。,月之暗面；MiniMax；面壁智能,2026-06-15 天使轮披露 1 亿美元，博裕资本参与；同轮另有腾讯投资、华控基金、万物资本、SEE Fund 无限基金。公司页另记 Pre-A 轮 1.8 亿美元、Pre-A+ 轮 1.2 亿美元。,partial,北京海淀,https://naive.ai/,,,,未见公开官网／招聘页,工商主体为北京智衍慧生科技有限公司，公司页记成立时间 2026-01-29、注册地北京海淀；官网未在公司页列出。公司成立不足一年、产品未公开，投资与估值信息主要来自投资界企业页转述的媒体口径，按 partial 记录。,2026-11-12,"https://vc.pedaily.cn/company/903678.html
 https://vc.pedaily.cn/invest/428303.html
 https://naive.ai/"
@@ -186,7 +200,7 @@ https://x.com/ganjinzero
 https://dinq.me/zhengyuan
 https://arxiv.org/abs/2512.17260"
 sensenova,日日新 SenseNova / 商汤,01,基础模型,商汤自研的多模态大模型与智能体产品家族，覆盖语言、图像、视频、空间智能与办公应用,SenseNova 6.8 Flash、SenseNova U1 Pro／U1.5 Lite 图片创作模型、商汤小浣熊、Seko 短片创作 Agent、如影营销智能体、咔皮家族；开源 SenseNova U1、Vision、SI、MARS、NEO、Kairos 等模型与框架。,分析：以原生多模态和办公／创作智能体为主要交付，与纯文本基础模型厂商路径不同；本条不采用官网「比肩顶尖模型」等营销结论。,Qwen / 阿里巴巴；豆包大模型 / 字节跳动,商汤集团内部大模型产品线，未见独立主体股权融资披露；不适用独立机构融资核验。,not_applicable,,https://www.sensenova.cn/,,,,,只研究商汤日日新具名大模型产品线，不重复建商汤集团档案，也不把绝影汽车、元萝卜机器人等产品线并入本条。模型与产品清单来自 SenseNova 官网；团队负责人和上线时间未在本次来源中逐项取得。,2026-11-13,https://www.sensenova.cn/
-stepfun,阶跃星辰 StepFun,01,基础模型,多模态基座模型与AI终端,Step模型/API、手机与汽车Agent,分析：相较以聊天助手为主要入口的公司，更强调模型与手机、汽车终端集成；招聘材料将AI+终端列为战略重点。,MiniMax；月之暗面；面壁智能,2024-12 B轮数亿美元，上海国投及旗下基金为核心投资方，腾讯投资、五源资本、启明创投等参与；2026-01 B+轮超50亿元，上国投先导基金领投，国寿股权、浦东创投、徐汇资本等参与，腾讯、启明、五源跟投。公司筹备赴港IPO，尚未上市。,confirmed_disclosure,上海、北京、深圳,https://www.stepfun.com/,https://app.mokahr.com/campus-recruitment/step/94905#/,campus@stepfun.com,,,campus@stepfun.com为校招/实习渠道，不应标为通用社招投递邮箱；社招从官网进入。 2026-05投资界报道公司已拆红筹、筹备赴港IPO，截至2026-11-11尚未上市；同报道所称25亿美元新融资在报道时点为“即将完成”，未计入rounds。,2026-11-11,"https://career.nankai.edu.cn/correcruit/content/id/119440.html
+stepfun,阶跃星辰 StepFun,01,基础模型,多模态基座模型与AI终端,Step 系列模型与开放平台 API、手机与汽车 Agent。旗舰模型 Step 5 面向智能体任务，已通过 StepFun API 提供。,分析：相较以聊天助手为主要入口的公司，更强调模型与手机、汽车终端集成；招聘材料将AI+终端列为战略重点。,MiniMax；月之暗面；面壁智能,2024-12 B轮数亿美元，上海国投及旗下基金为核心投资方，腾讯投资、五源资本、启明创投等参与；2026-01 B+轮超50亿元，上国投先导基金领投，国寿股权、浦东创投、徐汇资本等参与，腾讯、启明、五源跟投。公司筹备赴港IPO，尚未上市。,confirmed_disclosure,上海、北京、深圳,https://www.stepfun.com/,https://app.mokahr.com/campus-recruitment/step/94905#/,campus@stepfun.com,,,campus@stepfun.com为校招/实习渠道，不应标为通用社招投递邮箱；社招从官网进入。 2026-05投资界报道公司已拆红筹、筹备赴港IPO，截至2026-11-11尚未上市；同报道所称25亿美元新融资在报道时点为“即将完成”，未计入rounds。,2026-12-12,"https://career.nankai.edu.cn/correcruit/content/id/119440.html
 https://scc.hnu.edu.cn/detail/online?id=3604020
 https://www.taibo.cn/company/101343
 https://www.stepfun.com/step-3.7-flash
@@ -196,7 +210,9 @@ https://baike.baidu.com/item/%E5%A7%9C%E5%A4%A7%E6%98%95/64198380
 https://baike.baidu.com/item/%E6%9C%B1%E4%BA%A6%E5%8D%9A/67286892
 https://www.caixin.com/2026-01-26/102407915.html
 https://www.jiemian.com/article/12156161.html
-https://www.thepaper.cn/newsDetail_forward_32463044"
+https://www.thepaper.cn/newsDetail_forward_32463044
+https://www.stepfun.com/news/step-5
+https://www.stepfun.com/step-5"
 tencent,腾讯 Tencent,01,基础模型,社交、内容与金融科技等综合互联网集团；AI 切面以混元与腾讯云 TokenHub 等模型服务为主,微信、QQ、游戏业务、腾讯云、混元／TokenHub 等,分析：与字节、阿里同属综合母平台；公开 AI 证据偏混元模型与云侧 TokenHub，区别于百度文心／千帆的搜索＋云叙事。,字节跳动；阿里巴巴集团；百度,港交所上市（腾讯控股）；股权与财报以投资者关系披露为准。,confirmed_disclosure,深圳；岗位城市以招聘官网为准；上海徐汇滨江（s11 为2019年总部报道）；当前团队／地点待核实,https://www.tencent.com/,https://careers.tencent.com/,,,,category_id=01 取混元／TokenHub 切面。校招另有 join.qq.com，本条 careers_url 取 careers.tencent.com 社招主站。 地区资料已由 tencent-shanghai 归入本公司 regional_notes；不另计公司，不改变原业务核查日或渠道归属判断。,2026-11-02,"https://www.tencent.com/
 https://careers.tencent.com/
 https://cloud.tencent.com/product/tokenhub
@@ -211,7 +227,7 @@ https://www.thepaper.cn/newsDetail_forward_4231222
 https://zh.wikipedia.org/wiki/%E8%85%BE%E8%AE%AF"
 tensorworld,物原科技,01,基础模型,物理原生基座模型：理解物理世界结构与运行规律，用于具身智能、工程设计与科学探索。,公开口径为物理原生基座模型；具体产品形态未披露。,分析：物原科技与以语言/多模态为主的通用模型公司不同，公开定位为面向物理世界模拟与操作的基座模型，应用方向靠近具身智能与科学计算；本档不评价模型能力。,星海图；地瓜机器人；智谱,2026-11-05 天使轮融资过亿美元，红杉中国为参投方之一；金额与投资方名单取自 SVTR 创投库。,partial,北京,https://tensorworld.com,,,,未见公开官网／招聘页,以红杉中国 2026 年披露的物理原生模型投资为建档线索；融资信息取自 SVTR 创投库条目，未取得公司官方公告原文。公司无独立公开官网与招聘入口记录。,2026-11-12,"https://svtr.ai/orgs/tensorworld
 https://tensorworld.com"
-tongyi-qwen,通义千问 / 阿里巴巴,01,基础模型,通用与多模态基础模型、模型服务及个人AI应用,Qwen3.8-Max（官方称2.4万亿参数MoE）、Qwen3.8-Flash、Wan3.0-Video，以及千问App、千问办公、Qoder等产品；千问AI平台称覆盖400+模型。,分析：通义千问是阿里云侧模型与C端千问应用的统一品牌，既做基础模型也做开箱应用；与只做模型API或只做单一应用的团队不同。,豆包 / 字节跳动；文心 / 百度；混元 / 腾讯,阿里巴巴集团内部模型与产品线，未见独立外部股权融资披露；不适用独立主体融资字段。,not_applicable,杭州；团队与岗位城市以阿里巴巴招聘官网为准,https://www.qianwenai.com/,https://talent.alibaba.com/,,,,本条是业务单元档案，不重复建集团档案。2026-06-08 阿里将通义大模型事业部与未来生活实验室合并为 Token Foundry 事业部，由集团CEO吴泳铭直接负责；周靖人转任集团首席科学家。第三方榜单的千问App月活数据不是公司审计口径。,2026-11-13,"https://www.qianwenai.com/
+tongyi-qwen,通义千问 / 阿里巴巴,01,基础模型,通用与多模态基础模型、模型服务及个人AI应用,通义千问团队于 2026 年 11 月 16 日发布旗舰模型 Qwen4-Max，官方披露其采用 2.4 万亿主干参数，具备原生视觉能力和 100 万 token 上下文，面向专业工具调用与长程任务。其他产品包括 Qwen3.8-Max、Qwen3.8-Flash、Wan3.0-Video、千问 App、千问办公及 Qoder 等。,分析：通义千问是阿里云侧模型与C端千问应用的统一品牌，既做基础模型也做开箱应用；与只做模型API或只做单一应用的团队不同。,豆包 / 字节跳动；文心 / 百度；混元 / 腾讯,阿里巴巴集团内部模型与产品线，未见独立外部股权融资披露；不适用独立主体融资字段。,not_applicable,杭州；团队与岗位城市以阿里巴巴招聘官网为准,https://www.qianwenai.com/,https://talent.alibaba.com/,,,,本条是业务单元档案，不重复建集团档案。2026-06-08 阿里将通义大模型事业部与未来生活实验室合并为 Token Foundry 事业部，由集团CEO吴泳铭直接负责；周靖人转任集团首席科学家。第三方榜单的千问App月活数据不是公司审计口径。,2026-12-12,"https://www.qianwenai.com/
 https://news.qq.com/rain/a/20230411A096LH00
 https://www.36kr.com/p/3844515262761225
 https://ai.zol.com.cn/1172/11729524.html
@@ -229,7 +245,8 @@ https://x.com/kxli_2000/status/2028880971945394553
 https://x.com/cherry_cc12
 https://www.qbitai.com/2026/03/383842.html
 https://github.com/QwenLM
-https://news.qq.com/rain/a/20260922A041D100"
+https://news.qq.com/rain/a/20260922A041D100
+https://qwen.ai/blog?id=qwen4-max&trk=public_post_comment-text"
 wenxin,文心 / 百度,01,基础模型,百度自主研发的产业级知识增强大模型家族及面向个人的文心助手产品,百度智能云文心大模型页当前列出 ERNIE-5.5-Flash-Preview（总参数280B、每token激活14B、支持1M tokens上下文、每秒生成超过200 tokens）、ERNIE-Light-DT-1.0、Unlimited-OCR-2 等模型；wenxin.baidu.com 当前进入“百度文心助手”对话页，定位办公学习助手。百度千帆平台同时提供 ERNIE-5.5-Flash-Preview 等模型服务。,分析：文心同时以基础模型（ERNIE 系列）和 C 端文心助手两种形态出现，模型通过百度智能云／千帆对外服务；本条记录公开产品与规格，不作模型能力排名。,混元 / 腾讯；盘古 / 华为；MiMo / 小米,百度官方产品页称文心为百度自主研发的大模型，属于集团内部模型产品线；不适用独立主体股权融资字段，不表示没有内部研发投入。,not_applicable,,https://wenxin.baidu.com/,https://talent.baidu.com/,,,,本条是百度集团 AI 业务单元档案，不重复建集团档案。wenxin.baidu.com 实际打开后进入 chat.baidu.com 的“百度文心助手”页面；模型规格以百度智能云文心大模型页与千帆页为准。未公开具名团队负责人、发布时间和用户量，相关字段留空。招聘入口为百度集团统一招聘站，不表示文心团队岗位单独发布。,2026-11-13,"https://cloud.baidu.com/product/model.html
 https://cloud.baidu.com/product/wenxinworkshop
 https://wenxin.baidu.com/
@@ -246,7 +263,7 @@ https://www.zhipin.com/gongsi/f68813333acd05f11XZ83t25.html
 https://www.liepin.com/company/2174886/"
 yuanshi-tech,元石科技,01,基础模型,多模态大模型研发,公开报道称公司主要进行多模态大模型研发；本轮未找到公司官网、产品页或模型发布页，具体产品名称与上线时间留空。,分析：元石科技由快手前多媒体内容理解负责人李岩创办，方向为多模态大模型；公开产品信息有限，本条只记录已核实的团队出身与注册信息。,月之暗面 Moonshot AI；智象未来 HiDream.ai,本轮未找到公开融资轮次、金额或投资方披露，不建 rounds；不表示公司没有融资。,not_found,北京（报道中的注册主体为北京元石科技有限公司）。,,,,,,本条是快手前 AI 核心成员创办的独立公司档案，不修改快手集团档案。公开信息主要来自2023年3月对36氪报道的转载：李岩为快手前MMU负责人，2021年提出离职，2022年下半年成立元石科技；天眼查显示北京元石科技有限公司成立于2022年8月8日，李岩持股99%。本轮未找到官网、产品页、招聘入口或融资披露，contacts 为空，相关字段留空。,2026-11-13,"https://www.dsb.cn/211470.html
 https://www.chinaz.com/2023/0308/1503591.shtml"
-zhipu,智谱 Z.ai,01,基础模型,通用基座模型、模型服务与智能体,GLM、BigModel、智谱清言、CogAgent、CodeGeeX,分析：相较纯消费助手，将自研模型、MaaS 与企业销售同时展开；与硅基流动的模型聚合服务不同，自身研发模型。,月之暗面；MiniMax；硅基流动,已上市企业（港交所 02513.HK，2026-01-08 上市）。招股书列示首次公开发售前投资：A轮人民币1.52亿元（2022-05）、B1轮2.08亿元（2023-02）、B2轮4.10亿元（2023-08）、B3轮6.09亿元（2024-01）、B4轮12.29亿元（2024-08）、B5轮13.59亿元（2024-11）、B6-1/B6-2轮19.22亿元（2024-12）、B6-3/B6-3+/B6-4轮24.55亿元（2025-05），合计募资约人民币83.64亿元。股东名单与轮次以招股书为准，不等于上市后完整股东名册。,confirmed_disclosure,北京；招聘页另列上海、杭州、深圳、成都、吉隆坡,https://www.zhipuai.cn/,https://www.zhipuai.cn/zh/joinus,talent@zhipuai.cn,ir@aminer.cn,投资者关系邮箱（非招聘）,招聘邮箱来自2024年技术团队公开招聘，历史渠道，建议优先官网社招。轮次、金额与投资方以港交所招股书为准，不等于上市后完整股东名册；招股书另载2022年1月天使轮由北京创新智源以知识产权作价约人民币20.37百万元认购，属非现金出资，未单列为融资轮次。,2026-11-11,"https://www.zhipuai.cn/zh/joinus
+zhipu,智谱 Z.ai,01,基础模型,通用基座模型、模型服务与智能体,GLM 系列（代表模型 GLM-5.4）、BigModel、智谱清言、AutoClaw、CogAgent、CodeGeeX,分析：相较纯消费助手，将自研模型、MaaS 与企业销售同时展开；与硅基流动的模型聚合服务不同，自身研发模型。,月之暗面；MiniMax；硅基流动,已上市企业（港交所 02513.HK，2026-01-08 上市）。招股书列示首次公开发售前投资：A轮人民币1.52亿元（2022-05）、B1轮2.08亿元（2023-02）、B2轮4.10亿元（2023-08）、B3轮6.09亿元（2024-01）、B4轮12.29亿元（2024-08）、B5轮13.59亿元（2024-11）、B6-1/B6-2轮19.22亿元（2024-12）、B6-3/B6-3+/B6-4轮24.55亿元（2025-05），合计募资约人民币83.64亿元。股东名单与轮次以招股书为准，不等于上市后完整股东名册。,confirmed_disclosure,北京；招聘页另列上海、杭州、深圳、成都、吉隆坡,https://www.zhipuai.cn/,https://www.zhipuai.cn/zh/joinus,talent@zhipuai.cn,ir@aminer.cn,投资者关系邮箱（非招聘）,招聘邮箱来自2024年技术团队公开招聘，历史渠道，建议优先官网社招。轮次、金额与投资方以港交所招股书为准，不等于上市后完整股东名册；招股书另载2022年1月天使轮由北京创新智源以知识产权作价约人民币20.37百万元认购，属非现金出资，未单列为融资轮次。,2026-12-12,"https://www.zhipuai.cn/zh/joinus
 https://developer.volcengine.com/articles/7329842394735034418
 https://www.zhipuai.cn/investor_relations/
 https://pitchhub.36kr.com/project/1958565851436035
@@ -259,7 +276,9 @@ https://www.sohu.com/a/911127547_121123735
 https://x.com/jietang
 https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf
 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0107/2026010701799_c.pdf
-https://zhipuai.cn/zh/about"
+https://zhipuai.cn/zh/about
+https://z.ai/blog/glm-5.4?lang=en
+https://autoclaw.z.ai/en/blog/model/GLM-5.4"
 zhizi-engine,智子引擎,01,基础模型,多模态对话大模型研发与 To B 落地,自研多模态对话大模型，应用产品「元乘象 ChatImg」，提供图文聊天、故事创作与广告文案等能力,分析：智子引擎以多模态对话模型和「元乘象 ChatImg」切入 To B 场景，与面壁智能、百川智能同处通用模型层；相较后者，其公开披露的融资规模与产品迭代节奏更早期。,面壁智能；百川智能；月之暗面,2023-08-24 天使+轮披露数千万人民币，中金资本参与；公司页另记 2024-05-16 Pre-A 轮由徐汇科创投投资，金额未披露。,partial,北京门头沟,https://www.metabrainagi.com/,,,,官网未列出公开招聘邮箱,工商主体为智子引擎（北京）信息科技有限公司，注册地北京门头沟；公司页显示成立时间 2021-05-17。融资信息来自投资界企业页与其天使+轮事件页，未取得公司公告，故 verification_status 记为 partial。 官网更正：https://chatimg.cn → https://www.metabrainagi.com/（2026-11-13 子 agent 核对官方站标题/备案号）。,2026-11-12,"https://vc.pedaily.cn/company/682341.html
 https://vc.pedaily.cn/invest/285061.html
 https://www.metabrainagi.com/"
@@ -271,11 +290,13 @@ https://www.liepin.com/company/7932501/
 https://www.zhipin.com/gongsi/1cca46c508edea961HVy3dm5GFY~.html
 https://www.donews.com/news/detail/1/6262157.html
 https://www.shengwang.cn/"
-alibaba-cloud,阿里云 / 阿里巴巴,02,算力与基础设施,云侧AI基础设施与模型服务，包括百炼MaaS、模型训练推理与通义模型API,百炼大模型服务平台、PAI、Qwen API、模型训练/调优/部署/推理服务；官方文档称提供文本、视觉、语音、全模态及向量模型API。,分析：阿里云是集团云与AI基础设施板块，百炼承担模型服务与Agent开发入口；与只做模型研发的通义团队相比更偏平台与商业化交付。,火山引擎 / 字节跳动；腾讯云；百度智能云,阿里巴巴集团旗下云与AI业务板块，集团合并报表；本次未找到独立外部股权融资披露，不据此推断没有内部投入。,partial,杭州；岗位城市以阿里云招聘官网为准,https://www.aliyun.com/,https://careers.aliyun.com/,,,,本条是业务板块档案，不是集团全部业务。百炼文档更新于2026-11-12；模型与价格随版本变化，档案只记录公开结构与定位。2026-04李飞飞接任阿里云CTO，见36氪报道。,2026-11-13,"https://www.aliyun.com/
+alibaba-cloud,阿里云 / 阿里巴巴,02,算力与基础设施,云侧AI基础设施与模型服务，包括百炼MaaS、模型训练推理与通义模型API,百炼大模型服务平台、PAI、Qwen API、模型训练／调优／部署／推理服务。2026 年云栖大会公布 AgentCore（企业智能体构建、运行与管理）、Agent Security Center 和 Agent Context（实时上下文与长期记忆）。百炼 Token Plan 于 11 月 16 日接入 Qwen4-Max，个人版和团队版均支持。,分析：阿里云是集团云与AI基础设施板块，百炼承担模型服务与Agent开发入口；与只做模型研发的通义团队相比更偏平台与商业化交付。,火山引擎 / 字节跳动；腾讯云；百度智能云,阿里巴巴集团旗下云与AI业务板块，集团合并报表；本次未找到独立外部股权融资披露，不据此推断没有内部投入。,partial,杭州；岗位城市以阿里云招聘官网为准,https://www.aliyun.com/,https://careers.aliyun.com/,,,,本条是业务板块档案，不是集团全部业务。百炼文档更新于2026-11-12；模型与价格随版本变化，档案只记录公开结构与定位。2026-04李飞飞接任阿里云CTO，见36氪报道。,2026-12-12,"https://www.aliyun.com/
 https://www.alibabacloud.com/help/zh/model-studio/what-is-model-studio
 https://www.36kr.com/p/3844515262761225
 https://ali-home.alibaba.com/about-alibaba-memorabilia-1494029069296074752
-https://www.alibabacloud.com/"
+https://www.alibabacloud.com/
+https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy?_p_lc=1
+https://www.alibabacloud.com/help/en/model-studio/token-plan-product-updates"
 approaching-ai,趋境科技 Approaching.AI,02,算力与基础设施,异构推理与Token生产,KTransformers、Mooncake、ATaaS、Token Machine、AI Studio,分析：以存换算、CPU/GPU及存储协同推理是技术切入点；区别于只售算力资源或纯API聚合。,清程极智；无问芯穹；硅基流动,官方GitHub组织资料写2023年第四季度成立、成立时获ZhenCapital种子资金；2026-07-13公司宣布完成A轮，河南投资集团汇融基金领投，称半年内累计融资超10亿元；2026-10-26上海证券报报道完成超13亿元B轮，年内累计融资24亿元。A轮单轮金额与种子轮金额未披露。原表启明/蓝驰名单本轮未获直接证实，不作为确定投资方。,partial,北京；公开岗位另有上海,https://approaching-ai.com/,https://m.zhipin.com/companys/bd7696840f41eea403By3d66EFc~.html,,quxin@approaching.ai,GitHub组织公开联系邮箱（未标招聘）,未查到官方公开招聘邮箱；quxin邮箱是组织联系，非确认投递渠道。官网www子域本次读取失败，根域可访问。,2026-11-11,"https://approaching-ai.com/
 https://github.com/Approaching-AI
 https://finance.eastmoney.com/a/202610263907819429.html
@@ -487,11 +508,12 @@ https://ultrarisc.com"
 vastaitech,瀚博半导体,02,算力与基础设施,AI 推理与图形渲染 GPU,全栈 GPU 芯片及加速卡，面向 AI 核心算力、图形渲染与 AIGC,分析：瀚博半导体同时覆盖 AI 推理与图形渲染 GPU，与沐曦、壁仞等通用 GPU 公司相比，渲染与视频处理色彩更强；其多轮融资引入阿里、招商资本、国寿等产业与金融机构。,沐曦股份；壁仞科技；摩尔线程,2021-12-20 B 轮 16 亿元人民币，阿里巴巴、人保资本、经纬创投、五源资本、国寿投资、未来资产、基石资本、慕华科创、红点中国、耀途资本、元木资本参与；2024-09-25 C+ 轮金额未披露，招商资本参与；同轮另有中网投、赛富投资基金、经纬创投、国寿投资、基石资本等。,partial,上海,https://www.vastaitech.com,,,,官网未列出公开招聘邮箱,工商主体为瀚博半导体（上海）股份有限公司，公司页记成立时间 2018-12-20、注册地上海。公司页另记 2025-10-22 Pre-IPO 轮，金额未披露；按任务口径不标记为已上市。,2026-11-12,"https://vc.pedaily.cn/company/26596.html
 https://vc.pedaily.cn/invest/354891.html
 https://vc.pedaily.cn/invest/190895.html"
-volcengine-ark,火山方舟 / 字节跳动,02,算力与基础设施,字节跳动火山引擎面向企业的模型服务平台，提供大模型 API、推理服务与模型体验入口,火山方舟（Ark）官方文档展示模型调用示例（如 doubao-seed-2-1-pro-260915）、API 接入地址与模型列表入口；文档首页同时列出 Doubao Seedance 2.5、Doubao Seed Evolving、Doubao Seedream 5.5 等模型。字节跳动官方新闻稿称 Seedance 2.0 发布后上线火山方舟体验中心，模型 API 计划在 2 月中下旬上线火山方舟。官方未在本轮页面披露平台用户量或收入。,分析：火山方舟以字节跳动 Seed／豆包模型为主要供给，提供模型调用与体验入口；与阿里云百炼、百度千帆、腾讯云 TokenHub 同属云厂商模型服务平台。具体模型性能、价格和市场份额未在本条做横向评测。,阿里云百炼；百度千帆；腾讯云 TokenHub,火山方舟为字节跳动旗下火山引擎的模型服务平台，不是独立融资主体；不适用独立主体股权融资字段，不表示没有集团内部投入。,not_applicable,,https://www.volcengine.com/product/ark,https://jobs.bytedance.com/,,,,本条是火山引擎模型服务平台业务单元档案，不重复建字节跳动或火山引擎集团档案。火山方舟产品页为 JS 应用，产品能力取自实际打开的官方文档、Seed 模型页和字节跳动新闻稿；未取得平台独立上线日期、用户量或具名负责人，相关字段留空。招聘入口使用字节跳动集团招聘站，不表示方舟团队岗位单独发布。,2026-11-13,"https://www.volcengine.com/about
+volcengine-ark,火山方舟 / 字节跳动,02,算力与基础设施,字节跳动火山引擎面向企业的模型服务平台，提供大模型 API、推理服务与模型体验入口,火山方舟（Ark）提供火山引擎多厂商模型 API。官方公告列出豆包 Seed 2.1 Pro、Seed Evolving、Seedance 2.5 系列及 Seedream 5.5。2026 年 11 月新增豆包 Seedance 2.5 Flash 视频生成和 Seed-Audio 1.5 音频生成模型，12 月新增智谱 GLM-5.4 深度思考模型（glm-5-4-261123）。,分析：火山方舟以字节跳动 Seed／豆包模型为主要供给，提供模型调用与体验入口；与阿里云百炼、百度千帆、腾讯云 TokenHub 同属云厂商模型服务平台。具体模型性能、价格和市场份额未在本条做横向评测。,阿里云百炼；百度千帆；腾讯云 TokenHub,火山方舟为字节跳动旗下火山引擎的模型服务平台，不是独立融资主体；不适用独立主体股权融资字段，不表示没有集团内部投入。,not_applicable,,https://www.volcengine.com/product/ark,https://jobs.bytedance.com/,,,,本条是火山引擎模型服务平台业务单元档案，不重复建字节跳动或火山引擎集团档案。火山方舟产品页为 JS 应用，产品能力取自实际打开的官方文档、Seed 模型页和字节跳动新闻稿；未取得平台独立上线日期、用户量或具名负责人，相关字段留空。招聘入口使用字节跳动集团招聘站，不表示方舟团队岗位单独发布。,2026-12-12,"https://www.volcengine.com/about
 https://www.volcengine.com/docs/82379/1099455
 https://seed.bytedance.com/zh/models
 https://www.bytedance.com/zh/newsroom/dreamina-seedance-2
-https://www.bytedance.com/zh/products-services"
+https://www.bytedance.com/zh/products-services
+https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
 witin,知存科技,02,算力与基础设施,存算一体 AI 芯片,基于 NOR Flash 的存算一体 AI 芯片，面向智能家居、可穿戴、智慧城市与物联网,分析：知存科技以 NOR Flash 存算一体架构降低端侧 AI 功耗，与苹芯科技、微纳核芯等存算一体公司同处一条技术路线；其公开融资轮次较多，产品已进入可穿戴与物联网场景。,苹芯科技；微纳核芯；爱芯元智,2021-06-10 A++ 轮披露亿元人民币，普华资本与中芯聚源共同参与；2022-01-26 B 轮 2 亿元人民币，普华资本继续参与。,partial,浙江杭州,https://www.witmem.com/,,,,官网未列出公开招聘邮箱,工商主体为杭州知存算力科技有限公司，公司页记成立时间 2017-10-23、注册地浙江杭州。公司页另记 2023-12-27 Pre-C 轮；本档案只收录本批 VC 参与的两轮。 官网更正：http://witin.cn → https://www.witmem.com/（2026-11-13 子 agent 核对官方站标题/备案号）。,2026-11-12,"https://vc.pedaily.cn/company/33428.html
 https://vc.pedaily.cn/invest/102684.html
 https://vc.pedaily.cn/invest/195669.html
@@ -536,7 +558,7 @@ https://news.qq.com/rain/a/20260520A05Y9200
 https://agentspro.cn/careers/"
 coze,扣子 / 字节跳动,03,开发平台与编程工具,面向职场与开发者的 AI Agent 与一站式应用开发平台，覆盖智能体、工作流、网页／小程序／APP 开发和办公内容生产。,扣子官网将自身定位为字节跳动旗下职场 AI 与一站式 AI 开发平台，列出扣子编程、PPT、数据分析、小程序开发、APP 开发、网页开发、平面设计、教学备课、报告写作、自媒体、播客、视频、智能体和工作流等能力；并提供扣子开发文档入口。,分析：扣子把 Agent 搭建、工作流和轻应用开发放在同一平台，并以“职场 AI”覆盖非技术用户的办公任务；本条只记录官网公开定位与功能入口，不作市场份额或性能排名。,Dify / LangGenius；阿里云百炼,扣子为字节跳动旗下 AI Agent 与开发平台，官网未披露独立法人或独立融资；不适用独立主体股权融资字段，不表示没有集团内部投入。,not_applicable,,https://www.coze.cn/,,,,,本条是字节跳动扣子 Coze 产品线的业务单元档案，不重复建集团档案。官网为动态单页，产品能力取自实际打开的页面标题与官方文档入口；未公开具名负责人、上线日期和用户量，相关字段留空。,2026-11-13,"https://www.coze.cn/overview
 https://www.coze.cn/open/docs/guides/what_is_coze"
-dify,Dify / LangGenius,03,开发平台与编程工具,开源LLM应用开发与Agent编排平台,Dify Workflow、Agent、RAG、模型管理、企业版,分析：是给开发者和企业搭建应用的底座，区别于Manus/Genspark直接提供通用个人Agent成品；不宜只归入消费Agent。,澜舟科技；零一万物；Manus,2026-03-10官方公告：完成3000万美元Pre-A轮，由HSG领投，GL Ventures、Alt-Alpha Capital、5Y Capital、Mizuho Leaguer Investment、NYX Ventures参投；5Y为老股东加注。,confirmed_disclosure,Menlo Park总部、东京、苏州、上海；部分岗位远程,https://dify.ai/,https://join.dify.ai/,joinus@dify.ai,business@dify.ai,合作伙伴/商务邮箱,更正原表“苏州总部”：当前官方招聘页标Menlo Park HQ，苏州Engineering、上海GTM；苏州语灵仅是原表中国主体称呼，不能等同全球总部。,2026-11-11,"https://dify.ai/blog/dify-raises-30m-tomorrow-s-organizations-will-be-built-by-people-and-agents
+dify,Dify / LangGenius,03,开发平台与编程工具,开源LLM应用开发与Agent编排平台,Dify Workflow、Chatflow、Agent、RAG、模型管理与企业版。社区版 1.21.0 支持通过 MCP 调用 Dify 应用，并可选择启用外部 A2A Agent 编排。,分析：是给开发者和企业搭建应用的底座，区别于Manus/Genspark直接提供通用个人Agent成品；不宜只归入消费Agent。,澜舟科技；零一万物；Manus,2026-03-10官方公告：完成3000万美元Pre-A轮，由HSG领投，GL Ventures、Alt-Alpha Capital、5Y Capital、Mizuho Leaguer Investment、NYX Ventures参投；5Y为老股东加注。,confirmed_disclosure,Menlo Park总部、东京、苏州、上海；部分岗位远程,https://dify.ai/,https://join.dify.ai/,joinus@dify.ai,business@dify.ai,合作伙伴/商务邮箱,更正原表“苏州总部”：当前官方招聘页标Menlo Park HQ，苏州Engineering、上海GTM；苏州语灵仅是原表中国主体称呼，不能等同全球总部。,2026-12-12,"https://dify.ai/blog/dify-raises-30m-tomorrow-s-organizations-will-be-built-by-people-and-agents
 https://join.dify.ai/
 https://dify.ai/partners
 https://www.zhipin.com/gongsi/0add7ea9160d6a401XN_2Nq5GFU~.html
@@ -544,7 +566,8 @@ https://luyu.us/
 https://langgenius.co.jp/news/new-president-gen-watanabe/
 https://api.github.com/users/goocarlos
 https://github.com/goocarlos
-https://cn.linkedin.com/in/john-wang-takatost"
+https://cn.linkedin.com/in/john-wang-takatost
+https://github.com/langgenius/dify/releases/tag/1.21.0"
 refly-ai,Refly.AI,03,开发平台与编程工具,面向非技术用户的AI工作流平台（Vibe Workflow）,Refly.AI 1.0（自然语言搭建可执行AI工作流）,分析：在Agent与固定工作流之间取中间态，强调可视化、可控与可复用；与纯对话Agent或传统自动化工具路线不同。,Dify；扣子（Coze）；n8n,2025-12报道完成数百万美元种子轮融资，金沙江、高瓴创投以及ClassIn共同投资。,partial,,https://refly.ai/,,,,官网未见公开招聘邮箱,官网可访问；公开报道未列注册地。未找到公开招聘页与邮箱。,2026-11-12,"https://news.qq.com/rain/a/20251218A0608O00
 https://refly.ai/"
 songying-tech,松应科技,03,开发平台与编程工具,物理仿真与具身智能训练平台,ORCA studio／ORCA OS 物理 AI 仿真系统，为具身智能体提供仿真训练与国产芯片适配,分析：松应科技以物理仿真训练平台服务具身智能客户，与提供算力调度或数据平台的厂商不同；其公开定位接近「具身智能的仿真基础设施」，可比公司包括无问芯穹与趋境科技，但后两者更偏算力与推理底座。,无问芯穹；趋境科技；星海图,2026-08-28 A+ 轮披露数亿元人民币，中金资本参与；公司页另记 2026-07-15 A 轮、2026-02-02 Pre-A+ 轮等。,partial,上海闵行,https://www.orca3d.cn/,,,,未见公开官网／招聘页,工商主体为上海松应科技有限公司，公司页记成立时间 2021 年、注册地上海闵行；官网未在公司页列出，contacts.website 留空。融资信息来自投资界企业页与 A+ 轮事件页。,2026-11-12,"https://vc.pedaily.cn/company/818254.html
@@ -628,12 +651,13 @@ hyc,苏州华兴源创,04,通用 Agent、个人应用与搜索,检测设备+AI�
 https://www.liepin.com/company/7996092/
 https://www.zhipin.com/gongsi/83df002b468697d31nB82Nq9GQ~~.html
 https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_CorpInfo/stockid/688001.phtml"
-iflytek,科大讯飞,04,通用 Agent、个人应用与搜索,现有研究线索（未重新核实）：语音AI/教育AI/医疗AI/星火大模型苏州垂直行业落地,原采集产品／业务线索（未重新核实，地区归属见 regional_notes）：语音AI/教育AI/医疗AI/星火大模型苏州垂直行业落地,业务研究线索，具体区域单元、当前团队及同业地位仍需核实，不构成招聘或个人适配结论。,待核实同业,范围说明：集团上市、投资或历史业务资料不等同本地单元独立融资／上市，当前主体及融资边界按组织说明核实。原披露线索：科大讯飞深交所上市（002230，2008-05-12）的苏州子公司（2018年2月成立）；不单独披露融资。,partial,苏州工业园区,,,,,,历史公开机构候选批次导入；渠道与人物核验状态以各自结构化条目为准。 主体边界：2019年报道记载苏州科技有限公司下设苏州研究院；研究院不等同集团上市主体，当前架构待核实。 集团／品牌入口仅供关联寻源，不计为本地区单元已确认渠道。 原采集关联名称（不再作为同一主体别名匹配）：iFLYTEK Suzhou R&D、iFLYTEK Suzhou、科大讯飞。 原 contacts.website 入口 https://www.iflytek.com 保留为关联／历史线索，未确认属于本研究单元。 本次仅将原地区条目 iflytek-suzhou 规范为公司主体，原地区组织边界、线索与核查日期保留于 regional_notes；不因此确认集团与当地法人的同一性，不提升 partial 渠道，不新增集团业务事实。,2026-11-03,"https://www.iflytek.com/about/
+iflytek,科大讯飞,04,通用 Agent、个人应用与搜索,现有研究线索（未重新核实）：语音AI/教育AI/医疗AI/星火大模型苏州垂直行业落地,原采集产品／业务线索（未重新核实，地区归属见 regional_notes）：语音AI/教育AI/医疗AI/星火大模型苏州垂直行业落地,业务研究线索，具体区域单元、当前团队及同业地位仍需核实，不构成招聘或个人适配结论。,待核实同业,范围说明：集团上市、投资或历史业务资料不等同本地单元独立融资／上市，当前主体及融资边界按组织说明核实。原披露线索：科大讯飞深交所上市（002230，2008-05-12）的苏州子公司（2018年2月成立）；不单独披露融资。,partial,苏州工业园区,,https://iflytekresearch.iflytek.com/career,,,,历史公开机构候选批次导入；渠道与人物核验状态以各自结构化条目为准。 主体边界：2019年报道记载苏州科技有限公司下设苏州研究院；研究院不等同集团上市主体，当前架构待核实。 集团／品牌入口仅供关联寻源，不计为本地区单元已确认渠道。 原采集关联名称（不再作为同一主体别名匹配）：iFLYTEK Suzhou R&D、iFLYTEK Suzhou、科大讯飞。 原 contacts.website 入口 https://www.iflytek.com 保留为关联／历史线索，未确认属于本研究单元。 本次仅将原地区条目 iflytek-suzhou 规范为公司主体，原地区组织边界、线索与核查日期保留于 regional_notes；不因此确认集团与当地法人的同一性，不提升 partial 渠道，不新增集团业务事实。,2026-11-03,"https://www.iflytek.com/about/
 https://www.iflytek.com
 https://www.liepin.com/company/4454894/
 https://www.zhipin.com/gongsi/b01839ea2a062a5c1n1_3dU~.html
 https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_CorpInfo/stockid/002230.phtml
-https://jsnews.jschina.com.cn/sz/a/201905/t20190515_2308051.shtml"
+https://jsnews.jschina.com.cn/sz/a/201905/t20190515_2308051.shtml
+https://iflytekresearch.iflytek.com/career"
 imed,视见科技,04,通用 Agent、个人应用与搜索,待核实主体；原采集业务线索：医疗AI影像分析（CT/MRI/眼底），辅助诊断,待核实产品／主体对应关系；原采集线索：医疗AI影像分析（CT/MRI/眼底），辅助诊断,主体、地域与业务对应关系待核实，现有材料仅作研究线索，不构成同业地位或招聘结论。,待核实同业,主体对应关系待核实；以下旧融资线索不可直接归属本档案：2017年完成近2000万元首轮融资（报道口径）；后续融资本轮未核实。,partial,原苏州工业园区标签待核实；s02 为深圳视见医疗报道，对应关系待核实,,,,,,历史公开机构候选批次导入；渠道与人物核验状态以各自结构化条目为准。 2026-11-03核查：可核主体为深圳视见医疗，苏州主体未证实。 主体边界：深圳视见医疗报道与原“视见科技”及苏州标签是否同一研究对象待核实；不据报道直接确认苏州主体或融资。 原采集关联名称（不再作为同一主体别名匹配）：iMed Technology、iMed。 原采集地域为“苏州工业园区”，本次按来源支持范围更正；不代表在该地有开放岗位。 原 contacts.website 入口 https://www.imedtech.com 保留为关联／历史线索，未确认属于本研究单元。,2026-11-03,"https://www.imedtech.com
 https://www.leiphone.com/category/aihealth/uAajA2xNRw9wtHYg.html"
 intellifusion,云天励飞,04,通用 Agent、个人应用与搜索,现有研究线索（未重新核实）：端侧AI芯片+算法，城市智脑/安防/工业视觉AI,原采集产品／业务线索（未重新核实，地区归属见 regional_notes）：端侧AI芯片+算法，城市智脑/安防/工业视觉AI,业务研究线索，具体区域单元、当前团队及同业地位仍需核实，不构成招聘或个人适配结论。,待核实同业,范围说明：集团上市、投资或历史业务资料不等同本地单元独立融资／上市，当前主体及融资边界按组织说明核实。原披露线索：云天励飞上交所科创板上市（688343，2023-04-04）；苏州单元不单独披露融资。,partial,集团注册地址为深圳（s04）；苏州业务／法人及地点待核实,,,,,,历史公开机构候选批次导入；渠道与人物核验状态以各自结构化条目为准。 主体边界：现有来源支持深圳云天励飞上市主体，苏州法人／团队待核实。 原采集关联名称（不再作为同一主体别名匹配）：Intellifusion、云天励飞技术股份有限公司、云天励飞。 原采集地域为“苏州工业园区（总部深圳）”，本次按来源支持范围更正；不代表在该地有开放岗位。 原 contacts.website 入口 https://www.intellifusion.com 保留为关联／历史线索，未确认属于本研究单元。 本次仅将原地区条目 intellifusion-suzhou 规范为公司主体，原地区组织边界、线索与核查日期保留于 regional_notes；不因此确认集团与当地法人的同一性，不提升 partial 渠道，不新增集团业务事实。,2026-11-03,"https://www.intellifusion.com/about/
@@ -873,9 +897,10 @@ https://www.yupao.com/qiye/1846165860981542987.html
 https://www.zhipin.com/gongsi/6641c9a76c022a8703F409q5GQ~~.html
 https://www.xmov.ai/about
 https://www.36kr.com/p/2546471289988870"
-4paradigm,第四范式,06,企业与垂直行业软件,企业级人工智能平台与决策类 AI 应用,「第四范式先知」企业级 AI PaaS 平台、式说大模型及行业解决方案,分析：第四范式以企业级 AI 平台与决策类应用为核心，与明略科技、星环科技等企业数据智能厂商存在交集，但更强调低门槛建模平台；其 2023 年在港交所上市，资本化程度高于多数同类创业公司。,明略科技；星环科技；滴普科技,2021-01-22 D 轮披露 7 亿美元，CPE源峰与博裕资本参与；同轮另有春华资本、厚朴投资、国开制造业转型升级基金、红杉中国、腾讯投资等。,partial,北京海淀,https://www.4paradigm.com/,,,,官网未列出公开招聘邮箱,工商主体为范式智能技术集团股份有限公司，公司页记成立时间 2014-09-17、注册地北京海淀；2023-09-28 在港交所上市，股票代码 06682.HK。公司页融资轨迹未列 D 轮，D 轮信息取自投资界融资事件页，故整体记为 partial。,2026-11-12,"https://vc.pedaily.cn/stock/196836.html
+4paradigm,第四范式,06,企业与垂直行业软件,企业级人工智能平台与决策类 AI 应用,「第四范式先知」企业级 AI PaaS 平台、式说大模型及行业解决方案,分析：第四范式以企业级 AI 平台与决策类应用为核心，与明略科技、星环科技等企业数据智能厂商存在交集，但更强调低门槛建模平台；其 2023 年在港交所上市，资本化程度高于多数同类创业公司。,明略科技；星环科技；滴普科技,2021-01-22 D 轮披露 7 亿美元，CPE源峰与博裕资本参与；同轮另有春华资本、厚朴投资、国开制造业转型升级基金、红杉中国、腾讯投资等。,partial,北京海淀,https://www.4paradigm.com/,https://www.4paradigm.com/about/recruit.html,,,官网未列出公开招聘邮箱,工商主体为范式智能技术集团股份有限公司，公司页记成立时间 2014-09-17、注册地北京海淀；2023-09-28 在港交所上市，股票代码 06682.HK。公司页融资轨迹未列 D 轮，D 轮信息取自投资界融资事件页，故整体记为 partial。,2026-11-12,"https://vc.pedaily.cn/stock/196836.html
 https://vc.pedaily.cn/invest/457438.html
-https://www.4paradigm.com/"
+https://www.4paradigm.com/
+https://www.4paradigm.com/about/recruit.html"
 abb-china,ABB（中国）,06,企业与垂直行业软件,业务研究线索（当前本地团队归属待核实）：工业机器人、电气化与工业自动化,原采集产品／业务关注点（不表示本地单元当前归属）：上海浦东康桥机器人超级工厂与研发中心、工业机器人本体及系统集成、电气化与过程自动化产品,业务研究线索，具体区域单元、当前团队及同业地位仍需核实，不构成招聘或个人适配结论。,待核实同业,范围说明：集团上市、投资或历史业务资料不等同本地单元独立融资／上市，当前主体及融资边界按组织说明核实。原披露线索：ABB集团（SIX:ABBN）机器人业务2024年销售收入23亿美元，集团2025年4月宣布将机器人业务100%分拆并计划2026年二季度独立上市；上海公司为在华工程与制造主体，不单独披露股权融资。,partial,上海浦东康桥；中国多城市,,,,,,投资摘要为集团层面披露；上海主体未单独融资，ABB中国完整股东与业务口径未逐项核对。 主体边界：ABB中国／上海业务集合；集团、上海分公司与机器人超级工厂是不同研究层级，不能视为同一法人。 原采集关联名称（不再作为同一主体别名匹配）：ABB China、ABB、ABB中国、ABB(中国)有限公司上海分公司、上海ABB工程有限公司。 原 contacts.website 入口 https://www.abb.com 保留为关联／历史线索，未确认属于本研究单元。 原 contacts.careers_url 入口 https://www.abb.com/careers 保留为关联／历史线索，未确认属于本研究单元。 展示名称按公司／业务主体整理，附加城市信息保留在 locations_text 与地区核查备注，不单列地区公司；原来源、日期和核验状态不变。,2026-11-03,"https://www.abb.com
 https://www.abb.com/
 https://www.abb.com/careers
@@ -915,6 +940,8 @@ changmugu,长木谷,06,企业与垂直行业软件,骨科人工智能方案服�
 https://vc.pedaily.cn/invest/268930.html
 https://www.sohu.com/a/389811866_355045
 https://www.changmugu.com"
+clobotics,扩博智能,06,企业与垂直行业软件,风电巡检与零售货架识别,风机叶片巡检及维修、货架缺货与陈列识别。,面向现场运营，风机叶片和零售货架提供两类可比较的视觉识别场景。,黑湖科技,本次核查聚焦地点与产品，融资轮次待核。,partial,上海静安办公室，新加坡总部,https://clobotics.com,,,,,本次核查覆盖公司业务和地点，招聘渠道待核。,2026-11-27,"https://clobotics.com/faq/
+https://clobotics.com/company/about/"
 cyclone,弘玑 Cyclone,06,企业与垂直行业软件,企业行动智能体与超自动化,弘玑知行平台、RPA、行动智能体、决策智能体,分析：与影刀邻近，但强调数据—模型—工具—智能体—应用的全栈治理和政企/金融行业方案。,影刀、来也科技、滴普科技,36氪独家报道：2023年7月完成约4000万美元C+轮，华兴资本担任独家财务顾问；此前2021年获1.5亿美金C轮，由CMC资本与国际金融投资机构领投。C+轮投资方名单报道未披露；更早轮次（经纬中国、DCM、联想创投、源码等）本轮未取得可核验原文，未结构化。,partial,上海及国内外多地,https://www.cyclone-robotics.com/,https://www.cyclone-robotics.com/h-col-222.html,hr@cyclone-robotics.com,marketing@cyclone-robotics.com,市场合作,HR邮箱来源于2021年校招公开材料，现行有效性需确认；市场邮箱见经纬对公司介绍。,2026-11-11,"https://www.cyclone-robotics.com/
 https://www.zhaopin.com/companydetail/CZ284680080.htm
 https://xsb.seiee.sjtu.edu.cn/xsb/detail/2494_2422.htm?nocache=1
@@ -924,6 +951,8 @@ https://www.liepin.com/company/10040025/
 https://vc.pedaily.cn/people/49122.html
 https://www.cnblogs.com/heishao/p/15963879.html
 https://www.36kr.com/p/2370759802922752"
+datagrand,达观数据,06,企业与垂直行业软件,金融文档智能审阅,抽取、比对并审核招股书、募集说明书、年报和合同。,文档审核规则和跨版本一致性检查可用于比较金融文档应用。,合合信息,本次核查聚焦地点与产品，融资轮次待核。,partial,上海浦东总部,https://www.datagrand.com,,,,,本次核查覆盖公司业务和地点，招聘渠道待核。,2026-11-27,"https://www.datagrand.com/about-us/
+https://www.datagrand.com/products/idps/"
 dealism,Dealism,06,企业与垂直行业软件,AI销售Agent：对话式销售与客户沟通自动化,对话式销售Agent（Vibe Selling Agent）,分析：以销售对话为切入口，面向中小企业提供可上手的AI销售Agent；与CRM套件或通用客服机器人的产品边界不同。,探迹科技；Salesforce；HubSpot,2025-11报道完成1500万美元天使轮融资，高瓴创投领投，红杉中国、线性资本等跟投。,partial,新加坡（总部）,https://dealism.ai/,,,,官网未见公开招聘邮箱,官网可访问；总部设在新加坡，公开报道称团队规模20人以内。未找到公开招聘页与邮箱。,2026-11-12,"https://www.163.com/dy/article/KEL663S005118HJE.html
 https://www.jiemian.com/article/13637442.html
 https://dealism.ai/"
@@ -964,12 +993,13 @@ infinite-light,无限光年 / INF,06,企业与垂直行业软件,企业AI操作�
 https://finance.sina.com.cn/roll/2024-07-05/doc-incazvws6720624.shtml"
 innovis,苏州英诺维信,06,企业与垂直行业软件,工业数据AI分析平台，预测性维护与质量管理,工业数据AI分析平台，预测性维护与质量管理,研究方向：工业数据AI分析平台，预测性维护与质量管理。同业比较、市场地位与具体岗位尚待逐项核实；不据此判断招聘开放或个人适配。,待核实同业,草稿阶段：A轮；待用公开融资披露核实。,not_found,苏州工业园区,https://www.innovis.cn,,,,,历史公开机构候选批次导入；渠道与人物核验状态以各自结构化条目为准。,2026-11-02,"https://www.itjuzi.com
 https://www.zhipin.com/gongsi/ee12175f1fbfcccd1XR60929GQ~~.html"
-intsig,合合信息 / Intsig,06,企业与垂直行业软件,文档智能、OCR 与商业数据 AI,扫描全能王、名片全能王、启信宝；企业文档解析,分析：与幂律只做法律合同不同，覆盖通用文档识别和商业数据，C端应用与B端标准化能力并行。,幂律智能、来也科技,历史机构股东包括经纬（杭州）创投、东方富海（芜湖）及东方富海二号等，见2024-09招股说明书及2025年报披露；2024-09登陆科创板（688615.SH），应区分上市前投资与当前持仓。,confirmed_disclosure,上海,https://www.intsig.com/,https://intsig.zhiye.com/social/jobs,,ir@intsig.net,投资者关系（非招聘）,未查到当前公开招聘投递邮箱，优先使用官方招聘入口。,2026-10-30,"https://www.intsig.com/investor-relation
+intsig,合合信息 / Intsig,06,企业与垂直行业软件,文档智能、OCR 与商业数据 AI,面向个人提供扫描全能王、名片全能王和启信宝，面向企业提供多模态文本识别与文档解析模块。,分析：与幂律只做法律合同不同，覆盖通用文档识别和商业数据，C端应用与B端标准化能力并行。,幂律智能、来也科技,历史机构股东包括经纬（杭州）创投、东方富海（芜湖）及东方富海二号等，见2024-09招股说明书及2025年报披露；2024-09登陆科创板（688615.SH），应区分上市前投资与当前持仓。,confirmed_disclosure,上海,https://www.intsig.com/,https://intsig.zhiye.com/social/jobs,,ir@intsig.net,投资者关系（非招聘）,未查到当前公开招聘投递邮箱，优先使用官方招聘入口。,2026-12-12,"https://www.intsig.com/investor-relation
 https://www.intsig.com/join
 https://static.cninfo.com.cn/finalpage/2026-03-17/1225013125.PDF
 https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-09-23/688615_20240923_A0D6.pdf
 https://www.zhipin.com/gongsi/e03c7ed68d03ead61XR92tS6.html
-https://www.liepin.com/company/7862267/"
+https://www.liepin.com/company/7862267/
+https://www.intsig.com/join"
 kingdee-cangqiong,金蝶 AI 苍穹 / 金蝶,06,企业与垂直行业软件,金蝶面向企业级管理的 AI 原生平台，融合低代码、数据、模型与多智能体能力,金蝶 AI 苍穹企业级 AI 平台：多智能体（模型、工具、MCP 与 A2A 协议）、自主流程、可组装架构、互联数据；八大领域含开发服务云、流程服务云、数据服务云、集成服务云、苍穹 Agent 开发平台、数据中台、国际化与云基础平台。,分析：以企业管理软件与低代码平台承载 AI 能力，和独立模型厂商不同；本条不采用官网「中国第一」等榜单表述作独立排名。,YonGPT / 用友；金蝶AI星瀚 / 金蝶,金蝶内部产品线，未见独立主体股权融资披露；不适用独立机构融资核验。,not_applicable,,https://www.kingdee.com/products/cosmic_platform.html,https://app.mokahr.com/campus-recruitment/kingdeehr/166565?locale=zh-CN,,,,只研究金蝶 AI 苍穹具名企业级 AI 平台，不重复建金蝶集团档案，也不与金蝶 AI 星瀚、AI 星空等产品线混为同一编制。平台能力来自金蝶官网产品页。,2026-11-13,https://www.kingdee.com/products/cosmic_platform.html
 laiye,来也科技 / Laiye,06,企业与垂直行业软件,智能自动化、智能文档与数字员工,RPA、智能文档处理、企业智能体平台,分析：与影刀邻近，但产品表达更偏政企规模化治理、人机协同及文档处理，非单一桌面脚本工具。,影刀、弘玑Cyclone,2015年7月成立并获2546万元天使轮；2016年A轮数千万元（微软领投，光速中国、红杉资本跟投），2017年B轮千万美元，2019年B+轮3500万美元，2020年2月C轮4200万美元（光速全球基金、光速中国成长基金联合领投），2021年C+轮5000万美元，2022年C++轮7000万美元。,confirmed_disclosure,北京、上海、深圳、长沙及海外,https://laiye.com/,https://laiye.zhiye.com/home,,mkt@laiye.com,合作咨询,未查到当前公开招聘投递邮箱，优先使用官方招聘入口。B/B+/C+/C++的具名投资方官网未披露，未补写。,2026-11-12,"https://laiye.com/
 https://laiye.com/about
@@ -998,6 +1028,9 @@ https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_CorpInfo/stockid/000333.ph
 https://www.jiemian.com/article/6953535.html"
 moredian,魔点科技 / Moredian,06,企业与垂直行业软件,人工智能办公硬件服务商,杭州魔点科技有限公司，成立于2016年12月底，总部位于浙江杭州。魔点是一家将先进的人工智能技术与行业应用相结合的科技型企业，深耕智能办公、智慧校园和智慧社区等领域。凭借领先的产品化能力和高效的数据服务水平，魔点坚持用互联网、AI思维打造智能硬件，着重打造“智连”能力，实现“人、物、组织”以及生态的智能连接，助推人工智能技术场景化落地，让科技服务于人，让数据创造价值。同时，依托 “云+端”开放OpenAPI的核心模式，魔点赋能各行业实现,分析：投资界企业页将公司描述为「人工智能办公硬件服务商」；同页列出的邻近企业包括3Chat.ai、南栖仙策。此处只作业务对照，不比较技术或商业优劣。,3Chat.ai；南栖仙策,投资界企业档案载：2020-11-26 C轮，金额1.2亿人民币，投资方包括同创伟业、浙大联创投资、陆石投资。,partial,杭州市,https://www.moredian.com,,,,公开渠道未见招聘邮箱,投资界企业档案载成立时间2016年12月14日。注册主体为杭州魔点科技有限公司。本轮信息来自投资界融资事件页；投资方角色未逐家披露的记为 undisclosed，金额未披露不补。,2026-11-12,"https://vc.pedaily.cn/company/40193.html
 https://vc.pedaily.cn/invest/40389.html"
+oneaix,壹沓科技,06,企业与垂直行业软件,供应链与国际物流数字员工,小沓 AI 处理询价、报价、订舱和提单校验。,物流场景可比较邮件与单证识别之后的订舱、履约和人工复核。,达观数据,本次核查聚焦地点与产品，融资轮次待核。,partial,上海总部,https://www.oneaix.com,,,,,本次核查覆盖公司业务和地点，招聘渠道待核。,2026-11-27,"https://www.oneaix.com/cuber
+https://1data-prod.oss-cn-shanghai.aliyuncs.com/file/knowledge/1656488137568.pdf
+https://www.oneaix.com/news/1551"
 powerlaw,幂律智能 / PowerLaw AI,06,企业与垂直行业软件,法律 AI 与合同全生命周期管理,MeCheck、MeFlow、无忧吾律、PowerLawGLM,分析：与循环智能的销售对话、aiXcoder的软件工程不同，聚焦合同审查、法务流程和法律服务。,循环智能、硅心科技,天使轮（2018-03）、Pre-A（2019-12）、A 轮（2021-04，6000 万元，源码领投）与 Pre-B（2023-12，近 8000 万元，蓝驰领投、e签宝跟投，红杉中国、华宇科创、源码、线性、智谱AI 加持）。,partial,北京,https://www.milvai.cn/,https://www.zhipin.com/gongsir/25a357d750036d3e1XV53du7FA~~.html?ka=company-jobs,,contacts@powerlaw.ai,商务合作,官网含加入我们入口，但尚未取得可确认当前投递邮箱。；未查到当前公开招聘投递邮箱，优先使用官方招聘入口。,2026-11-11,"https://www.milvai.cn/
 https://www.lanchivc.com/7296/
 https://www.milvai.cn/
@@ -1065,6 +1098,7 @@ https://www.sohu.com/a/207911864_205169
 https://www.sohu.com/a/230098661_439726
 https://finance.ifeng.com/c/82PHAA6iw1y
 https://www.sohu.com/a/476453306_430392"
+tezign,特赞,06,企业与垂直行业软件,企业营销与用户研究智能体,Atypica 用多智能体模拟群体反馈，MuseAI 辅助创意生产，Clipo 支持短视频生产。,同为企业智能体供应商，特赞更聚焦品牌内容与用户研究。,达观数据,本次核查聚焦地点与产品，融资轮次待核。,partial,上海总部,https://www.tezign.com,,,,,本次核查覆盖公司业务和地点，招聘渠道待核。,2026-11-27,https://www.tezign.com/company
 transwarp,星环科技,06,企业与垂直行业软件,企业级大数据基础软件、分布式数据库与AI基础设施,Transwarp Data Hub、ArgoDB/KunDB、无涯/求索大模型平台,研究方向：企业级大数据基础软件、分布式数据库与AI基础设施。同业比较、市场地位与具体岗位尚待逐项核实；不据此判断招聘开放或个人适配。,待核实同业,科创板上市（688031）；2024年营业收入3.71亿元，同比下降24.31%，仍处亏损。,confirmed_disclosure,上海,https://www.transwarp.cn,,,,,未核实到独立招聘页与招聘邮箱；招聘入口见 channels 中的猎聘/BOSS 页面。,2026-11-03,"https://www.transwarp.cn
 https://www.transwarp.cn/
 https://www.liepin.com/company/7979550/
@@ -1172,12 +1206,14 @@ https://www.36kr.com/p/2316686522904071
 https://www.sohu.com/a/960439798_121123831
 https://www.163.com/dy/article/H9C30UT805118K7K.html"
 shanghui-intelligent,商汤善惠,07,零售、电商与营销应用,零售AI：商品识别算法与无人零售智能柜,无人零售智能柜解决方案、商品识别与运营提效算法,分析：源自商汤集团的零售AI团队，以视觉商品识别和智能柜运营为落地场景；与通用零售SaaS或纯算法授权商不同。,云拿科技；爱笔智能；万店掌,2025-01-20宣布完成A轮融资，金沙江创投领投，微木资本、嘉实基金、金弘基金等跟投；金额未披露。,partial,,,,,,未见公开官网／招聘邮箱,公司源自商汤集团；公开报道未列注册地、官网与招聘入口，网站与联系字段留空。,2026-11-12,http://field.10jqka.com.cn/20250120/c665589457.shtml
-shoplazza,店匠科技 / Shoplazza,07,零售、电商与营销应用,跨境独立站与零售商业基础设施,独立站SaaS、订单/支付/营销、POS、AI运营,分析：与Shulex/QuickCEP是可集成的上下游关系：店匠承载店铺与交易系统，后两者侧重客户互动服务。,Shulex、QuickCEP,官方大事记：2018年Pre-A/A获嘉程、大观、红杉、云九等；2022年C1轮1.5亿美元，软银愿景、Chimera、StepStone等参与。,confirmed_disclosure,深圳及海外,https://www.shoplazza.cn/,https://www.shoplazza.cn/pages/join-us,,cs@shoplazza.com,客户支持,原表将部分机构如云启列入，现按官方历史披露名单写。；未查到当前公开招聘投递邮箱，优先使用官方招聘入口。,2026-10-30,"https://www.shoplazza.cn/pages/about-us
+shoplazza,店匠科技 / Shoplazza,07,零售、电商与营销应用,跨境独立站与零售商业基础设施,独立站建站、订单、支付、营销与 POS。AI 产品包括运营助手 Athena 和生成商品主图、模特图及营销海报的 Lazzastudio。,分析：与Shulex/QuickCEP是可集成的上下游关系：店匠承载店铺与交易系统，后两者侧重客户互动服务。,Shulex、QuickCEP,官方大事记：2018年Pre-A/A获嘉程、大观、红杉、云九等；2022年C1轮1.5亿美元，软银愿景、Chimera、StepStone等参与。,confirmed_disclosure,深圳及海外,https://www.shoplazza.cn/,https://www.shoplazza.cn/pages/join-us,,cs@shoplazza.com,客户支持,原表将部分机构如云启列入，现按官方历史披露名单写。未查到当前公开招聘投递邮箱，优先使用官方招聘入口。,2026-12-12,"https://www.shoplazza.cn/pages/about-us
 https://m.zhipin.com/companys/ddcf41eb4e9388b21HR939q5FA~~.html
 https://www.shoplazza.cn/pages/join-us
 https://www.shoplazza.cn/
 https://www.zhipin.com/gongsi/3b06f8258c8d70971nd60ty0EQ~~.html
-https://www.liepin.com/company/9397306/"
+https://www.liepin.com/company/9397306/
+https://www.shoplazza.cn/
+https://www.shoplazza.cn/pages/join-us"
 shulex,Shulex / 杭州数里行间科技有限公司,07,零售、电商与营销应用,客户服务 Agent 与 VOC 消费者洞察,Shulex AI客服、语音客服、智能服务台、VOC,分析：与QuickCEP的客户互动/营销自动化相邻；Shulex突出客服执行与评论洞察双产品，而非独立站建站。,QuickCEP、晓多科技、店匠科技,2025-03 A轮亿元级，盛大资本领投，北极光创投、Starting Gate Fund跟投。更早轮次本次未取得可核来源。,confirmed_disclosure,杭州及海外等,https://www.shulex.com/,https://www.tanzhi.cn/companies/8554cd7e-6bc6-4bb1-bc47-1c79232c15a7/,,marketing@shulex-tech.com,商务合作（非招聘）,原表“笃行科技”与官方运营主体不一致，已更正为杭州数里行间；邮箱不是投递邮箱。；未查到通用公开投递邮箱。；第三方招聘聚合公司页，非官网自建投递系统；页面contact@tanzhi.cn是平台邮箱，不属于Shulex。,2026-11-11,"https://www.shulex.com/terms.html
 https://www.shulex.com/
 https://finance.ifeng.com/c/8hyza1BTDsm
@@ -1463,11 +1499,12 @@ https://www.donews.com/news/detail/1/6771674.html"
 moqi-intelligent,墨奇智能 / Morphi,08,具身智能与机器人,具身智能：软硬一体的通用家庭机器人,公开产品未披露；口径为具身基座模型、数据闭环与通用家庭机器人,分析：团队来自智能驾驶与跨境物流，强调复用智驾数据闭环到具身系统；与从本体或单一操作切入的团队路线不同。,银河通用；星海图；宇树科技,2026-07-06宣布完成超10亿元天使轮系列融资，阿里巴巴、腾讯联袂投资，蓝驰创投、君联资本、华业天成、高榕资本、中科创星、源码律动、光合创投、柏睿资本、58产业基金等参投。,partial,,https://www.morphi.com/,,,,未见公开官网／招聘邮箱,公开报道未列注册地、官网与招聘入口；网站与联系字段留空。,2026-11-12,"https://news.pedaily.cn/202607/565900.shtml
 https://www.morphi.com/"
 netease-fuxi,网易伏羲 / 网易,08,具身智能与机器人,网易旗下人工智能研究机构与游戏 AI 实验室，研究 AOP 智能体编程、群体智能与具身智能,有灵 AOP 平台、有灵众包、有灵智能体、绘梦天工；《永劫无间》手游游戏 Copilot；灵掘／灵载工程机器人；官网同时列出装载机、挖掘机与数据标注解决方案。,分析：以游戏虚拟世界作为智能体试验场，再向工程机械与具身智能延伸；与只做通用大模型的研究院路径不同，本条不评价技术领先性。,腾讯 Robotics X；网易有道 子曰,网易内部人工智能研究机构，未见独立主体股权融资披露；不适用独立机构融资核验。,not_applicable,,https://fuxi.netease.com/,https://fuxi.netease.com/recruitment,,fuxi@service.netease.com,网易伏羲官网公示的商务合作邮箱,只研究网易伏羲具名研究机构，不重复建网易集团档案，也不把网易有道「子曰」并入本条。负责人与研究方向来自伏羲官网文章；团队完整编制、成立日期未在本次来源中取得。,2026-11-13,https://fuxi.netease.com/database/1200
-nio,蔚来,08,具身智能与机器人,智能电动汽车与自研智能驾驶/座舱,蔚来品牌车型、NIO AD智能驾驶、换电体系、NIO Phone,研究方向：智能电动汽车与自研智能驾驶/座舱。同业比较、市场地位与具体岗位尚待逐项核实；不据此判断招聘开放或个人适配。,待核实同业,纽交所、港交所与新交所上市（NIO/9866）；2024年营收657.32亿元，同比增长18.2%，交付22.197万辆。,confirmed_disclosure,上海,http://www.nio.cn/,,,,,未核实到独立招聘页与招聘邮箱；招聘入口见 channels 中的猎聘/BOSS 页面。,2026-11-03,"https://www.nio.cn
+nio,蔚来,08,具身智能与机器人,智能电动汽车与自研智能驾驶/座舱,蔚来品牌车型、NIO AD智能驾驶、换电体系、NIO Phone,研究方向：智能电动汽车与自研智能驾驶/座舱。同业比较、市场地位与具体岗位尚待逐项核实；不据此判断招聘开放或个人适配。,待核实同业,纽交所、港交所与新交所上市（NIO/9866）；2024年营收657.32亿元，同比增长18.2%，交付22.197万辆。,confirmed_disclosure,上海,http://www.nio.cn/,https://www.nio.com/careers,,,,官网提供全球招聘入口，国内招聘平台见渠道列表。,2026-11-03,"https://www.nio.cn
 http://www.nio.cn/
 https://www.liepin.com/company/8524725/
 https://www.zhipin.com/gongsi/c61d023bc6632dd91XZy2dQ~.html
-https://finance.sina.com.cn/tech/csj/2025-03-21/doc-ineqmmwh2752537.shtml"
+https://finance.sina.com.cn/tech/csj/2025-03-21/doc-ineqmmwh2752537.shtml
+https://www.nio.com/careers"
 noematrix,穹彻智能,08,具身智能与机器人,以力为中心的具身基础模型与通用机器人大脑,Noe-0；无本体数据与机器人应用工具平台,分析：相较本体整机厂，突出力交互、无本体数据和可适配机器人的智能系统。,星海图；自变量机器人；千寻智能,官网披露 2026-02-10 A 轮数亿元人民币（C 资本领投）与 2026-06-18 新一轮数亿元战略投资（上海交大 AI 未来基金、上海创之智、无锡数据集团、一村资本等）；更早轮次未逐项核到。,confirmed_disclosure,上海,https://www.noematrix.ai/,https://www.noematrix.ai/join-us,hr@noematrix.cn,,未查到通用邮箱,邮箱为公开招聘渠道；岗位及开放状态以招聘页面为准。,2026-11-11,"https://www.noematrix.ai/
 https://www.noematrix.ai/about
 https://www.noematrix.ai/join-us
@@ -1600,7 +1637,7 @@ https://www.163.com/dy/article/JV2O3CH305118K7K.html
 https://www.ulsrobotics.com/h-col-101.html
 https://cn.linkedin.com/in/%E6%8C%AF%E5%8D%8E-%E5%BE%90-a3203436
 https://www.ulsrobotics.com/h-col-101.html"
-unitree,宇树科技,08,具身智能与机器人,消费级与行业级足式、人形机器人本体,Go / B系列四足；G1 / H系列人形；机械臂,分析：相较模型优先的具身公司，宇树突出足式硬件、运动控制、标准化产品与开发接口。,智元机器人；逐际动力；傅利叶,官网披露2024年2月完成B2轮，金额近10亿元人民币，美团、金石投资、源码资本投资，深创投、中网投、容亿、敦鸿、米达钧石跟投；2025年6月完成近7亿元C轮，中国移动、腾讯、锦秋、阿里、蚂蚁、吉利资本共同领投。公司已于2026年8月19日在上交所科创板上市（688836），故本轮改列现有巨头。历史投资背景不等于当前完整股东名册。,confirmed_disclosure,杭州总部；深圳、上海,https://www.unitree.com/,https://www.unitree.com/position/,hr@unitree.com,sales_global@unitree.com,销售,邮箱为公开招聘渠道；岗位及开放状态以招聘页面为准。,2026-11-11,"https://www.unitree.com/operate/company/
+unitree,宇树科技,08,具身智能与机器人,消费级与行业级足式、人形机器人本体,Go / B系列四足；G1 / H系列人形；机械臂,分析：相较模型优先的具身公司，宇树突出足式硬件、运动控制、标准化产品与开发接口。,智元机器人；逐际动力；傅利叶,官网披露2024年2月完成B2轮，金额近10亿元人民币，美团、金石投资、源码资本投资，深创投、中网投、容亿、敦鸿、米达钧石跟投；2025年6月完成近7亿元C轮，中国移动、腾讯、锦秋、阿里、蚂蚁、吉利资本共同领投。公司已于2026年8月19日在上交所科创板上市（688836），故本轮改列现有巨头。历史投资背景不等于当前完整股东名册。,confirmed_disclosure,杭州总部；深圳、上海,https://www.unitree.com/,https://www.unitree.com/cn/position/,hr@unitree.com,sales_global@unitree.com,销售,邮箱为公开招聘渠道；岗位及开放状态以招聘页面为准。,2026-11-11,"https://www.unitree.com/operate/company/
 https://www.unitree.com/cn/contact/
 https://www.unitree.com/position/
 https://www.zhipin.com/gongsi/fb3f028badcf880b1nZ409u5FVc~.html
@@ -1609,7 +1646,8 @@ https://www.tmtpost.com/8193897.html
 https://www.unitree.com/about/
 https://www.36kr.com/p/3945791947357315
 https://www.21jingji.com/article/20250623/herald/a5517493cf2a0ac7c47702b8c9cf46d0.html
-https://query.sse.com.cn/sseQuery/commonQuery.do?sqlId=COMMON_SSE_CP_GPJCTPZ_GPLB_GP_L&isPagination=true&pageHelp.pageSize=2000&pageHelp.pageNo=2&pageHelp.beginPage=2&pageHelp.cacheSize=1&pageHelp.endPage=2"
+https://query.sse.com.cn/sseQuery/commonQuery.do?sqlId=COMMON_SSE_CP_GPJCTPZ_GPLB_GP_L&isPagination=true&pageHelp.pageSize=2000&pageHelp.pageNo=2&pageHelp.beginPage=2&pageHelp.cacheSize=1&pageHelp.endPage=2
+https://www.unitree.com/cn/position/"
 weilai-buyuan,未来不远（Futuring Robot）,08,具身智能与机器人,面向 C 端家庭场景的通用机器人,AVLA 端到端模型、家庭通用机器人,分析：公开定位为 C 端家庭场景通用机器人，强调动态家庭环境中的端到端模型与原子技能组合；暂未见规模化出货披露。,宇树科技；银河通用,2026-01-13 天使轮 2 亿元，真格基金领投，联新资本、源来资本及掌门部分老股东跟投。,confirmed_disclosure,,https://futuringrobot.com/,,,,未见公开官网／招聘页,创始人兼 CEO 张翼；2022 年创立；2025 年下半年起进入超过 200 个真实家庭（公司口径）。,2026-11-12,"https://www.163.com/dy/article/KJ5CT27K05198R3E.html
 https://futuringrobot.com/"
 weride,文远知行 WeRide,08,具身智能与机器人,L2至L4级自动驾驶技术及Robotaxi、Robobus、Robosweeper、Robovan等产品,官网产品页列 ROBOTAXI GXR、ROBOBUS LCR 2.0、WRD 3.0 一段式端到端 ADAS、ROBOSWEEPER S1、ROBOVAN W5；About 页称业务覆盖13个国家60多个城市，并在中国、阿联酋、新加坡、法国、瑞士、沙特、比利时、美国八个市场取得自动驾驶许可。,分析：文远知行以多品类自动驾驶产品跨城市运营，属于独立自动驾驶公司；创始人有百度自动驾驶履历，但本条不把履历写成百度分拆或持股关系。,小马智行 Pony.ai；元戎启行 DeepRoute.ai,公司官网 About 页称 WeRide 为 NASDAQ: WRD、HKEX: 0800 双重主要上市公司；本轮未核对招股书或逐轮融资披露，不建 rounds。,partial,官网 About 页称业务覆盖13个国家60多个城市；未在本次核验中列出单一总部地址。,https://www.weride.ai/,https://www.weride.ai/careers,,,,本条是前百度自动驾驶成员创办的独立公司档案，不修改百度集团档案。创始人履历、成立年份、上市地与业务覆盖来自公司官网 About 页；产品名称来自官网导航。未取得具体融资金额与完整股东名单，相关字段留空。,2026-11-13,"https://www.weride.ai/about

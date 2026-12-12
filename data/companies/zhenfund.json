@@ -27,7 +27,7 @@
     ],
     "labelled_at": "2026-11-11"
   },
-  "focus": "以人为起点的早期科技投资；AI模型、Agent、机器人、芯片等均有案例。",
+  "focus": "以创始人为起点的天使与早期投资。官网披露的 AI 相关早期案例包括月之暗面、Manus、Genspark、地平线和沐曦股份。",
   "stage": "天使及早期；不将全部组合公司后续大额轮次都视为其参与。",
   "representative_cases": [
     {
@@ -60,7 +60,7 @@
   ],
   "recent_activity": "2026-03-09真格署名文章披露非夕新一轮融资并说明2017年参与A轮；文章泛称老股东跟投，未逐一确认真格本轮出资，故仅作为当前组合与投后活动证据。官网旧版索引另有2026-01-12未来不远天使项目融资新闻。",
   "why_follow": "编辑分析：适合观察创始人尚早、产品路线仍在形成时的判断，AI模型和Agent案例覆盖较广。",
-  "difference": "编辑分析：相较以成长轮和并购为主的平台，真格更侧重天使阶段人才判断；创始人的创业经历和机构投资成绩应分别看待。",
+  "difference": "编辑分析：相较以成长轮和并购为主的平台，真格更侧重天使阶段人才判断；创始人的创业经历和机构投资成绩应分别看待。 真格与十字路口 Crossing 联合发起 Token Grant，向已做出第一版 AI 产品的入选团队提供每项人民币 5 万元的算力支持。",
   "contacts": {
     "website": "https://www.zhenfund.com/",
     "careers_url": "https://zhenfund.jobs.feishu.cn/",
@@ -74,9 +74,9 @@
       "id": "s01",
       "title": "真格基金介绍",
       "url": "https://www.zhenfund.com/zh/about",
-      "supports": "2011年成立、早期投资及小红书、地平线等案例",
+      "supports": "2011年成立、早期投资及小红书、地平线等案例；亦列出早期陪伴的月之暗面、Manus、Genspark、沐曦股份等 AI 相关项目。",
       "published_date": null,
-      "checked_at": "2026-10-30"
+      "checked_at": "2026-12-12"
     },
     {
       "id": "s02",
@@ -159,9 +159,17 @@
       "supports": "真格基金：投中2024年度中国最佳早期创业投资机构TOP50第1名",
       "published_date": "2025-04-18",
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s12",
+      "title": "真格基金官网｜Token Grant",
+      "url": "https://www.zhenfund.com/zh/about/2082026826976333824",
+      "supports": "核实联合发起方、面向已做出首版 AI 产品的创业者，以及每个入选项目人民币 5 万元算力支持的项目规则。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
-  "checked_at": "2026-11-11",
+  "checked_at": "2026-12-12",
   "organization_type": "investment_firm",
   "targeting": {
     "kind": "editorial_assessment",

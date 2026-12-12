@@ -4,7 +4,7 @@
 
 [返回索引](../README.md) · [原始 JSON](../../companies/alibaba-cloud.json)
 
-机构／项目 ID：`alibaba-cloud` · 主赛道：02 算力与基础设施 · 核查日期：2026-11-13
+机构／项目 ID：`alibaba-cloud` · 主赛道：02 算力与基础设施 · 核查日期：2026-12-12
 
 **目标标记：** 已有玩家／后续 · incumbent（编辑归类，2026-11-13）
 
@@ -26,7 +26,7 @@
 
 **细分方向：** 云侧AI基础设施与模型服务，包括百炼MaaS、模型训练推理与通义模型API
 
-百炼大模型服务平台、PAI、Qwen API、模型训练/调优/部署/推理服务；官方文档称提供文本、视觉、语音、全模态及向量模型API。
+百炼大模型服务平台、PAI、Qwen API、模型训练／调优／部署／推理服务。2026 年云栖大会公布 AgentCore（企业智能体构建、运行与管理）、Agent Security Center 和 Agent Context（实时上下文与长期记忆）。百炼 Token Plan 于 11 月 16 日接入 Qwen4-Max，个人版和团队版均支持。
 
 **城市记录：** 杭州；岗位城市以阿里云招聘官网为准
 
@@ -85,3 +85,5 @@
 | s03 | [周靖人，阿里史上第一位首席科学家](https://www.36kr.com/p/3844515262761225) | 2026-04-08李飞飞从周靖人手中接过阿里云CTO岗位；阿里AI组织调整与Token Foundry成立。 | 2026-06-09 | 2026-11-13 |
 | s04 | [阿里巴巴集团官网：达摩院成立里程碑页（页脚业务入口）](https://ali-home.alibaba.com/about-alibaba-memorabilia-1494029069296074752) | 阿里巴巴集团官网页脚将阿里云列为集团业务入口之一。 | 未标明 | 2026-11-13 |
 | s05 | [Alibaba Cloud 国际官网页脚列出 Twitter/X @alibaba_cloud](https://www.alibabacloud.com/) | 2026-11-13 读取国际官网页脚社交栏，Twitter/X 链接为 https://www.twitter.com/alibaba_cloud。该账号为金标组织号，显示名 Alibaba Cloud，约 120 万关注，2015 年创建。 | 未标明 | 2026-11-13 |
+| s06 | [阿里云：2026 云栖大会全栈 AI 战略路线图](https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy?_p_lc=1) | 阿里云在云栖大会公布面向模型、智能体运行及上下文的云服务升级，包含 AgentCore、Agent Security Center 与 Agent Context。 | 2026-09-22 | 2026-12-12 |
+| s07 | [阿里云百炼：Token Plan 产品更新](https://www.alibabacloud.com/help/en/model-studio/token-plan-product-updates) | 2026-11-16 更新条目确认 Qwen4-Max 接入个人版和团队版；11 月 25 日预览版退役，原模型 ID 路由至正式版。 | 未标明 | 2026-12-12 |

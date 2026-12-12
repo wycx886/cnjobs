@@ -7,7 +7,7 @@
   ],
   "category_id": "06",
   "focus": "文档智能、OCR 与商业数据 AI",
-  "products": "扫描全能王、名片全能王、启信宝；企业文档解析",
+  "products": "面向个人提供扫描全能王、名片全能王和启信宝，面向企业提供多模态文本识别与文档解析模块。",
   "locations_text": "上海",
   "comparison": {
     "kind": "editorial_analysis",
@@ -28,7 +28,7 @@
     "other_email_purpose": "投资者关系（非招聘）"
   },
   "notes": "未查到当前公开招聘投递邮箱，优先使用官方招聘入口。",
-  "checked_at": "2026-10-30",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -79,6 +79,15 @@
       "supports": "公开企业主页主体：合合信息；只核验入口归属，不表示具体岗位开放。",
       "published_date": null,
       "checked_at": "2026-10-31"
+    },
+    {
+      "id": "s07",
+      "scope": "organization",
+      "title": "合合信息官网｜公司与产品介绍",
+      "url": "https://www.intsig.com/join",
+      "supports": "面向个人提供扫描全能王、名片全能王和启信宝，面向企业提供多模态文本识别与文档解析模块。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

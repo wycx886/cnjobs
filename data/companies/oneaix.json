@@ -1,0 +1,78 @@
+{
+  "schema_version": 3,
+  "organization_type": "operating_organization",
+  "id": "oneaix",
+  "name": "壹沓科技",
+  "aliases": [
+    "ONEAIX"
+  ],
+  "category_id": "06",
+  "focus": "供应链与国际物流数字员工",
+  "products": "小沓 AI 处理询价、报价、订舱和提单校验。",
+  "locations_text": "上海总部",
+  "comparison": {
+    "kind": "editorial_analysis",
+    "summary": "物流场景可比较邮件与单证识别之后的订舱、履约和人工复核。",
+    "peer_names": [
+      "达观数据"
+    ]
+  },
+  "investment": {
+    "summary": "本次核查聚焦地点与产品，融资轮次待核。",
+    "verification_status": "partial"
+  },
+  "contacts": {
+    "website": "https://www.oneaix.com",
+    "careers_url": null,
+    "recruitment_email": null,
+    "other_email": null,
+    "other_email_purpose": null
+  },
+  "notes": "本次核查覆盖公司业务和地点，招聘渠道待核。",
+  "checked_at": "2026-11-27",
+  "sources": [
+    {
+      "id": "s01",
+      "scope": "organization",
+      "title": "小沓 AI 供应链物流数字员工",
+      "url": "https://www.oneaix.com/cuber",
+      "supports": "物流数字员工与业务流程。",
+      "published_date": null,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "s02",
+      "scope": "organization",
+      "title": "壹沓科技公司介绍",
+      "url": "https://1data-prod.oss-cn-shanghai.aliyuncs.com/file/knowledge/1656488137568.pdf",
+      "supports": "公司自述总部位于上海。",
+      "published_date": null,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "s03",
+      "scope": "organization",
+      "title": "康奈馨供应链合作案例",
+      "url": "https://www.oneaix.com/news/1551",
+      "supports": "订舱与人工复核场景。",
+      "published_date": null,
+      "checked_at": "2026-11-27"
+    }
+  ],
+  "provenance": {
+    "original_name": "壹沓科技",
+    "original_track": "06",
+    "original_subtrack": "供应链与国际物流数字员工"
+  },
+  "targeting": {
+    "kind": "editorial_assessment",
+    "player_group": "incumbent",
+    "wave": "later",
+    "rationale": "已有具体商业产品并服务企业工作流程。小沓 AI 处理询价、报价、订舱和提单校验。",
+    "source_ids": [
+      "s01"
+    ],
+    "labelled_at": "2026-11-27"
+  },
+  "channels": []
+}

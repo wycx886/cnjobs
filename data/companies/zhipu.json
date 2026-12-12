@@ -10,7 +10,7 @@
   ],
   "category_id": "01",
   "focus": "通用基座模型、模型服务与智能体",
-  "products": "GLM、BigModel、智谱清言、CogAgent、CodeGeeX",
+  "products": "GLM 系列（代表模型 GLM-5.4）、BigModel、智谱清言、AutoClaw、CogAgent、CodeGeeX",
   "locations_text": "北京；招聘页另列上海、杭州、深圳、成都、吉隆坡",
   "comparison": {
     "kind": "editorial_analysis",
@@ -693,7 +693,7 @@
     "other_email_purpose": "投资者关系邮箱（非招聘）"
   },
   "notes": "招聘邮箱来自2024年技术团队公开招聘，历史渠道，建议优先官网社招。轮次、金额与投资方以港交所招股书为准，不等于上市后完整股东名册；招股书另载2022年1月天使轮由北京创新智源以知识产权作价约人民币20.37百万元认购，属非现金出资，未单列为融资轮次。",
-  "checked_at": "2026-11-11",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -816,6 +816,22 @@
       "supports": "官网关于页：智谱（Z.AI）成立于2019年，由清华大学计算机系知识工程实验室（KEG）技术成果转化而来；页脚主体为北京智谱华章科技股份有限公司，并提供投资者关系邮箱。",
       "published_date": null,
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s15",
+      "title": "Z.ai 官方研究博客｜GLM-5.4",
+      "url": "https://z.ai/blog/glm-5.4?lang=en",
+      "supports": "介绍旗舰模型 GLM-5.4 及其 Loop Transformer 架构，研发方向涵盖通用编程任务。",
+      "published_date": "2026-11-23",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "s16",
+      "title": "Z.ai AutoClaw 官方博客｜GLM-5.4 上线 AutoClaw",
+      "url": "https://autoclaw.z.ai/en/blog/model/GLM-5.4",
+      "supports": "GLM-5.4 上线 AutoClaw，支持原生视觉、1M token 上下文，并可通过 GLM Coding Plan 使用。",
+      "published_date": "2026-12-03",
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

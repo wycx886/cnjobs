@@ -8,7 +8,7 @@
   ],
   "category_id": "01",
   "focus": "多模态基础模型与全球消费应用",
-  "products": "MiniMax 模型/API、海螺AI、Talkie/星野",
+  "products": "MiniMax M4、H3-Image、MiniMax Code 与开发者 API、海螺 AI、Talkie/星野",
   "locations_text": "上海、北京",
   "comparison": {
     "kind": "editorial_analysis",
@@ -130,7 +130,7 @@
     "other_email_purpose": "投资者关系邮箱（非招聘）"
   },
   "notes": "未查到可核验的公开招聘投递邮箱；优先使用招聘入口。",
-  "checked_at": "2026-11-12",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -205,6 +205,22 @@
       "supports": "2025-12-31 基石投资轮 3.5 亿美元，投资方含博裕资本",
       "published_date": null,
       "checked_at": "2026-11-12"
+    },
+    {
+      "id": "s10",
+      "title": "MiniMax 官方研究博客｜MiniMax M4",
+      "url": "https://www.minimax.io/blog/m4",
+      "supports": "发布原生多模态旗舰模型 MiniMax M4，支持 1M token 上下文，可通过 MiniMax API 和 MiniMax Code 体验。",
+      "published_date": "2026-12-04",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "s11",
+      "title": "MiniMax 官方研究博客｜MiniMax H3-Image",
+      "url": "https://www.minimax.io/blog/minimax-h3-image",
+      "supports": "发布开放权重图像模型 H3-Image，支持文生图、参考图生成和图像编辑，通过 MiniMax API、MiniMax Code 和海螺 AI 提供。",
+      "published_date": "2026-11-11",
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

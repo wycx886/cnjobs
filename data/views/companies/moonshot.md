@@ -4,7 +4,7 @@
 
 [返回索引](../README.md) · [原始 JSON](../../companies/moonshot.json)
 
-机构／项目 ID：`moonshot` · 主赛道：01 基础模型 · 核查日期：2026-11-11
+机构／项目 ID：`moonshot` · 主赛道：01 基础模型 · 核查日期：2026-12-12
 
 **目标标记：** 第一波候选 · new_entrant（编辑归类，2026-10-31）
 
@@ -18,7 +18,7 @@
 
 **细分方向：** 通用模型、个人助手与代码Agent
 
-Kimi、Kimi Code、模型API
+Kimi、Kimi Work、Kimi Code、Kimi API，代表模型 Kimi K3.1 Pro 及其 Highspeed 版
 
 **城市记录：** 北京、上海
 
@@ -83,3 +83,5 @@ Kimi、Kimi Code、模型API
 | s09 | [月之暗面（公司）（中文维基百科条目）](https://zh.wikipedia.org/wiki/%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2_(%E5%85%AC%E5%8F%B8)) | 条目记“创办人 杨植麟”“代表人物 杨植麟、周昕宇和吴育昕”，公司由清华大学交叉信息研究院的杨植麟、周昕宇和吴育昕等人于2023年3月创立。 | 未标明 | 2026-11-11 |
 | s10 | [Moonshot AI（English Wikipedia）](https://en.wikipedia.org/wiki/Moonshot_AI) | 信息框记 Founders: Yang Zhilin, Zhou Xinyu, Wu Yuxin；Key people: Yang Zhilin (CEO)。 | 未标明 | 2026-11-11 |
 | s11 | [36氪项目库｜月之暗面](https://pitchhub.36kr.com/project/2298265962431748) | 融资历史：2024-08 B 轮超 3 亿美元、2025-12 C 轮 5 亿美元、2026-02 C+ 轮超 7 亿美元、2026-05 D 轮 20 亿美元、2026-06 D+ 轮及各自投资方 | 未标明 | 2026-11-11 |
+| s12 | [Kimi 官方技术博客｜Introducing Kimi K3.1 Pro](https://www.kimi.com/en/blog/kimi-k3-1-pro) | K3.1 Pro 支持 1M token 上下文，标准版及 Highspeed 版通过 Kimi、Kimi Work、Kimi Code 和 Kimi API 提供。 | 未标明 | 2026-12-12 |
+| s13 | [Kimi Code 官方文档｜更新日志](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html) | Kimi Code 于 2026-10-23 宣布 K3.1 Pro 系列全面上线，并推出 Highspeed 版。 | 未标明 | 2026-12-12 |

@@ -1,0 +1,60 @@
+{
+  "schema_version": 3,
+  "organization_type": "operating_organization",
+  "id": "tezign",
+  "name": "特赞",
+  "aliases": [
+    "Tezign"
+  ],
+  "category_id": "06",
+  "focus": "企业营销与用户研究智能体",
+  "products": "Atypica 用多智能体模拟群体反馈，MuseAI 辅助创意生产，Clipo 支持短视频生产。",
+  "locations_text": "上海总部",
+  "comparison": {
+    "kind": "editorial_analysis",
+    "summary": "同为企业智能体供应商，特赞更聚焦品牌内容与用户研究。",
+    "peer_names": [
+      "达观数据"
+    ]
+  },
+  "investment": {
+    "summary": "本次核查聚焦地点与产品，融资轮次待核。",
+    "verification_status": "partial"
+  },
+  "contacts": {
+    "website": "https://www.tezign.com",
+    "careers_url": null,
+    "recruitment_email": null,
+    "other_email": null,
+    "other_email_purpose": null
+  },
+  "notes": "本次核查覆盖公司业务和地点，招聘渠道待核。",
+  "checked_at": "2026-11-27",
+  "sources": [
+    {
+      "id": "s01",
+      "scope": "organization",
+      "title": "关于特赞",
+      "url": "https://www.tezign.com/company",
+      "supports": "上海总部、产品与企业服务范围。",
+      "published_date": null,
+      "checked_at": "2026-11-27"
+    }
+  ],
+  "provenance": {
+    "original_name": "特赞",
+    "original_track": "06",
+    "original_subtrack": "企业营销与用户研究智能体"
+  },
+  "targeting": {
+    "kind": "editorial_assessment",
+    "player_group": "incumbent",
+    "wave": "later",
+    "rationale": "已有具体商业产品并服务企业工作流程。Atypica 用多智能体模拟群体反馈，MuseAI 辅助创意生产，Clipo 支持短视频生产。",
+    "source_ids": [
+      "s01"
+    ],
+    "labelled_at": "2026-11-27"
+  },
+  "channels": []
+}

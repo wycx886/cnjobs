@@ -9,7 +9,7 @@
   ],
   "category_id": "01",
   "focus": "医疗增强模型与AI家庭医生",
-  "products": "百小医、Baichuan-M3、模型API",
+  "products": "百小医、医疗增强模型 Baichuan-M3、M3 Plus、M4 及模型 API。M4 面向连续医疗服务，36 氪于 2026 年 11 月报道其接入山东省医疗健康人工智能服务平台。",
   "locations_text": "北京",
   "comparison": {
     "kind": "editorial_analysis",
@@ -109,7 +109,7 @@
     "other_email_purpose": "商务联系（非招聘；公开档案所列）"
   },
   "notes": "未查到可核验的公开招聘投递邮箱；优先使用招聘入口。",
-  "checked_at": "2026-11-11",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -169,6 +169,30 @@
       "supports": "「百川智能成立于2023年3月24日，由前搜狗公司创始人兼CEO王小川创立」",
       "published_date": null,
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s08",
+      "title": "百川智能：Baichuan-M4 技术报告",
+      "url": "https://arxiv.org/abs/2606.08982",
+      "supports": "M4 为面向连续医疗服务的医疗智能体系统",
+      "published_date": "2026-06-08",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "s09",
+      "title": "36氪：百川医疗增强大模型接入山东省医疗健康人工智能服务平台",
+      "url": "https://www.36kr.com/newsflashes/4092199518667529",
+      "supports": "Baichuan-M4 接入省级平台并成为其循证底座模型",
+      "published_date": "2026-11-30",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "s10",
+      "title": "百川大模型开放平台定价",
+      "url": "https://platform.baichuan-ai.com/prices",
+      "supports": "Baichuan-M3 与 M3 Plus 的 API 供给",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

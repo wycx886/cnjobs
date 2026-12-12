@@ -155,6 +155,15 @@
       "supports": "启明创投：投中2024年度中国最佳创业投资机构TOP100第5名",
       "published_date": "2025-04-18",
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s13",
+      "scope": "channel",
+      "title": "启明创投｜工作",
+      "url": "https://www.qimingvc.com/cn/careers",
+      "supports": "包含历史岗位和实习公告，请逐条确认截止日期。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "checked_at": "2026-11-11",
@@ -170,7 +179,26 @@
     ],
     "labelled_at": "2026-10-31"
   },
-  "channels": [],
+  "channels": [
+    {
+      "id": "ch-careers-qiming",
+      "layer": "official",
+      "platform": "careers",
+      "url": "https://www.qimingvc.com/cn/careers",
+      "purpose": "recruitment",
+      "owner": {
+        "scope": "organization",
+        "name": "启明创投（Qiming Venture Partners）",
+        "role": null
+      },
+      "verification_status": "confirmed",
+      "checked_at": "2026-12-12",
+      "source_ids": [
+        "s13"
+      ],
+      "notes": "包含历史岗位和实习公告，请逐条确认截止日期。"
+    }
+  ],
   "people": [
     {
       "name": "邝子平",

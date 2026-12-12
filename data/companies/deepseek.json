@@ -9,7 +9,7 @@
   ],
   "category_id": "01",
   "focus": "通用与推理基础模型、开源模型与API",
-  "products": "DeepSeek模型、聊天应用、开发者API",
+  "products": "DeepSeek-V4.1-Flash、DeepSeek-V4-Pro、DeepSeek 聊天网页及 App、开发者模型与应用 API",
   "locations_text": "杭州；岗位城市以招聘官网为准",
   "comparison": {
     "kind": "editorial_analysis",
@@ -93,7 +93,7 @@
     "other_email_purpose": "API服务咨询（非招聘）"
   },
   "notes": "融资是媒体引述知情人士，不能写成公司已官宣；原表国家基金/腾讯等名单及CFO说法未逐项确认。API邮箱非招聘，来自公开产品服务资料；本次未写入结构化融资轮次：路透2026-10-22报道的约1000亿元融资为知情人士消息、非公司公告，不符合写入条件。",
-  "checked_at": "2026-11-12",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -178,6 +178,22 @@
       "supports": "2026-10-30 B 轮 1055 亿元，投资方含 CPE源峰、博裕资本、中芯聚源",
       "published_date": null,
       "checked_at": "2026-11-12"
+    },
+    {
+      "id": "s11",
+      "title": "DeepSeek 官方 API 文档｜变更日志",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "supports": "2026-11-13 开放联网搜索、文件输入和网址读取等应用 API，另提供独立的搜索、网页抓取、OCR、语音识别及语音合成接口。2026-10-17 的记录注明网页、App 与 Flash API 升级至 DeepSeek-V4.1-Flash-1017。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "s12",
+      "title": "DeepSeek 官方 API 文档｜模型与定价",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "supports": "API 列出 DeepSeek-V4.1-Flash-1017 与 DeepSeek-V4-Pro-0813，均支持 1M token 上下文，其中 Flash 支持视觉输入。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

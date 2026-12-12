@@ -4,7 +4,7 @@
 
 [返回索引](../README.md) · [原始 JSON](../../companies/volcengine-ark.json)
 
-机构／项目 ID：`volcengine-ark` · 主赛道：02 算力与基础设施 · 核查日期：2026-11-13
+机构／项目 ID：`volcengine-ark` · 主赛道：02 算力与基础设施 · 核查日期：2026-12-12
 
 **目标标记：** 已有玩家／后续 · incumbent（编辑归类，2026-11-13）
 
@@ -26,7 +26,7 @@
 
 **细分方向：** 字节跳动火山引擎面向企业的模型服务平台，提供大模型 API、推理服务与模型体验入口
 
-火山方舟（Ark）官方文档展示模型调用示例（如 doubao-seed-2-1-pro-260915）、API 接入地址与模型列表入口；文档首页同时列出 Doubao Seedance 2.5、Doubao Seed Evolving、Doubao Seedream 5.5 等模型。字节跳动官方新闻稿称 Seedance 2.0 发布后上线火山方舟体验中心，模型 API 计划在 2 月中下旬上线火山方舟。官方未在本轮页面披露平台用户量或收入。
+火山方舟（Ark）提供火山引擎多厂商模型 API。官方公告列出豆包 Seed 2.1 Pro、Seed Evolving、Seedance 2.5 系列及 Seedream 5.5。2026 年 11 月新增豆包 Seedance 2.5 Flash 视频生成和 Seed-Audio 1.5 音频生成模型，12 月新增智谱 GLM-5.4 深度思考模型（glm-5-4-261123）。
 
 **城市记录：** 未查到公开记录
 
@@ -71,3 +71,4 @@
 | s03 | [字节跳动 Seed：模型](https://seed.bytedance.com/zh/models) | Seed 官方模型页列 Seed2.1、Seedance 2.5、Seedream 5.5、SeedRealtime、Seed Audio 1.0、Seed GR-RL 等，并提供「获取 API」链接到火山引擎；支持 Seed 与方舟的模型供给关系。 | 未标明 | 2026-11-13 |
 | s04 | [字节跳动：豆包视频生成模型 Seedance 2.0 发布，豆包、即梦接入](https://www.bytedance.com/zh/newsroom/dreamina-seedance-2) | 字节跳动官方新闻稿称 Seedance 2.0 上线火山方舟体验中心，API 计划在 2 月中下旬上线火山方舟；支持方舟作为集团模型服务平台。 | 2026-02-12 | 2026-11-13 |
 | s05 | [字节跳动：产品与服务](https://www.bytedance.com/zh/products-services) | 字节跳动官网将火山引擎描述为「字节跳动旗下面向中国市场的云与 AI 服务平台」；支持母平台关系与云／AI 定位。 | 未标明 | 2026-11-13 |
+| s06 | [火山方舟：模型发布公告](https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement) | 官方公告更新于 2026-12-10，11 月条目列出 Seedance 2.5 Flash 和 Seed-Audio 1.5，12 月条目列出智谱 GLM-5.4，支持多厂商模型供应与新增模态。 | 未标明 | 2026-12-12 |

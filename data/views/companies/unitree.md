@@ -39,7 +39,7 @@ Go / B系列四足；G1 / H系列人形；机械臂
 | 类型 | 记录 |
 | --- | --- |
 | 官网 | [https://www.unitree.com/](https://www.unitree.com/) |
-| 招聘入口 | [https://www.unitree.com/position/](https://www.unitree.com/position/) |
+| 招聘入口 | [https://www.unitree.com/cn/position/](https://www.unitree.com/cn/position/) |
 | 招聘投递邮箱 | hr@unitree.com |
 | 其他公开邮箱 | sales_global@unitree.com |
 | 其他邮箱用途 | 销售 |
@@ -52,6 +52,7 @@ Go / B系列四足；G1 / H系列人形；机械臂
 | --- | --- | --- | --- | --- | --- |
 | Layer 2 招聘平台 | boss_zhipin / recruitment | [入口](https://www.zhipin.com/gongsi/fb3f028badcf880b1nZ409u5FVc~.html) | 宇树科技 | 2026-10-31 | confirmed / s04 |
 | Layer 2 招聘平台 | liepin / recruitment | [入口](https://www.liepin.com/company/9328741/) | 宇树科技 | 2026-10-31 | confirmed / s05 |
+| Layer 1 官方 | careers / recruitment | [入口](https://www.unitree.com/cn/position/) | 宇树科技 | 2026-12-12 | confirmed / s11；中文招聘页列出机器人、Agent 和大模型相关岗位要求。 |
 
 核验的是公开入口与主体归属，不表示岗位仍开放，也不授权发送或投递。
 
@@ -81,3 +82,4 @@ Go / B系列四足；G1 / H系列人形；机械臂
 | s08 | [36氪/投资界：十年，王兴兴逆袭：宇树4000亿](https://www.36kr.com/p/3945791947357315) | 王兴兴1990年生于浙江宁波，上海大学读研期间做出四足机器人XDog，2016年毕业后入职大疆两个多月即辞职创业，创办宇树。 | 2026-08-19 | 2026-11-11 |
 | s09 | [69.72亿元资金流向：机器人、生物医药赛道融资活跃，联影智能完成10亿元A轮融资｜21私募投融资周报](https://www.21jingji.com/article/20250623/herald/a5517493cf2a0ac7c47702b8c9cf46d0.html) | 21世纪经济报道周报：宇树科技完成由中国移动、腾讯、锦秋、阿里、蚂蚁和吉利资本共同领投的近7亿元C轮融资。 | 2025-06-23 | 2026-11-11 |
 | s10 | [上海证券交易所 上市公司列表（宇树科技 688836）](https://query.sse.com.cn/sseQuery/commonQuery.do?sqlId=COMMON_SSE_CP_GPJCTPZ_GPLB_GP_L&isPagination=true&pageHelp.pageSize=2000&pageHelp.pageNo=2&pageHelp.beginPage=2&pageHelp.cacheSize=1&pageHelp.endPage=2) | 上交所股票列表数据：公司简称“宇树科技”、A股代码688836、上市板块为科创板（LIST_BOARD=2）、上市日期20260819、公司全称“宇树科技股份有限公司”。 | 未标明 | 2026-11-11 |
+| s11 | [宇树科技｜招贤纳士](https://www.unitree.com/cn/position/) | 中文招聘页列出机器人、Agent 和大模型相关岗位要求。 | 未标明 | 2026-12-12 |

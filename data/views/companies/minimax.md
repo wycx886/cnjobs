@@ -4,7 +4,7 @@
 
 [返回索引](../README.md) · [原始 JSON](../../companies/minimax.json)
 
-机构／项目 ID：`minimax` · 主赛道：01 基础模型 · 核查日期：2026-11-12
+机构／项目 ID：`minimax` · 主赛道：01 基础模型 · 核查日期：2026-12-12
 
 **目标标记：** 第一波候选 · new_entrant（编辑归类，2026-11-11）
 
@@ -18,7 +18,7 @@
 
 **细分方向：** 多模态基础模型与全球消费应用
 
-MiniMax 模型/API、海螺AI、Talkie/星野
+MiniMax M4、H3-Image、MiniMax Code 与开发者 API、海螺 AI、Talkie/星野
 
 **城市记录：** 上海、北京
 
@@ -77,3 +77,5 @@ MiniMax 模型/API、海螺AI、Talkie/星野
 | s07 | [MiniMax 投资者关系](https://ir.minimax.cn/) | 公司设有投资者关系站（公司公告、股价信息），确认其为港交所上市公司 | 未标明 | 2026-11-11 |
 | s08 | [投资界｜MiniMax B+轮详情](https://vc.pedaily.cn/invest/442446.html) | 2024-12-28 B+ 轮 1.23 亿美元，投资方含中金资本 | 未标明 | 2026-11-12 |
 | s09 | [投资界｜MiniMax 基石投资轮详情](https://vc.pedaily.cn/invest/405386.html) | 2025-12-31 基石投资轮 3.5 亿美元，投资方含博裕资本 | 未标明 | 2026-11-12 |
+| s10 | [MiniMax 官方研究博客｜MiniMax M4](https://www.minimax.io/blog/m4) | 发布原生多模态旗舰模型 MiniMax M4，支持 1M token 上下文，可通过 MiniMax API 和 MiniMax Code 体验。 | 2026-12-04 | 2026-12-12 |
+| s11 | [MiniMax 官方研究博客｜MiniMax H3-Image](https://www.minimax.io/blog/minimax-h3-image) | 发布开放权重图像模型 H3-Image，支持文生图、参考图生成和图像编辑，通过 MiniMax API、MiniMax Code 和海螺 AI 提供。 | 2026-11-11 | 2026-12-12 |

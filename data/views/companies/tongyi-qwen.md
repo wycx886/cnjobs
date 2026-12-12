@@ -4,7 +4,7 @@
 
 [返回索引](../README.md) · [原始 JSON](../../companies/tongyi-qwen.json)
 
-机构／项目 ID：`tongyi-qwen` · 主赛道：01 基础模型 · 核查日期：2026-11-13
+机构／项目 ID：`tongyi-qwen` · 主赛道：01 基础模型 · 核查日期：2026-12-12
 
 **目标标记：** 已有玩家／后续 · incumbent（编辑归类，2026-11-13）
 
@@ -26,7 +26,7 @@
 
 **细分方向：** 通用与多模态基础模型、模型服务及个人AI应用
 
-Qwen3.8-Max（官方称2.4万亿参数MoE）、Qwen3.8-Flash、Wan3.0-Video，以及千问App、千问办公、Qoder等产品；千问AI平台称覆盖400+模型。
+通义千问团队于 2026 年 11 月 16 日发布旗舰模型 Qwen4-Max，官方披露其采用 2.4 万亿主干参数，具备原生视觉能力和 100 万 token 上下文，面向专业工具调用与长程任务。其他产品包括 Qwen3.8-Max、Qwen3.8-Flash、Wan3.0-Video、千问 App、千问办公及 Qoder 等。
 
 **城市记录：** 杭州；团队与岗位城市以阿里巴巴招聘官网为准
 
@@ -104,3 +104,4 @@ Qwen3.8-Max（官方称2.4万亿参数MoE）、Qwen3.8-Flash、Wan3.0-Video，�
 | s17 | [量子位：同为千问团队成员的 Chen Cheng 转帖评论林俊旸离队](https://www.qbitai.com/2026/03/383842.html) | 报道写明“同为千问团队成员的Chen Cheng在转帖中的透露，林俊旸的离开似乎并非其本人意愿”，并将 https://x.com/cherry_cc12/status/2028869478105379248 列为参考链接。X 简介现仍为 contributor of Qwen，资料网站为 chat.qwen.ai。2026-11-13 再查该转帖 ID 已不可读，身份依据以该报道及现简介为准。 | 2026-03 | 2026-11-13 |
 | s18 | [Qwen 官方 GitHub 组织页列出 X @Alibaba_Qwen](https://github.com/QwenLM) | 2026-11-13 读取 GitHub 组织 QwenLM 主页，社交链接含 https://x.com/Alibaba_Qwen，与 qwen.ai、LinkedIn 并列。该 X 账号为金标组织号，显示名 Qwen，简介 Open foundation models for AGI，资料网站 qwen.ai，约 31.6 万关注。 | 未标明 | 2026-11-13 |
 | s19 | [千问大模型有了最新负责人，同为天才少年](https://news.qq.com/rain/a/20260922A041D100) | 2026云栖大会上，阿里巴巴ATH事业群Token Foundry Qwen LLM项目负责人刘大一恒发表演讲，接替离职的林俊旸；刘大一恒2021年加入阿里达摩院，主导Qwen1至Qwen3.5全系列语言模型研发，参与300余款Qwen模型开源。 | 2026-09-22 | 2026-11-13 |
+| s20 | [通义千问团队：Qwen4-Max 发布公告](https://qwen.ai/blog?id=qwen4-max&trk=public_post_comment-text) | 团队于 2026-11-16 发布 Qwen4-Max，明确其主干参数量、原生视觉、上下文窗口及面向专业工具和长程任务的定位。 | 2026-11-16 | 2026-12-12 |

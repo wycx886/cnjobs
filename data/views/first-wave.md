@@ -18,25 +18,25 @@
 
 | 机构 | 赛道 | 融资披露状态 | 原资料核查日 |
 | --- | --- | --- | --- |
-| [零一万物 01.AI](companies/01-ai.md) | 01 | 部分核验／口径有限 | 2026-11-12 |
-| [百川智能 Baichuan](companies/baichuan.md) | 01 | 已核验披露 | 2026-11-11 |
+| [零一万物 01.AI](companies/01-ai.md) | 01 | 部分核验／口径有限 | 2026-12-12 |
+| [百川智能 Baichuan](companies/baichuan.md) | 01 | 已核验披露 | 2026-12-12 |
 | [本智激活](companies/benzhi.md) | 01 | 已核验披露 | 2026-11-12 |
-| [深度求索 DeepSeek](companies/deepseek.md) | 01 | 部分核验／口径有限 | 2026-11-12 |
+| [深度求索 DeepSeek](companies/deepseek.md) | 01 | 部分核验／口径有限 | 2026-12-12 |
 | [扩散智能（DiffuSpace）](companies/diffusion.md) | 01 | 已核验披露 | 2026-11-12 |
 | [光年之外 Guangnian Zhiwai](companies/guangnian-zhiwai.md) | 01 | 部分核验／口径有限 | 2026-11-13 |
 | [考拉悠然](companies/kaolayouran.md) | 01 | 部分核验／口径有限 | 2026-11-12 |
 | [澜舟科技 Langboat](companies/langboat.md) | 01 | 已核验披露 | 2026-11-11 |
 | [LiberAI（将闲科技）](companies/liberai.md) | 01 | 已核验披露 | 2026-11-12 |
 | [记忆张量](companies/memory-tensor.md) | 01 | 部分核验／口径有限 | 2026-11-12 |
-| [MiniMax](companies/minimax.md) | 01 | 已核验披露 | 2026-11-12 |
+| [MiniMax](companies/minimax.md) | 01 | 已核验披露 | 2026-12-12 |
 | [面壁智能 ModelBest](companies/modelbest.md) | 01 | 部分核验／口径有限 | 2026-11-11 |
-| [月之暗面 Kimi](companies/moonshot.md) | 01 | 部分核验／口径有限 | 2026-11-11 |
+| [月之暗面 Kimi](companies/moonshot.md) | 01 | 部分核验／口径有限 | 2026-12-12 |
 | [南栖仙策](companies/nanqi-xiance.md) | 01 | 部分核验／口径有限 | 2026-11-12 |
 | [逆矩阵科技（Physis）](companies/physis.md) | 01 | 已核验披露 | 2026-11-12 |
-| [阶跃星辰 StepFun](companies/stepfun.md) | 01 | 已核验披露 | 2026-11-11 |
+| [阶跃星辰 StepFun](companies/stepfun.md) | 01 | 已核验披露 | 2026-12-12 |
 | [物原科技](companies/tensorworld.md) | 01 | 部分核验／口径有限 | 2026-11-12 |
 | [元石科技](companies/yuanshi-tech.md) | 01 | 未找到可靠披露 | 2026-11-13 |
-| [智谱 Z.ai](companies/zhipu.md) | 01 | 已核验披露 | 2026-11-11 |
+| [智谱 Z.ai](companies/zhipu.md) | 01 | 已核验披露 | 2026-12-12 |
 | [智子引擎](companies/zhizi-engine.md) | 01 | 部分核验／口径有限 | 2026-11-12 |
 | [趋境科技 Approaching.AI](companies/approaching-ai.md) | 02 | 部分核验／口径有限 | 2026-11-11 |
 | [爱芯元智](companies/axera.md) | 02 | 部分核验／口径有限 | 2026-11-12 |
@@ -72,7 +72,7 @@
 | [亿铸科技](companies/yizhu-tech.md) | 02 | 部分核验／口径有限 | 2026-11-12 |
 | [硅心科技 / aiXcoder](companies/aixcoder.md) | 03 | 部分核验／口径有限 | 2026-11-12 |
 | [未来式智能 AutoAgents.ai](companies/autoagents.md) | 03 | 部分核验／口径有限 | 2026-11-13 |
-| [Dify / LangGenius](companies/dify.md) | 03 | 已核验披露 | 2026-11-11 |
+| [Dify / LangGenius](companies/dify.md) | 03 | 已核验披露 | 2026-12-12 |
 | [Refly.AI](companies/refly-ai.md) | 03 | 部分核验／口径有限 | 2026-11-12 |
 | [松应科技](companies/songying-tech.md) | 03 | 部分核验／口径有限 | 2026-11-12 |
 | [清昴智能](companies/tsingmao.md) | 03 | 部分核验／口径有限 | 2026-11-12 |

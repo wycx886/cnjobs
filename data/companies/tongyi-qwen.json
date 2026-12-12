@@ -16,7 +16,7 @@
     "basis": "腾讯新闻2023-04-11报道：阿里云峰会正式发布大语言模型“通义千问”。"
   },
   "focus": "通用与多模态基础模型、模型服务及个人AI应用",
-  "products": "Qwen3.8-Max（官方称2.4万亿参数MoE）、Qwen3.8-Flash、Wan3.0-Video，以及千问App、千问办公、Qoder等产品；千问AI平台称覆盖400+模型。",
+  "products": "通义千问团队于 2026 年 11 月 16 日发布旗舰模型 Qwen4-Max，官方披露其采用 2.4 万亿主干参数，具备原生视觉能力和 100 万 token 上下文，面向专业工具调用与长程任务。其他产品包括 Qwen3.8-Max、Qwen3.8-Flash、Wan3.0-Video、千问 App、千问办公及 Qoder 等。",
   "locations_text": "杭州；团队与岗位城市以阿里巴巴招聘官网为准",
   "comparison": {
     "kind": "editorial_analysis",
@@ -39,7 +39,7 @@
     "other_email_purpose": null
   },
   "notes": "本条是业务单元档案，不重复建集团档案。2026-06-08 阿里将通义大模型事业部与未来生活实验室合并为 Token Foundry 事业部，由集团CEO吴泳铭直接负责；周靖人转任集团首席科学家。第三方榜单的千问App月活数据不是公司审计口径。",
-  "checked_at": "2026-11-13",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -207,6 +207,15 @@
       "supports": "2026云栖大会上，阿里巴巴ATH事业群Token Foundry Qwen LLM项目负责人刘大一恒发表演讲，接替离职的林俊旸；刘大一恒2021年加入阿里达摩院，主导Qwen1至Qwen3.5全系列语言模型研发，参与300余款Qwen模型开源。",
       "published_date": "2026-09-22",
       "checked_at": "2026-11-13"
+    },
+    {
+      "id": "s20",
+      "scope": "organization",
+      "title": "通义千问团队：Qwen4-Max 发布公告",
+      "url": "https://qwen.ai/blog?id=qwen4-max&trk=public_post_comment-text",
+      "supports": "团队于 2026-11-16 发布 Qwen4-Max，明确其主干参数量、原生视觉、上下文窗口及面向专业工具和长程任务的定位。",
+      "published_date": "2026-11-16",
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

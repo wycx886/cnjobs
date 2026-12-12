@@ -94,7 +94,7 @@
   },
   "contacts": {
     "website": "https://www.4paradigm.com/",
-    "careers_url": null,
+    "careers_url": "https://www.4paradigm.com/about/recruit.html",
     "recruitment_email": null,
     "other_email": null,
     "other_email_purpose": "官网未列出公开招聘邮箱"
@@ -126,6 +126,15 @@
       "supports": "公开官网主体核实：页面标题／品牌名、页脚公司全称或备案号与档案一致；只核验入口归属。",
       "published_date": null,
       "checked_at": "2026-11-13"
+    },
+    {
+      "id": "s04",
+      "scope": "channel",
+      "title": "第四范式招聘官网",
+      "url": "https://www.4paradigm.com/about/recruit.html",
+      "supports": "第四范式官方社会招聘入口。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {
@@ -163,6 +172,24 @@
         "s03"
       ],
       "notes": null
+    },
+    {
+      "id": "ch-careers-4paradigm",
+      "layer": "official",
+      "platform": "careers",
+      "url": "https://www.4paradigm.com/about/recruit.html",
+      "purpose": "recruitment",
+      "owner": {
+        "scope": "organization",
+        "name": "第四范式",
+        "role": null
+      },
+      "verification_status": "confirmed",
+      "checked_at": "2026-12-12",
+      "source_ids": [
+        "s04"
+      ],
+      "notes": "第四范式官方社会招聘入口。"
     }
   ],
   "people": [],

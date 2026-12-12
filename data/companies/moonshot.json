@@ -9,7 +9,7 @@
   ],
   "category_id": "01",
   "focus": "通用模型、个人助手与代码Agent",
-  "products": "Kimi、Kimi Code、模型API",
+  "products": "Kimi、Kimi Work、Kimi Code、Kimi API，代表模型 Kimi K3.1 Pro 及其 Highspeed 版",
   "locations_text": "北京、上海",
   "comparison": {
     "kind": "editorial_analysis",
@@ -273,7 +273,7 @@
     "other_email_purpose": "官网一般联系/增长邮箱（未明确招聘）"
   },
   "notes": "未查到可核验的公开招聘投递邮箱；优先使用招聘入口。",
-  "checked_at": "2026-11-11",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -368,6 +368,22 @@
       "supports": "融资历史：2024-08 B 轮超 3 亿美元、2025-12 C 轮 5 亿美元、2026-02 C+ 轮超 7 亿美元、2026-05 D 轮 20 亿美元、2026-06 D+ 轮及各自投资方",
       "published_date": null,
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s12",
+      "title": "Kimi 官方技术博客｜Introducing Kimi K3.1 Pro",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+      "supports": "K3.1 Pro 支持 1M token 上下文，标准版及 Highspeed 版通过 Kimi、Kimi Work、Kimi Code 和 Kimi API 提供。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "s13",
+      "title": "Kimi Code 官方文档｜更新日志",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+      "supports": "Kimi Code 于 2026-10-23 宣布 K3.1 Pro 系列全面上线，并推出 Highspeed 版。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

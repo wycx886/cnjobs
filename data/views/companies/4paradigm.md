@@ -39,7 +39,7 @@
 | 类型 | 记录 |
 | --- | --- |
 | 官网 | [https://www.4paradigm.com/](https://www.4paradigm.com/) |
-| 招聘入口 | 未查到公开信息 |
+| 招聘入口 | [https://www.4paradigm.com/about/recruit.html](https://www.4paradigm.com/about/recruit.html) |
 | 招聘投递邮箱 | 未查到公开信息 |
 | 其他公开邮箱 | 未查到公开信息 |
 | 其他邮箱用途 | 官网未列出公开招聘邮箱 |
@@ -51,6 +51,7 @@
 | 类别 | 平台与用途 | 公开链接 | 归属 | 核查日期 | 状态／来源 |
 | --- | --- | --- | --- | --- | --- |
 | Layer 1 官方 | website / general | [入口](https://www.4paradigm.com/) | 第四范式 | 2026-11-13 | confirmed / s03 |
+| Layer 1 官方 | careers / recruitment | [入口](https://www.4paradigm.com/about/recruit.html) | 第四范式 | 2026-12-12 | confirmed / s04；第四范式官方社会招聘入口。 |
 
 核验的是公开入口与主体归属，不表示岗位仍开放，也不授权发送或投递。
 
@@ -65,3 +66,4 @@
 | s01 | [投资界｜第四范式 上市公司页](https://vc.pedaily.cn/stock/196836.html) | 成立时间、企业 AI 平台业务、2023-09-28 港交所上市与股票代码 | 未标明 | 2026-11-12 |
 | s02 | [投资界｜第四范式 D轮详情](https://vc.pedaily.cn/invest/457438.html) | 2021-01-22 D 轮 7 亿美元，投资方含 CPE源峰、博裕资本等 | 未标明 | 2026-11-12 |
 | s03 | [第四范式 官网首页](https://www.4paradigm.com/) | 公开官网主体核实：页面标题／品牌名、页脚公司全称或备案号与档案一致；只核验入口归属。 | 未标明 | 2026-11-13 |
+| s04 | [第四范式招聘官网](https://www.4paradigm.com/about/recruit.html) | 第四范式官方社会招聘入口。 | 未标明 | 2026-12-12 |

@@ -10,7 +10,7 @@
   ],
   "category_id": "01",
   "focus": "多模态基座模型与AI终端",
-  "products": "Step模型/API、手机与汽车Agent",
+  "products": "Step 系列模型与开放平台 API、手机与汽车 Agent。旗舰模型 Step 5 面向智能体任务，已通过 StepFun API 提供。",
   "locations_text": "上海、北京、深圳",
   "comparison": {
     "kind": "editorial_analysis",
@@ -169,7 +169,7 @@
     "other_email_purpose": null
   },
   "notes": "campus@stepfun.com为校招/实习渠道，不应标为通用社招投递邮箱；社招从官网进入。 2026-05投资界报道公司已拆红筹、筹备赴港IPO，截至2026-11-11尚未上市；同报道所称25亿美元新融资在报道时点为“即将完成”，未计入rounds。",
-  "checked_at": "2026-11-11",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -265,6 +265,22 @@
       "supports": "2026-01-26 完成超50亿元B+轮：上国投先导基金领投，国寿股权、浦东创投、徐汇资本、无锡梁溪基金、厦门国贸、华勤技术参与，腾讯、启明、五源跟投。",
       "published_date": "2026-01-26",
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s12",
+      "title": "阶跃星辰：旗舰模型 Step 5 正式发布",
+      "url": "https://www.stepfun.com/news/step-5",
+      "supports": "中文官网公告日期与旗舰模型正式发布",
+      "published_date": "2026-12-01",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "s13",
+      "title": "StepFun：Introducing Step 5",
+      "url": "https://www.stepfun.com/step-5",
+      "supports": "Step 5 面向智能体任务，并通过 StepFun API 提供",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

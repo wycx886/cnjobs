@@ -39,7 +39,7 @@
 | 类型 | 记录 |
 | --- | --- |
 | 官网 | [http://www.nio.cn/](http://www.nio.cn/) |
-| 招聘入口 | 未查到公开信息 |
+| 招聘入口 | [https://www.nio.com/careers](https://www.nio.com/careers) |
 | 招聘投递邮箱 | 未查到公开信息 |
 | 其他公开邮箱 | 未查到公开信息 |
 | 其他邮箱用途 | 未查到公开信息 |
@@ -53,12 +53,13 @@
 | Layer 1 官方 | website / general | [入口](http://www.nio.cn/) | 蔚来 | 2026-11-02 | confirmed / s02；https 在本机 curl 返回 567，http 200；只核验入口归属。 |
 | Layer 2 招聘平台 | liepin / recruitment | [入口](https://www.liepin.com/company/8524725/) | 蔚来 | 2026-11-02 | confirmed / s03 |
 | Layer 2 招聘平台 | boss_zhipin / recruitment | [入口](https://www.zhipin.com/gongsi/c61d023bc6632dd91XZy2dQ~.html) | 蔚来汽车 | 2026-11-02 | confirmed / s04 |
+| Layer 1 官方 | careers / recruitment | [入口](https://www.nio.com/careers) | 蔚来 | 2026-12-12 | confirmed / s06；蔚来全球招聘页，按岗位类别和地点核对具体机会。 |
 
 核验的是公开入口与主体归属，不表示岗位仍开放，也不授权发送或投递。
 
 ## 核查备注
 
-未核实到独立招聘页与招聘邮箱；招聘入口见 channels 中的猎聘/BOSS 页面。
+官网提供全球招聘入口，国内招聘平台见渠道列表。
 
 ## 证据与来源
 
@@ -69,3 +70,4 @@
 | s03 | [【NIO蔚来招聘】-猎聘](https://www.liepin.com/company/8524725/) | 公开企业主页主体：蔚来；只核验入口归属，不表示具体岗位开放。 | 未标明 | 2026-11-02 |
 | s04 | [BOSS直聘企业主页 · NIO蔚来](https://www.zhipin.com/gongsi/c61d023bc6632dd91XZy2dQ~.html) | 公开企业主页主体：蔚来汽车；只核验入口归属，不表示具体岗位开放。 | 未标明 | 2026-11-02 |
 | s05 | [蔚来季报图解：营收197亿，交付72689辆车 毛利率提升至11.7%](https://finance.sina.com.cn/tech/csj/2025-03-21/doc-ineqmmwh2752537.shtml) | 蔚来2024年营收657.32亿元、交付22.197万辆及NIO/9866/新交所上市身份。 | 2025-03-21 | 2026-11-03 |
+| s06 | [NIO Careers](https://www.nio.com/careers) | 蔚来全球招聘页，按岗位类别和地点核对具体机会。 | 未标明 | 2026-12-12 |

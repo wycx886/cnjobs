@@ -240,24 +240,24 @@ TEMPLATE = r'''<!doctype html>
 </script>
 <style>
 :root{
-  --paper:#f7f3ea;
-  --surface:#fcfaf4;
-  --surface-2:#f1ebdd;
-  --ink:#1d1b16;
-  --ink-2:#3f3a31;
-  --muted:#786f61;
-  --line:#ded6c6;
-  --line-soft:#eae4d7;
-  --accent:#b9874f;
-  --accent-2:#8c5b32;
+  --paper:#ffffff;
+  --surface:#f6fafb;
+  --surface-2:#eaf8f6;
+  --ink:#0e2230;
+  --ink-2:#344b59;
+  --muted:#586d79;
+  --line:#dce6e8;
+  --line-soft:#ebf0f2;
+  --accent:#11988b;
+  --accent-2:#007367;
   --jade:#7fae9a;
   --hero:#0e1111;
   --hero-2:#121614;
-  --hero-ink:#f2eee4;
-  --hero-muted:#98a09a;
-  --hero-line:rgba(242,238,228,.16);
+  --hero-ink:#f7f9ff;
+  --hero-muted:#b9d5de;
+  --hero-line:rgba(244,247,255,.16);
   --nav-h:64px;
-  --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC",serif;
+  --serif:var(--sans);
   --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
   --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
 }
@@ -277,7 +277,7 @@ button{font:inherit;color:inherit}
 
 /* ---------- nav ---------- */
 .site-header{position:fixed;top:0;left:0;right:0;z-index:60;color:var(--hero-ink);background:transparent;border-bottom:1px solid transparent;transition:background .45s ease,color .45s ease,border-color .45s ease,backdrop-filter .45s ease}
-.site-header.solid{background:rgba(247,243,234,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:var(--line);color:var(--ink)}
+.site-header.solid{background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:var(--line);color:var(--ink)}
 .nav-inner{display:flex;align-items:center;gap:30px;padding-top:14px;padding-bottom:14px;min-width:0}
 .wordmark{display:flex;align-items:baseline;gap:10px;flex:0 0 auto;font-family:var(--serif)}
 .wordmark .mark{font-size:16px;font-weight:600;letter-spacing:.05em}
@@ -295,25 +295,19 @@ button{font:inherit;color:inherit}
 .nav-meta a:hover{color:var(--accent);border-color:var(--accent);opacity:1}
 
 /* ---------- hero ---------- */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden;color:var(--hero-ink);background:radial-gradient(125% 90% at 72% 6%,#171c1a 0%,#101413 48%,#0b0e0e 100%)}
+.hero{position:relative;min-height:0;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden;color:var(--hero-ink);background:radial-gradient(125% 90% at 72% 6%,#171c1a 0%,#101413 48%,#0b0e0e 100%)}
 .hero-field{position:absolute;inset:0;z-index:0}
 .hero-field canvas{display:block;width:100%;height:100%}
 .hero-grain{position:absolute;inset:0;width:100%;height:100%;opacity:.05;pointer-events:none;z-index:0}
-.hero-inner{position:relative;z-index:1;width:100%;padding-top:calc(var(--nav-h) + 56px);padding-bottom:clamp(48px,10vh,112px);transform-origin:0 100%;transform:translateY(calc(var(--hp,0) * -34px)) scale(calc(1 - var(--hp,0) * .13));opacity:calc(1 - var(--hp,0) * 1.25)}
-.hero-kicker{margin:0 0 clamp(18px,3vw,34px);font-size:10px;letter-spacing:.36em;color:var(--hero-muted);text-transform:uppercase}
-.class-title{display:flex;flex-wrap:wrap;font-family:var(--serif);font-weight:500;font-size:clamp(3rem,12.4vw,10rem);line-height:.95;letter-spacing:.09em;margin:0;max-width:100%}
+.hero-inner{position:relative;z-index:1;width:100%;padding-top:calc(var(--nav-h) + 32px);padding-bottom:32px;transform-origin:0 100%;transform:translateY(calc(var(--hp,0) * -34px)) scale(calc(1 - var(--hp,0) * .13));opacity:calc(1 - var(--hp,0) * 1.25)}
+.class-title{display:flex;flex-wrap:wrap;font-family:var(--serif);font-weight:500;font-size:clamp(3rem,5.4vw,5.5rem);line-height:.95;letter-spacing:.09em;margin:0;max-width:100%}
 .class-title .ch{display:inline-block;opacity:0;transform:translateY(.42em);animation:chIn .62s cubic-bezier(.18,.72,.2,1) both}
 @keyframes chIn{to{opacity:1;transform:none}}
-.hero-count{margin:clamp(18px,3vw,30px) 0 0;font-size:13px;letter-spacing:.1em;color:rgba(242,238,228,.8);font-variant-numeric:tabular-nums}
-.hero-dek{margin:14px 0 0;max-width:40em;font-size:12.5px;line-height:1.85;color:var(--hero-muted)}
-.hero-cue{appearance:none;margin-top:clamp(26px,4vw,42px);background:none;border:1px solid var(--hero-line);border-radius:999px;padding:8px 17px;font-size:11px;letter-spacing:.18em;color:rgba(242,238,228,.82);cursor:pointer;display:inline-flex;align-items:center;gap:9px;transition:border-color .3s ease,color .3s ease,background .3s ease}
-.hero-cue:hover{border-color:var(--accent);color:var(--hero-ink);background:rgba(185,135,79,.08)}
-.hero-cue span{display:inline-block;animation:bob 2.8s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(3px)}}
+.hero-count{margin:clamp(18px,3vw,30px) 0 0;font-size:13px;letter-spacing:.1em;color:rgba(244,247,255,.8);font-variant-numeric:tabular-nums}
 
 /* ---------- paper ---------- */
 .paper{position:relative;background:var(--paper);z-index:1}
-.paper::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(242,238,228,.14)}
+.paper::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(244,247,255,.14)}
 .section{padding-top:clamp(56px,7vw,92px);scroll-margin-top:calc(var(--nav-h) + 18px)}
 .sec-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;border-bottom:1px solid var(--ink);padding-bottom:12px;flex-wrap:wrap}
 .sec-bar h2{font-family:var(--serif);font-size:clamp(21px,2.5vw,29px);font-weight:500;letter-spacing:.06em;margin:0}
@@ -330,7 +324,7 @@ button{font:inherit;color:inherit}
 .sector-card:hover{border-color:var(--ink-2);transform:translateY(-2px)}
 .sector-card[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .sector-card[aria-pressed="true"]::after{transform:scaleY(1)}
-.sector-card[aria-pressed="true"] .sc-no,.sector-card[aria-pressed="true"] .sc-count,.sector-card[aria-pressed="true"] .sc-boundary{color:rgba(247,243,234,.64)}
+.sector-card[aria-pressed="true"] .sc-no,.sector-card[aria-pressed="true"] .sc-count,.sector-card[aria-pressed="true"] .sc-boundary{color:rgba(255,255,255,.64)}
 .sc-icon{width:26px;height:26px;color:var(--accent-2);transition:color .3s ease}
 .sector-card[aria-pressed="true"] .sc-icon{color:var(--accent)}
 .sc-icon svg{display:block;width:100%;height:100%;overflow:visible}
@@ -342,7 +336,7 @@ button{font:inherit;color:inherit}
 .sc-boundary{margin-top:9px;font-size:10.5px;line-height:1.6;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 
 /* ---------- toolbar ---------- */
-.toolbar-wrap{position:sticky;top:var(--nav-h);z-index:30;margin-top:clamp(40px,5vw,62px);background:rgba(247,243,234,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.toolbar-wrap{position:sticky;top:var(--nav-h);z-index:30;margin-top:0;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;padding-top:11px;padding-bottom:11px}
 .searchbox{flex:1 1 220px;max-width:380px;position:relative;min-width:0}
 .searchbox input{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);padding:6px 26px 6px 0;font:inherit;font-size:13px}
@@ -422,13 +416,13 @@ body.profile-open .profile-view{display:block}
 body.profile-open .site-header,body.profile-open .home-view{display:none}
 @keyframes viewIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .view-enter{animation:viewIn .3s cubic-bezier(.2,.7,.2,1) both}
-.profile-bar{position:sticky;top:0;z-index:40;background:rgba(247,243,234,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.profile-bar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .profile-bar-inner{display:flex;align-items:center;gap:16px;padding-top:13px;padding-bottom:13px;font-size:11px;letter-spacing:.06em;min-width:0}
 .back-link{appearance:none;background:none;border:0;padding:0;cursor:pointer;font-size:11px;letter-spacing:.08em;color:var(--ink);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .back-link:hover{color:var(--accent-2)}
 .profile-crumb{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .profile-crumb b{color:var(--ink);font-weight:500}
-.p-hero{position:relative;isolation:isolate;overflow:hidden;color:var(--hero-ink);background:radial-gradient(120% 100% at 70% 0%,#171c1a 0%,#101413 55%,#0b0e0e 100%)}
+.p-hero{position:relative;isolation:isolate;overflow:hidden;color:var(--hero-ink);background:linear-gradient(115deg,#071929,#0c4149)}
 .p-field{position:absolute;inset:0;opacity:.45;z-index:0}
 .p-hero.is-incumbent .p-field,.p-hero.is-investor .p-field{opacity:.62}
 .p-field canvas{display:block;width:100%;height:100%}
@@ -439,7 +433,7 @@ body.profile-open .site-header,body.profile-open .home-view{display:none}
 .p-alias{font-size:11px;color:var(--hero-muted);letter-spacing:.06em;margin:10px 0 0;overflow-wrap:anywhere}
 .p-parent{margin:16px 0 0;font-size:11px;letter-spacing:.08em;color:var(--hero-muted)}
 .p-focus{max-width:46em;margin:26px 0 0}
-.p-focus p{font-size:16.5px;line-height:1.78;color:rgba(242,238,228,.82);margin:0 0 10px}
+.p-focus p{font-size:16.5px;line-height:1.78;color:rgba(244,247,255,.82);margin:0 0 10px}
 .p-focus p:last-child{margin-bottom:0}
 .p-hero .muted{color:var(--hero-muted)}
 .p-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:26px}
@@ -447,49 +441,49 @@ body.profile-open .site-header,body.profile-open .home-view{display:none}
 a.pill:hover{border-color:var(--ink);color:var(--ink)}
 .pill.cta{background:var(--ink);border-color:var(--ink);color:var(--paper);padding:8px 16px;font-size:11px;letter-spacing:.08em}
 .pill.cta:hover{background:var(--accent-2);border-color:var(--accent-2)}
-.p-hero .pill{border-color:rgba(242,238,228,.28);background:transparent;color:rgba(242,238,228,.86)}
+.p-hero .pill{border-color:rgba(244,247,255,.28);background:transparent;color:rgba(244,247,255,.86)}
 .p-hero a.pill:hover{border-color:var(--accent);color:#fff}
 .p-hero .pill.cta{background:var(--hero-ink);border-color:var(--hero-ink);color:var(--ink)}
 .p-hero .pill.cta:hover{background:var(--accent);border-color:var(--accent);color:#14110d}
-.p-hero .logo-frame{border-color:rgba(242,238,228,.24);background:rgba(255,255,255,.06)}
+.p-hero .logo-frame{border-color:rgba(244,247,255,.24);background:rgba(255,255,255,.06)}
 .p-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
 .p-chip{display:inline-flex;align-items:baseline;gap:6px;border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:10.5px;letter-spacing:.04em;color:var(--muted)}
 .p-chip b{font-weight:500;color:var(--ink);white-space:nowrap}
-.p-hero .p-chip{border-color:rgba(242,238,228,.22);color:rgba(242,238,228,.68)}
+.p-hero .p-chip{border-color:rgba(244,247,255,.22);color:rgba(244,247,255,.68)}
 .p-hero .p-chip b{color:var(--hero-ink)}
-.p-hero .p-chip.is-quiet{border-style:dashed;color:rgba(242,238,228,.5)}
+.p-hero .p-chip.is-quiet{border-style:dashed;color:rgba(244,247,255,.5)}
 .p-kicker{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 16px;font-size:10px;letter-spacing:.26em;color:var(--hero-muted)}
 .p-kicker .pk-class{color:var(--accent)}
-.p-kicker .pk-sep{display:inline-block;width:20px;height:1px;background:rgba(242,238,228,.32)}
+.p-kicker .pk-sep{display:inline-block;width:20px;height:1px;background:rgba(244,247,255,.32)}
 .p-listed{display:inline-flex;align-items:baseline;gap:6px;border:1px solid rgba(127,174,154,.5);border-radius:2px;padding:1px 7px;font-size:9.5px;letter-spacing:.16em;color:var(--jade);cursor:help}
 .p-listed span{font-size:8.5px;letter-spacing:.06em;color:var(--hero-muted)}
-.p-focus .p-lead{margin:0;max-width:44em;font-size:15.5px;line-height:1.82;color:rgba(242,238,228,.86)}
+.p-focus .p-lead{margin:0;max-width:44em;font-size:15.5px;line-height:1.82;color:rgba(244,247,255,.86)}
 .p-focus .p-aside{margin:10px 0 0;max-width:46em;font-size:11.5px;line-height:1.75;color:var(--hero-muted)}
 .p-hero.is-incumbent .p-name{font-size:clamp(2.2rem,4.4vw,3.7rem);letter-spacing:.05em}
 .p-hero.is-incumbent .p-kicker::before{content:"";display:inline-block;width:28px;height:1px;background:var(--accent);opacity:.8}
 .p-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:14px 30px;margin:24px 0 0;padding-top:18px;border-top:1px solid var(--hero-line);max-width:62em}
 .p-meta div{min-width:0}
 .p-meta dt{font-size:9.5px;letter-spacing:.18em;color:var(--hero-muted);margin:0 0 3px;font-weight:400}
-.p-meta dd{margin:0;font-size:12.5px;line-height:1.65;color:rgba(242,238,228,.86);overflow-wrap:anywhere}
+.p-meta dd{margin:0;font-size:12.5px;line-height:1.65;color:rgba(244,247,255,.86);overflow-wrap:anywhere}
 .p-meta dd.is-quiet{color:var(--hero-muted)}
-.p-facts{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 0;margin:24px 0 0;padding-top:16px;border-top:1px solid var(--hero-line);font-size:12px;color:rgba(242,238,228,.82);max-width:62em}
+.p-facts{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 0;margin:24px 0 0;padding-top:16px;border-top:1px solid var(--hero-line);font-size:12px;color:rgba(244,247,255,.82);max-width:62em}
 .p-facts .p-fact{white-space:nowrap}
-.p-facts .p-fact+.p-fact::before{content:"/";margin:0 12px;color:rgba(242,238,228,.26)}
+.p-facts .p-fact+.p-fact::before{content:"/";margin:0 12px;color:rgba(244,247,255,.26)}
 .p-cases{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:15px 0 0}
 .p-cases .p-case-label{font-size:9.5px;letter-spacing:.16em;color:var(--hero-muted);margin-right:2px}
-.p-case{border:1px solid rgba(242,238,228,.2);border-left:2px solid var(--accent);padding:2px 9px;font-size:11px;color:rgba(242,238,228,.86)}
+.p-case{border:1px solid rgba(244,247,255,.2);border-left:2px solid var(--accent);padding:2px 9px;font-size:11px;color:rgba(244,247,255,.86)}
 .p-investors{margin:22px 0 0;padding-top:16px;border-top:1px solid var(--hero-line);max-width:62em}
 .pi-head{font-size:9.5px;letter-spacing:.18em;color:var(--hero-muted);margin:0 0 10px}
 .pi-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}
-.pi-item{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;min-width:0;font-size:12.5px;line-height:1.6;color:rgba(242,238,228,.88)}
+.pi-item{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;min-width:0;font-size:12.5px;line-height:1.6;color:rgba(244,247,255,.88)}
 .pi-name{overflow-wrap:anywhere}
-.pi-link{font:inherit;color:rgba(242,238,228,.88);background:none;border:0;border-bottom:1px solid rgba(242,238,228,.28);padding:0 0 1px;cursor:pointer;text-align:left;overflow-wrap:anywhere}
+.pi-link{font:inherit;color:rgba(244,247,255,.88);background:none;border:0;border-bottom:1px solid rgba(244,247,255,.28);padding:0 0 1px;cursor:pointer;text-align:left;overflow-wrap:anywhere}
 .pi-link:hover{color:#fff;border-bottom-color:var(--accent)}
 .pi-link:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .pi-rounds{display:inline-flex;flex-wrap:wrap;gap:4px 8px}
 .pi-round{font-size:10px;letter-spacing:.04em;color:var(--hero-muted)}
 .pi-round.is-lead{color:var(--jade);font-weight:600}
-.pi-note{margin:8px 0 0;font-size:9.5px;letter-spacing:.04em;color:rgba(242,238,228,.45)}
+.pi-note{margin:8px 0 0;font-size:9.5px;letter-spacing:.04em;color:rgba(244,247,255,.45)}
 .p-hero.is-investor .p-focus p{font-size:14.5px}
 .p-hero.is-investor .p-links{margin-top:20px}
 .p-sub{margin-top:26px;border-top:1px solid var(--line-soft);padding-top:14px}
@@ -521,7 +515,7 @@ a.pill:hover{border-color:var(--ink);color:var(--ink)}
 .person-mono{position:relative;width:54px;height:54px;flex:0 0 auto;border:1px solid var(--line);background:var(--paper);display:grid;place-items:center;overflow:hidden;font-family:var(--serif);font-size:22px;color:var(--accent-2)}
 .person-mono.photo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1);transition:filter .25s ease}
 .person-card:hover .person-mono.photo img,.person-card:focus-within .person-mono.photo img{filter:grayscale(0)}
-.person-photo-src{position:absolute;left:0;right:0;bottom:0;padding:1px 0 2px;background:rgba(247,243,234,.88);font-size:8.5px;line-height:1.2;letter-spacing:.06em;text-align:center;color:var(--ink-2)}
+.person-photo-src{position:absolute;left:0;right:0;bottom:0;padding:1px 0 2px;background:rgba(255,255,255,.88);font-size:8.5px;line-height:1.2;letter-spacing:.06em;text-align:center;color:var(--ink-2)}
 .person-photo-src:hover{color:var(--accent-2)}
 .person-id{min-width:0}
 .person-name{font-family:var(--serif);font-size:19px;font-weight:500;margin:0;line-height:1.2;overflow-wrap:anywhere}
@@ -616,6 +610,21 @@ footer a:hover{color:var(--accent-2)}
 .toast{position:fixed;left:50%;bottom:24px;z-index:90;transform:translate(-50%,10px);opacity:0;pointer-events:none;background:var(--ink);color:var(--paper);padding:8px 13px;font-size:11px;letter-spacing:.04em;transition:opacity .16s ease,transform .16s ease}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+.agent-grid > div{min-width:0;overflow-wrap:anywhere}
+.sector-browser{margin-top:18px}
+.sector-browser summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;border-bottom:1px solid var(--line);cursor:pointer;color:var(--ink-2);font-size:14px}
+.sector-browser summary::-webkit-details-marker{display:none}
+.sector-browser summary::after{content:"+";font:20px var(--mono);color:var(--accent-2)}
+.sector-browser[open] summary::after{content:"−"}
+.sector-browser .sec-hint{margin:12px 0}
+.directory.section{padding-top:32px}
+.searchbox input{border:1px solid var(--line);border-radius:5px;background:var(--surface);padding:9px 30px 9px 12px}
+.searchbox input:focus{outline:2px solid var(--accent-2);outline-offset:1px}
+.searchbox .slash{right:12px}
+@media (min-width:761px){
+  .hero-inner{display:flex;align-items:baseline;gap:32px}
+  .hero-count{margin:0;border-left:1px solid var(--hero-line);padding-left:24px}
+}
 @media (max-width:1180px){
   .org-cols{grid-template-columns:minmax(190px,1fr) minmax(0,1.8fr) 120px 110px;gap:16px}
   .org-row{grid-template-columns:minmax(190px,1fr) minmax(0,1.8fr) 120px 110px;gap:16px}
@@ -644,16 +653,14 @@ footer a:hover{color:var(--accent-2)}
   .site-nav-tabs::-webkit-scrollbar{display:none}
   .class-tab{font-size:11.5px;letter-spacing:.02em;white-space:nowrap;padding:5px 0 4px}
   .class-tab .ct-count{font-size:9px}
-  .hero-inner{padding-bottom:clamp(40px,9vh,72px)}
-  .class-title{font-size:clamp(3.1rem,15vw,4.6rem);letter-spacing:.06em}
-  .hero-dek{font-size:11.5px}
-  .hero-cue{padding:7px 14px;font-size:10.5px;letter-spacing:.14em}
+  .hero-inner{padding-bottom:26px}
+  .class-title{font-size:clamp(2.5rem,10vw,3.5rem);letter-spacing:.06em}
   .sector-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
   .sector-card{padding:13px 13px 12px}
   .sc-name{font-size:14.5px;margin-top:11px}
   .sc-boundary{-webkit-line-clamp:2;font-size:10px}
   .sc-icon{width:22px;height:22px}
-  .toolbar-wrap{margin-top:34px}
+  .toolbar-wrap{position:relative;top:auto}
   .toolbar{gap:9px 16px;padding-top:10px;padding-bottom:10px}
   .filters{gap:8px 14px}
   .filters.right{margin-left:0}
@@ -686,16 +693,163 @@ footer a:hover{color:var(--accent-2)}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
   .reveal{opacity:1;transform:none}
   .class-title .ch{opacity:1;transform:none}
-  .hero-cue span{animation:none}
   .hero-inner{transform:none;opacity:1}
 }
+/* Directory navigation and cover */
+.site-header,.site-header.solid{background:#fff;color:var(--ink);border-bottom-color:var(--line)}
+.nav-inner{gap:clamp(20px,4vw,68px);padding-block:0;min-height:68px}
+.wordmark{align-items:center;gap:4px}
+.wordmark svg{color:var(--accent-2);margin-right:6px}
+.wordmark .mark,.wordmark .sub{font-weight:700;letter-spacing:0;opacity:1;font-size:18px}
+.class-tab{font-size:14px;letter-spacing:0;padding:22px 0 20px;border-bottom-width:3px;color:var(--ink-2);opacity:1}
+.class-tab[aria-pressed=true]{font-weight:600;color:var(--accent-2)}
+.class-tab .ct-count{font:12px var(--mono);opacity:.85}
+.nav-meta{font-size:12px;opacity:1;color:var(--muted);letter-spacing:0}
+.nav-meta a{border:0;color:var(--ink-2)}
+.hero{margin-top:var(--nav-h);background:radial-gradient(ellipse at 78% 120%,#095660,transparent 58%),#071929;color:white}
+.hero-grain{opacity:.035}
+.hero-inner{display:block;padding-block:40px}
+.edition{display:flex;align-items:center;gap:12px;color:#73e7cf;font:600 12px var(--mono);letter-spacing:.15em;white-space:pre}
+.edition:before{content:"";width:26px;height:2px;background:currentColor}
+.class-title{font-size:clamp(44px,4.4vw,66px);font-weight:700;letter-spacing:.015em;margin:19px 0;line-height:1.12}
+.hero-count{font-size:15px;letter-spacing:.03em;color:#c1dbe1;margin:0;padding:0;border:0}
+.toolbar{gap:12px;padding-block:18px}
+.filters{gap:14px}
+.field{font-size:12px;letter-spacing:0}
+.field select,.searchbox input{height:40px;border:1px solid #d4dfe0;border-radius:8px;background:#fff;font-size:13px;padding-inline:10px;cursor:pointer}
+.field select{max-width:154px}
+.searchbox{max-width:none}
+.searchbox .slash{right:10px}
+.searchbox input:focus,.field select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--surface-2)}
+.nav-meta time{font:12px var(--mono)}
+.nav-meta a:hover,.class-tab:hover{color:var(--accent-2)}
+.quick{display:flex;align-items:center;gap:8px;margin-left:auto}
+.quick button{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;padding:0 12px;height:35px;border:1px solid var(--line);background:white;color:var(--ink-2);font-size:13px;border-radius:8px;cursor:pointer}
+.quick svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.7;fill:none}
+.quick button:is(:hover,[aria-pressed=true]){background:var(--surface-2);color:var(--accent-2);border-color:var(--accent)}
+.quick [aria-pressed=true] svg{fill:#b1e8dc}
+.p-links button.pill{cursor:pointer}
+.p-links button.pill[aria-pressed=true]{color:#83f9d5;border-color:currentColor}
+.saved-mark{color:var(--accent-2)}
+.org-row:hover .org-name{color:var(--accent-2)}
+.cards .org-row{background:white}
+.cards .org-row:hover{box-shadow:0 5px 16px #092a3210}
+.sector-browser summary{cursor:pointer}
+@media(max-width:1000px){
+ .directory .dir-head{flex-wrap:wrap}
+ .directory .dir-head>div:first-child{flex:1 0 100%}
+ .directory .quick{margin-left:0}
+}
+@media(max-width:420px){
+ .quick{gap:5px}
+ .quick button{padding:0 7px;font-size:12px;gap:4px}
+ .quick svg{width:14px}
+ .dir-head .layout-switch button{width:27px}
+}
+.searchbox input{cursor:text;padding-inline:38px}
+.searchbox svg{position:absolute;left:12px;top:11px;color:var(--muted)}
+.searchbox .slash{font-size:12px;padding:2px 5px;border:1px solid var(--line);border-radius:4px}
+.toggle,.reset{font-size:13px}
+.toggle input{width:15px;height:15px}
+.reset{color:var(--accent-2);text-decoration:none;padding:6px}
+.sector-browser{margin-top:4px}
+.sector-browser summary{min-height:48px;color:var(--accent-2);font-weight:500}
+.sector-card,.logo-frame,.btn,.pill,.agents pre{border-radius:9px}
+.directory.section{padding-top:22px}
+.dir-head{display:flex;align-items:center;flex-wrap:nowrap;border:0;gap:8px;padding-bottom:16px}
+.dir-head>div:first-child{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.dir-head h2{font-size:22px;font-weight:650;letter-spacing:0}
+.dir-sub{font-size:12px;letter-spacing:0;margin:0}
+.layout-switch{display:flex;gap:2px;padding:3px;border-radius:9px;background:#eaf1f2}
+.layout-switch button{display:grid;place-items:center;cursor:pointer;border:0;border-radius:6px;background:transparent;width:34px;height:29px;color:var(--muted)}
+.layout-switch button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #1825691a;color:var(--accent-2)}
+.layout-switch svg{width:17px;fill:none;stroke:currentColor;stroke-width:1.7}
+.org-cols{font-size:12px;background:#f1f6f6;padding-block:10px;letter-spacing:.04em;border:none;border-radius:7px}
+.sector-group{margin-top:24px}
+.sector-group:first-child{margin-top:14px}
+.sector-head{align-items:center;gap:8px;padding-block:6px 12px}
+.sector-head h3{font-size:16px;font-weight:600;letter-spacing:0}
+.sector-no,.sector-count{font-size:12px;color:var(--accent-2)}
+.sector-boundary,.cell-meta,.cell-loc{font-size:12px}
+.org-name{font-size:16px;font-weight:600;letter-spacing:0}
+.org-desc{font-size:14px}
+.row-arrow{opacity:.55;transform:translate(0,-50%);color:var(--accent-2)}
+.org-row:before{transition:none}
+.org-row:focus-visible{outline:2px solid var(--accent-2);outline-offset:-2px}
+.p-name{font-weight:650}
+.p-hero .logo-frame{background:white}
+.p-hero .pill.cta:hover{color:white;background:var(--accent-2)}
+.agents p,.agents pre,.path-list a{font-size:13px}
+/* Same buttons and keyboard behavior in either layout. */
+.latest-check{flex:none;font-size:11px;color:var(--accent-2);background:#e1f6ef;border-radius:5px;padding:2px 6px}
+.cards .org-cols{display:none}
+.cards .sector-group{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,334px),1fr));gap:14px}
+.cards .sector-head{grid-column:1/-1}
+.cards .org-row{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:18px;border:1px solid var(--line);border-radius:12px;transition:border-color .2s}
+.cards .org-row:hover{border-color:var(--accent)}
+.cards .cell-name{padding-right:20px}
+.cards .org-desc{display:-webkit-box;white-space:normal;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow-wrap:anywhere;margin-bottom:auto}
+.cards .cell-meta{text-align:left;border-top:1px solid var(--line);padding-top:10px;overflow:hidden;text-overflow:ellipsis}
+.cards .row-arrow{top:35px;right:18px}
+@media(max-width:1170px){
+  .nav-meta>span{display:none}
+  .toolbar-wrap{position:relative;top:auto}
+  .toolbar{display:grid;grid-template-columns:1fr auto}
+  .searchbox{grid-column:1/-1}
+  .filters{gap:10px}
+}
+@media(max-width:900px){
+  .nav-inner{flex-wrap:wrap;gap:0;padding-top:10px}
+  .site-nav-tabs{width:100%;flex:1 0 100%;gap:22px}
+  .class-tab{padding:10px 0 8px}
+  .field select{max-width:130px}
+  .hero-field{left:12%}
+  .hero-inner{padding-block:34px}
+}
+@media(max-width:760px){
+  .wordmark .mark,.wordmark .sub{font-size:16px}
+  .wordmark svg{width:26px;height:26px}
+  .site-nav-tabs{gap:0;justify-content:space-between}
+  .class-tab{font-size:12px;gap:3px}
+  .class-tab .ct-count{font-size:10px}
+  .hero-inner{padding-block:28px}
+  .nav-inner{padding-bottom:0}
+  .hero-count{max-width:66%}
+  .hero-field{left:25%;right:-12%;mask-image:linear-gradient(90deg,transparent 12%,black 58%)}
+  .class-title{font-size:36px;margin:14px 0}
+  .hero-count{font-size:13px}
+  .edition{font-size:10px}
+  .toolbar{display:flex;gap:10px;padding-block:14px}
+  .searchbox{flex:1 0 100%}
+  .searchbox input{font-size:16px}
+  .filters:not(.right){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));flex:1 0 100%;gap:10px 6px}
+  .field{display:block}
+  .field>span{position:absolute;clip-path:inset(50%)}
+  .field select{width:100%;max-width:none;height:36px;padding-inline:4px;font-size:12px}
+  .field:last-child{grid-column:3;grid-row:1}
+  .toggle{font-size:12px;min-height:32px}
+  .filters.right{position:absolute;right:0;bottom:14px}
+  .toolbar{position:relative}
+  .dir-head>div:first-child{display:block}
+  .dir-head h2{font-size:19px}
+  .dir-sub{font-size:11px}
+  .sector-head h3{white-space:normal}
+  .sector-head{padding-left:0}
+  .org-row{padding-left:0;gap:7px}
+  .org-desc{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .org-row .latest-check{font-size:10px;padding:1px 3px}
+  .cell-meta{font-size:11px;max-width:32vw;overflow:hidden;text-overflow:ellipsis}
+  .cards .cell-meta{max-width:none}
+}
+@media(max-width:370px){.class-tab .ct-count{display:none}.toggle{font-size:11px;gap:3px}}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#main" data-scroll="main">跳到机构索引</a>
 <header class="site-header" id="site-header">
   <div class="shell nav-inner">
-    <a class="wordmark" href="#main" data-scroll="main"><span class="mark">中国 AI</span><span class="sub">机会索引</span></a>
+    <a class="wordmark" href="#main" data-scroll="main"><svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M1 10 16 2l15 8-15 8zM1 16l5-2.7 10 5.4 10-5.4 5 2.7-15 8zM1 22l5-2.7 10 5.4 10-5.4 5 2.7-15 8z"/></svg><span class="mark">中国 AI</span><span class="sub">机会索引</span></a>
     <nav class="site-nav-tabs" id="classbar" aria-label="机构类别">
       <button class="class-tab" type="button" data-class="startups" aria-pressed="true">创业公司<span class="ct-count">__STARTUPS__</span></button>
       <button class="class-tab" type="button" data-class="incumbents" aria-pressed="false">现有巨头<span class="ct-count">__INCUMBENTS__</span></button>
@@ -703,9 +857,9 @@ footer a:hover{color:var(--accent-2)}
       <button class="class-tab ghost" type="button" data-class="unresolved" aria-pressed="false">未归类<span class="ct-count">__UNRESOLVED__</span></button>
     </nav>
     <div class="nav-meta">
-      <span>数据截至 <time datetime="__LATEST__">__LATEST__</time></span>
-      <a href="../index.json">机器索引</a>
-      <a href="#agents" data-scroll="agents">供 Agent 读取</a>
+      <span>最近核查 <time datetime="__LATEST__">__LATEST__</time></span>
+      <a href="../index.json">JSON ↗</a>
+      <a href="#agents" data-scroll="agents">Agent 文档</a>
     </div>
   </div>
 </header>
@@ -719,27 +873,18 @@ footer a:hover{color:var(--accent-2)}
         <rect width="100%" height="100%" filter="url(#grain-noise)"></rect>
       </svg>
       <div class="shell hero-inner">
-        <p class="hero-kicker">机构索引</p>
+        <div class="edition" id="edition" lang="en"></div>
         <h1 class="class-title" id="class-title">创业公司</h1>
         <p class="hero-count" id="hero-count">__STARTUPS__ 家新进经营型机构</p>
-        <p class="hero-dek">先分创业公司、现有巨头与金融机构，再按赛道展开公司档案、核心人物与公开渠道。每条判断都能回到来源。</p>
-        <button type="button" class="hero-cue" data-scroll="sectors">向下浏览 <span aria-hidden="true">↓</span></button>
       </div>
     </section>
 
     <div class="paper">
-      <section class="shell section sectors reveal" id="sectors" aria-labelledby="sectors-title">
-        <div class="sec-bar">
-          <h2 id="sectors-title">按赛道浏览</h2>
-          <p class="sec-hint" id="sectors-hint">点选赛道卡片筛选下方公司，再次点击取消；卡片内数字为当前类别的机构数。</p>
-        </div>
-        <div class="sector-grid" id="sector-grid"></div>
-      </section>
-
       <div class="toolbar-wrap">
         <div class="shell toolbar">
           <div class="searchbox">
             <label class="sr-only" for="q">在当前类别内搜索机构名、别名或方向</label>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
             <input id="q" type="search" placeholder="搜索机构名、别名或方向" autocomplete="off" spellcheck="false">
             <span class="slash" aria-hidden="true">/</span>
           </div>
@@ -750,9 +895,17 @@ footer a:hover{color:var(--accent-2)}
             <label class="toggle"><input id="f-people" type="checkbox"><span>有公开人物</span></label>
             <label class="field"><span>排序</span><select id="f-sort"></select></label>
           </div>
-          <div class="filters right"><button class="reset" id="reset" type="button">清除</button></div>
+          <div class="filters right"><button class="reset" id="reset" type="button">重置</button></div>
         </div>
       </div>
+
+      <details class="shell sector-browser" id="sectors">
+        <summary>
+          <span id="sectors-title">按赛道浏览</span>
+        </summary>
+        <p class="sec-hint" id="sectors-hint">点选赛道卡片筛选下方公司，再次点击取消；卡片内数字为当前类别的机构数。</p>
+        <div class="sector-grid" id="sector-grid"></div>
+      </details>
 
       <section class="shell section directory reveal" id="directory" data-class="startups" aria-labelledby="dir-title">
         <div class="dir-head">
@@ -760,7 +913,15 @@ footer a:hover{color:var(--accent-2)}
             <h2 id="dir-title">全部公司</h2>
             <p class="dir-sub" id="result-count" aria-live="polite">共 __STARTUPS__ 家</p>
           </div>
-          <p class="sort-note" id="sort-note">排序：按赛道分组，组内按名称字母序（中文按拼音）。这是本页的排序顺序。</p>
+          <div class="quick">
+            <button type="button" id="hiring" aria-pressed="false" title="收录了招聘官网或招聘邮箱，具体岗位以官方信息为准"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12q9 4 18 0M12 12v4"/></svg>有招聘入口</button>
+            <button type="button" id="favorites" aria-pressed="false" title="查看当前类别中收藏在本机的机构"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>已收藏 <span id="saved-count"></span></button>
+          </div>
+          <div class="layout-switch" role="group" aria-label="显示方式">
+            <button type="button" aria-label="列表视图" title="列表视图" aria-pressed="true" data-layout="list"><svg viewBox="0 0 20 20"><path d="M2 4h2m3 0h11M2 10h2m3 0h11M2 16h2m3 0h11"/></svg></button>
+            <button type="button" aria-label="卡片视图" title="卡片视图" aria-pressed="false" data-layout="grid"><svg viewBox="0 0 20 20"><path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM12 12h6v6h-6z"/></svg></button>
+          </div>
+          <p class="sort-note sr-only" id="sort-note">排序：按赛道分组，组内按名称字母序（中文按拼音）。这是本页的排序顺序。</p>
         </div>
         <div class="org-cols" id="org-cols" aria-hidden="true"><span>名称</span><span>简介</span><span>地点</span><span>人物 · 渠道</span></div>
         <div id="org-list" class="org-list" aria-label="机构列表" role="region"></div>
@@ -936,7 +1097,7 @@ footer a:hover{color:var(--accent-2)}
 
   var state = {
     cls: "startups", q: "", category: "all", city: "all",
-    channels: false, people: false, sort: "category", org: null
+    hiring: false, channels: false, people: false, sort: "category", org: null
   };
 
   var qEl = document.getElementById("q");
@@ -1107,12 +1268,26 @@ footer a:hover{color:var(--accent-2)}
     return COLLATOR.compare(recA.name, recB.name);
   }
 
+  var saved = new Set();
+  try {
+    var ids = JSON.parse(localStorage.getItem("cnjobs-saved") || "[]");
+    if (Array.isArray(ids)) saved = new Set(ids.filter(function (id) { return BY_ID.has(id); }));
+  } catch (_) {}
+  var hiring = document.getElementById("hiring");
+  var favorites = document.getElementById("favorites");
+  var onlySaved = false;
+  function careersUrl(record) {
+    var slot = resolveSlots(record).slots.careers;
+    return slot && safeUrl(slot.url);
+  }
   function visibleOrgs() {
     var query = state.q.trim().toLocaleLowerCase();
     return classOrgs(state.cls).filter(function (org) {
       var record = org.record;
       if (state.category !== "all" && groupKey(record) !== state.category) return false;
       if (state.city !== "all" && cityText(record).indexOf(state.city) === -1) return false;
+      if (onlySaved && !saved.has(record.id)) return false;
+      if (state.hiring && !careersUrl(record) && !(record.contacts || {}).recruitment_email) return false;
       if (state.channels && !(record.channels || []).length) return false;
       if (state.people && !(record.people || []).length) return false;
       return matches(org, query);
@@ -1161,7 +1336,7 @@ footer a:hover{color:var(--accent-2)}
     var parents = Array.from(groups.keys()).map(function (pid) {
       var info = parentInfo(pid);
       var profile = info.profile_id && BY_ID.get(info.profile_id);
-      if (profile && profile.class !== "incumbents") profile = null;
+      if (profile && (profile.class !== "incumbents" || rows.indexOf(profile) < 0)) profile = null;
       return {
         kind: "parent",
         info: info,
@@ -1300,7 +1475,7 @@ footer a:hover{color:var(--accent-2)}
     var ctx = canvas.getContext("2d");
     if (!ctx) return null;
     var opts = options || {};
-    var accent = opts.accent || "185,135,79";
+    var accent = opts.accent || "122,143,255";
     var maxPoints = opts.max || 110;
     var motif = opts.motif || "stars";
     var reduced = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)").matches : false;
@@ -1370,6 +1545,7 @@ footer a:hover{color:var(--accent-2)}
     }
 
     function build() {
+      if (opts.contours) return;
       if (motif === "lattice") { buildLattice(); return; }
       if (motif === "ledgers") { buildLedgers(); return; }
       buildStars();
@@ -1388,6 +1564,30 @@ footer a:hover{color:var(--accent-2)}
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       build();
       return true;
+    }
+
+    // Sample a terrain as a field of luminous points, fading towards the title.
+    function drawContours() {
+      var w = field.w, h = field.h;
+      ctx.clearRect(0, 0, w, h);
+      var phase = motif === "ledgers" ? 1.8 : motif === "lattice" ? 3.7 : 0;
+      var cols = Math.ceil(w / 4);
+      for (var j = 0; j <= 64; j++) {
+        var z = j / 64;
+        ctx.fillStyle = j % 12 === 0 ? "#ccfff0" : z < .43 ? "#55c9ec" : "#48efd0";
+        for (var i = Math.floor(cols * .25); i <= cols; i++) {
+          var x = i / cols;
+          var ridge = Math.exp(-Math.pow((x - .78 + .11*z) * 6, 2));
+          var y = .59 + .62*z - .32*ridge + .16*Math.sin(15*x + 4*z + phase)
+            + .12*Math.cos(24*x - 6*z + phase) + .04*Math.sin(38*x + 5*z);
+          var light = Math.min(1, (x-.25)*3.8) * (.44+.4*Math.cos(9*z+6*x));
+          ctx.globalAlpha = Math.max(0,light) * (1-.55*z);
+          ctx.beginPath();
+          ctx.arc(x*w, y*h, .72+z*.56, 0, Math.PI*2);
+          ctx.fill();
+        }
+      }
+      ctx.globalAlpha = 1;
     }
 
     function drawStars(move) {
@@ -1585,6 +1785,7 @@ footer a:hover{color:var(--accent-2)}
     }
 
     function draw(move) {
+      if (opts.contours) { drawContours(); return; }
       if (!field.w || !field.h) return;
       if (motif === "lattice") drawLattice(move);
       else if (motif === "ledgers") drawLedgers(move);
@@ -1598,7 +1799,7 @@ footer a:hover{color:var(--accent-2)}
       canvas.setAttribute("data-motif", name);
       field.t = 0.18;
       if (field.w > 1) build();
-      if (reduced) { draw(false); return; }
+      if (reduced || opts.contours) { draw(false); return; }
       if (field.visible) { stop(); start(); }
     };
 
@@ -1610,7 +1811,7 @@ footer a:hover{color:var(--accent-2)}
     }
 
     function start() {
-      if (reduced) { draw(false); return; }
+      if (reduced || opts.contours) { draw(false); return; }
       if (field.raf) return;
       field.raf = window.requestAnimationFrame(loop);
     }
@@ -1628,7 +1829,7 @@ footer a:hover{color:var(--accent-2)}
       if (resizeTimer) return;
       resizeTimer = window.setTimeout(function () {
         resizeTimer = 0;
-        if (size() && reduced) draw(false);
+        if (size() && (reduced || opts.contours)) draw(false);
       }, 180);
     });
 
@@ -1639,7 +1840,7 @@ footer a:hover{color:var(--accent-2)}
     new IntersectionObserver(function (entries) {
       field.visible = entries[0].isIntersecting;
       if (field.visible) {
-        if (field.w < 2) size();
+        size();
         start();
       } else {
         stop();
@@ -1679,7 +1880,11 @@ footer a:hover{color:var(--accent-2)}
     rows.forEach(function (org) { seen[groupKey(org.record)] = true; });
     var unit = state.cls === "investors" ? "个类型" : "个赛道";
     renderHeroTitle(meta.label);
-    document.getElementById("hero-count").textContent = rows.length + " 家" + meta.description + " · " + Object.keys(seen).length + " " + unit;
+    document.getElementById("hero-count").textContent = "收录 " + rows.length + " 家机构，覆盖 " + Object.keys(seen).length + " " + unit;
+    document.getElementById("edition").textContent = ({
+      startups:"01  /  STARTUPS", incumbents:"02  /  INCUMBENTS",
+      investors:"03  /  INVESTORS", unresolved:"04  /  UNDER REVIEW"
+    })[state.cls];
     setFieldMotif(heroField, state.cls);
     renderClassNav();
   }
@@ -1762,7 +1967,7 @@ footer a:hover{color:var(--accent-2)}
     var cityNames = Object.keys(cityCounts).sort(function (a, b) {
       return (cityCounts[b] - cityCounts[a]) || (DATA.city_names || []).indexOf(a) - (DATA.city_names || []).indexOf(b);
     });
-    cityEl.innerHTML = '<option value="all">全部城市线索</option>' + cityNames.map(function (city) {
+    cityEl.innerHTML = '<option value="all">全部城市</option>' + cityNames.map(function (city) {
       return '<option value="' + esc(city) + '">' + esc(city) + "（" + cityCounts[city] + "）</option>";
     }).join("");
 
@@ -1839,9 +2044,11 @@ footer a:hover{color:var(--accent-2)}
       third = record.locations_text ? shorten(record.locations_text, 24) : "—";
       fourth = "人物 " + (record.people || []).length + " · 渠道 " + (record.channels || []).length;
     }
+    var recent = record.checked_at === DATA.meta.latest_checked_at ?
+      '<span class="latest-check" title="核查日期 ' + esc(record.checked_at) + '">近期核查</span>' : "";
     var metaCell = fourth == null ? "" : '<span class="cell-meta">' + esc(fourth) + "</span>";
     return '<button type="button" class="org-row' + (isInvestors ? " no-meta" : "") + '" data-open="' + esc(record.id) + '">' +
-      '<span class="cell-name">' + logoHtml(org) + '<span class="org-name">' + esc(record.name) + "</span>" + listedMark(org) + "</span>" +
+      '<span class="cell-name">' + logoHtml(org) + '<span class="org-name">' + esc(record.name) + "</span>" + (saved.has(record.id) ? '<span class="saved-mark" aria-label="已收藏">★</span>' : "") + listedMark(org) + recent + "</span>" +
       '<span class="org-desc" title="' + esc(descTitle) + '">' + esc(desc) + "</span>" +
       '<span class="cell-loc">' + esc(third) + "</span>" +
       metaCell +
@@ -1874,9 +2081,25 @@ footer a:hover{color:var(--accent-2)}
       '<span class="sector-count">' + count + " 个业务单元</span></div>";
   }
 
+  var layoutButtons = document.querySelectorAll(".layout-switch button");
+  function setLayout(layout) {
+    directoryEl.classList.toggle("cards", layout === "grid");
+    layoutButtons.forEach(function (button) {
+      button.setAttribute("aria-pressed", String(button.dataset.layout === layout));
+    });
+  }
+  layoutButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      setLayout(button.dataset.layout);
+      try { localStorage.setItem("cnjobs-layout", button.dataset.layout); } catch (_) {}
+    });
+  });
+  try { setLayout(localStorage.getItem("cnjobs-layout") || "list"); } catch (_) {}
+
   function renderChrome() {
     var chrome = CLASS_CHROME[state.cls] || CLASS_CHROME.startups;
     dirTitleEl.textContent = chrome.dir;
+    document.getElementById("sectors-title").textContent = state.cls === "investors" ? "按机构类型浏览" : "按赛道浏览";
     sectorsHintEl.textContent = chrome.sectors;
     directoryEl.dataset.class = state.cls;
     orgColsEl.classList.toggle("no-meta", state.cls === "investors");
@@ -1902,9 +2125,17 @@ footer a:hover{color:var(--accent-2)}
   }
 
   function renderList() {
+    hiring.setAttribute("aria-pressed", String(!!state.hiring));
+    favorites.setAttribute("aria-pressed", String(onlySaved));
+    var savedCount = classOrgs(state.cls).filter(function (org) { return saved.has(org.record.id); }).length;
+    document.getElementById("saved-count").textContent = savedCount;
     var rows = visibleOrgs();
     resultEl.textContent = resultLine(rows);
     if (!rows.length) {
+      if (onlySaved && !savedCount) {
+        listEl.innerHTML = '<div class="empty"><h3>当前类别还没有收藏</h3><p>打开机构详情，点击「收藏」即可保存在这台设备上。</p><button class="btn" data-clear="1">浏览全部</button></div>';
+        return;
+      }
       listEl.innerHTML = '<div class="empty"><h3>没有匹配的机构</h3><p>试试减少城市、赛道或“有公开渠道／人物”的条件，或者清空搜索词。</p><button type="button" class="btn" data-clear="1">清除筛选</button></div>';
       return;
     }
@@ -1957,6 +2188,14 @@ footer a:hover{color:var(--accent-2)}
     var used = {};
     var websiteChannel = slotFromChannel(record, "website");
     var careersChannel = slotFromChannel(record, "careers");
+    // A matching official channel carries its own review date and evidence.
+    if (contacts.careers_url && (!careersChannel || careersChannel.url !== contacts.careers_url)) {
+      careersChannel = (record.channels || []).filter(function (c) {
+        return c.platform === "careers" && c.url === contacts.careers_url;
+      }).map(function (c) {
+        return { url: c.url, status: c.verification_status, checked_at: c.checked_at, channel: c };
+      })[0];
+    }
     var boss = slotFromChannel(record, "boss_zhipin", "recruitment_platform");
     var liepin = slotFromChannel(record, "liepin", "recruitment_platform");
     var linkedin = slotFromChannel(record, "linkedin", "professional_social");
@@ -1969,7 +2208,7 @@ footer a:hover{color:var(--accent-2)}
       used: used,
       slots: {
         website: contactSlot(record, contacts.website, "官网") || websiteChannel,
-        careers: contactSlot(record, contacts.careers_url, "官网投递") || careersChannel,
+        careers: careersChannel || contactSlot(record, contacts.careers_url, "官网投递"),
         email: contacts.recruitment_email ? { mailto: contacts.recruitment_email, status: "archive", checked_at: record.checked_at } : null,
         boss: boss,
         liepin: liepin,
@@ -1981,7 +2220,7 @@ footer a:hover{color:var(--accent-2)}
 
   function slotStatus(slot) {
     if (!slot) return "";
-    if (slot.status === "archive") return "档案字段，核查 " + slot.checked_at;
+    if (slot.status === "archive") return "档案收录，入口待复核";
     return label(L.verification, slot.status) + "，核查 " + slot.checked_at;
   }
 
@@ -2272,19 +2511,20 @@ footer a:hover{color:var(--accent-2)}
   function profileLinks(org) {
     var record = org.record;
     var website = websiteUrl(record);
-    var links = [];
+    var active = saved.has(record.id);
+    var links = ['<button class="pill" type="button" data-save="' + esc(record.id) + '" aria-pressed="' + active + '">' + (active ? "★ 已收藏" : "☆ 收藏") + "</button>"];
+    var contacts = record.contacts || {};
+    var careers = careersUrl(record);
+    if (careers) links.push(link(careers, "招聘入口 ↗", "pill"));
+    if (contacts.recruitment_email) {
+      links.push('<a class="pill" href="mailto:' + esc(contacts.recruitment_email) + '">招聘邮箱</a>');
+    }
     if (org.class === "investors") {
-      var contacts = record.contacts || {};
       if (contacts.other_email) {
         var purpose = contacts.other_email_purpose || "";
         var mailLabel = /BP|商业计划/i.test(purpose) ? "BP 邮箱" : "公开邮箱";
         links.push('<a class="pill" href="mailto:' + esc(contacts.other_email) + '" title="' + esc(purpose || "公开邮箱") + '">' +
           esc(mailLabel) + ' <span aria-hidden="true">↗</span></a>');
-      }
-      if (contacts.recruitment_email) {
-        links.push('<a class="pill" href="mailto:' + esc(contacts.recruitment_email) + '">招聘邮箱</a>');
-      } else if (contacts.careers_url) {
-        links.push(link(contacts.careers_url, "招聘入口", "pill"));
       }
       var investorSocials = socialLinks(record);
       if (investorSocials) links.push(investorSocials);
@@ -2565,6 +2805,7 @@ footer a:hover{color:var(--accent-2)}
     if (state.cls !== "startups") params.set("class", state.cls);
     if (state.category !== "all") params.set("cat", state.category);
     if (state.city !== "all") params.set("city", state.city);
+    if (state.hiring) params.set("jobs", "1");
     if (state.channels) params.set("ch", "1");
     if (state.people) params.set("ppl", "1");
     if (state.sort !== "category") params.set("sort", state.sort);
@@ -2588,6 +2829,7 @@ footer a:hover{color:var(--accent-2)}
     var known = state.cls === "investors" ? MATURITY_ORDER.indexOf(category) !== -1 : CAT_BY_ID.has(category);
     state.category = known ? category : "all";
     state.city = (DATA.city_names || []).indexOf(city) !== -1 ? city : "all";
+    state.hiring = params.get("jobs") === "1";
     state.channels = params.get("ch") === "1";
     state.people = params.get("ppl") === "1";
     state.sort = SORTS.indexOf(sort) !== -1 ? sort : "category";
@@ -2661,6 +2903,8 @@ footer a:hover{color:var(--accent-2)}
     state.cls = id;
     state.category = "all";
     state.city = "all";
+    state.hiring = false;
+    onlySaved = false;
     state.channels = false;
     state.people = false;
     state.org = null;
@@ -2674,6 +2918,8 @@ footer a:hover{color:var(--accent-2)}
     state.q = "";
     state.category = "all";
     state.city = "all";
+    state.hiring = false;
+    onlySaved = false;
     state.channels = false;
     state.people = false;
     state.sort = "category";
@@ -2703,6 +2949,16 @@ footer a:hover{color:var(--accent-2)}
     });
   });
 
+  hiring.addEventListener("click", function () {
+    state.hiring = !state.hiring;
+    writeHash();
+    renderList();
+  });
+  favorites.addEventListener("click", function () {
+    onlySaved = !onlySaved;
+    renderList();
+  });
+
   channelsEl.addEventListener("change", function () {
     state.channels = channelsEl.checked;
     writeHash();
@@ -2720,6 +2976,17 @@ footer a:hover{color:var(--accent-2)}
   document.addEventListener("click", function (event) {
     var target = event.target;
 
+    var save = target.closest("[data-save]");
+    if (save) {
+      var id = save.dataset.save;
+      if (saved.has(id)) saved.delete(id); else saved.add(id);
+      save.setAttribute("aria-pressed", String(saved.has(id)));
+      save.textContent = saved.has(id) ? "★ 已收藏" : "☆ 收藏";
+      try { localStorage.setItem("cnjobs-saved", JSON.stringify(Array.from(saved))); }
+      catch (_) { toast("浏览器禁止存储，收藏仅本次有效"); }
+      renderList();
+      return;
+    }
     var back = target.closest("[data-back]");
     if (back) { closeProfile(); return; }
 
@@ -2809,6 +3076,7 @@ footer a:hover{color:var(--accent-2)}
     };
     syncNavHeight();
     window.addEventListener("resize", syncNavHeight);
+    if (window.ResizeObserver) new ResizeObserver(syncNavHeight).observe(headerEl);
     if (!("IntersectionObserver" in window) || !heroEl) return;
     new IntersectionObserver(function (entries) {
       headerEl.classList.toggle("solid", !entries[0].isIntersecting);
@@ -2861,7 +3129,7 @@ footer a:hover{color:var(--accent-2)}
     items.forEach(function (el) { io.observe(el); });
   }
 
-  heroField = initField(document.getElementById("hero-canvas"), { accent: "185,135,79", max: 110, motif: "stars" });
+  heroField = initField(document.getElementById("hero-canvas"), { contours: true, accent: "122,143,255", max: 110, motif: "stars" });
   profileField = initField(document.getElementById("profile-canvas"), { accent: "127,174,154", max: 80, motif: "stars" });
   setupChrome();
   setupHeroScroll();

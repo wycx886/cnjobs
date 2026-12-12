@@ -28,7 +28,7 @@
     ],
     "labelled_at": "2026-11-11"
   },
-  "focus": "新科技、互联网、消费及医疗等；覆盖智能硬件与出海技术项目。",
+  "focus": "布局新科技、AI 与互联网及新消费、医疗健康。官网列出的新科技投资方向包括智能硬件、机器人、自动驾驶、半导体和企业服务与产业升级，并在消费与互联网方向关注 AI 应用与全球化品牌。",
   "stage": "早期及成长期。",
   "representative_cases": [
     {
@@ -56,6 +56,15 @@
       "outcome": "Waffo公司2026年2月公告最新A轮超过1500万美元，高榕与Illuminate Financial联合领投。",
       "evidence_source_ids": [
         "s04"
+      ]
+    },
+    {
+      "company": "智元机器人",
+      "attribution": "current_firm",
+      "investor_or_team": "高榕创投",
+      "outcome": "官网将智元机器人列入被投企业。",
+      "evidence_source_ids": [
+        "s10"
       ]
     }
   ],
@@ -143,9 +152,17 @@
       "supports": "高榕创投：投中2024年度中国最佳创业投资机构TOP100第34名",
       "published_date": "2025-04-18",
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s10",
+      "title": "高榕创投官网｜投资领域及被投企业",
+      "url": "https://www.gaorongvc.com/portfolio.html",
+      "supports": "核实新科技、AI 与互联网及新消费、医疗健康的投资方向；投资组合页面列有智元机器人。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
-  "checked_at": "2026-11-11",
+  "checked_at": "2026-12-12",
   "organization_type": "investment_firm",
   "targeting": {
     "kind": "editorial_assessment",

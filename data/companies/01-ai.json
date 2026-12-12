@@ -13,8 +13,8 @@
     "year": 2023,
     "basis": "公司官网“关于我们”称2023年5月成立；36氪项目库工商信息成立时间为2023-05-16。"
   },
-  "focus": "产业模型与企业决策AI",
-  "products": "Yi模型、老板AI、投资官AI、销冠AI",
+  "focus": "面向企业决策与产业智能体的全栈解决方案，覆盖行业及主权大模型训练与部署。",
+  "products": "Yi 系列模型、万智企业大模型平台与万策企业 AI 决策中枢。万策于 2026 年 7 月发布，面向经营管理、投资和销售推出老板 AI、投资官 AI、销冠 AI。",
   "locations_text": "北京、上海（原表；当前具体岗位待招聘页核对）",
   "comparison": {
     "kind": "editorial_analysis",
@@ -96,7 +96,7 @@
     "other_email_purpose": null
   },
   "notes": "原表careers.html入口本次读取失败，暂保留历史链接并标待确认；未查到可核验公开投递邮箱，勿凭命名规则猜测。",
-  "checked_at": "2026-11-12",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -174,6 +174,22 @@
       "supports": "2026-11-02报道：零一万物完成股权融资，金额数亿元，投资方为杭州市国资、临平区国资；未披露具体出资平台。",
       "published_date": "2026-11-02",
       "checked_at": "2026-11-12"
+    },
+    {
+      "id": "s10",
+      "title": "零一万物官网：企业 AI 产品与公司里程碑",
+      "url": "https://www.01.ai/Yi",
+      "supports": "万智企业大模型平台、万策发布时间及三类决策应用",
+      "published_date": null,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "s11",
+      "title": "零一万物官方公司介绍",
+      "url": "https://www.lingyiwanwu.com/en/about.html",
+      "supports": "企业级方案、行业智能体与行业及主权模型训练和部署",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

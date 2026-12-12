@@ -12,7 +12,7 @@
   ],
   "category_id": "02",
   "focus": "云侧AI基础设施与模型服务，包括百炼MaaS、模型训练推理与通义模型API",
-  "products": "百炼大模型服务平台、PAI、Qwen API、模型训练/调优/部署/推理服务；官方文档称提供文本、视觉、语音、全模态及向量模型API。",
+  "products": "百炼大模型服务平台、PAI、Qwen API、模型训练／调优／部署／推理服务。2026 年云栖大会公布 AgentCore（企业智能体构建、运行与管理）、Agent Security Center 和 Agent Context（实时上下文与长期记忆）。百炼 Token Plan 于 11 月 16 日接入 Qwen4-Max，个人版和团队版均支持。",
   "locations_text": "杭州；岗位城市以阿里云招聘官网为准",
   "comparison": {
     "kind": "editorial_analysis",
@@ -35,7 +35,7 @@
     "other_email_purpose": null
   },
   "notes": "本条是业务板块档案，不是集团全部业务。百炼文档更新于2026-11-12；模型与价格随版本变化，档案只记录公开结构与定位。2026-04李飞飞接任阿里云CTO，见36氪报道。",
-  "checked_at": "2026-11-13",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -77,6 +77,24 @@
       "published_date": null,
       "checked_at": "2026-11-13",
       "scope": "channel"
+    },
+    {
+      "id": "s06",
+      "scope": "organization",
+      "title": "阿里云：2026 云栖大会全栈 AI 战略路线图",
+      "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy?_p_lc=1",
+      "supports": "阿里云在云栖大会公布面向模型、智能体运行及上下文的云服务升级，包含 AgentCore、Agent Security Center 与 Agent Context。",
+      "published_date": "2026-09-22",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "s07",
+      "scope": "organization",
+      "title": "阿里云百炼：Token Plan 产品更新",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/token-plan-product-updates",
+      "supports": "2026-11-16 更新条目确认 Qwen4-Max 接入个人版和团队版；11 月 25 日预览版退役，原模型 ID 路由至正式版。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

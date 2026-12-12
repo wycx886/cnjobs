@@ -29,8 +29,8 @@
     ],
     "labelled_at": "2026-11-11"
   },
-  "focus": "科技、医疗健康、消费；科技投资包括AI及机器人等。",
-  "stage": "覆盖种子、风险投资、成长及并购等阶段。",
+  "focus": "面向全球投资科技、医疗健康与消费三大领域，科技投资覆盖 AI 和机器人等方向。",
+  "stage": "股权投资横跨种子期、风险投资、成长和并购，平台同时开展基建与公开股票投资。",
   "representative_cases": [
     {
       "company": "BOSS直聘",
@@ -160,9 +160,17 @@
       "supports": "红杉中国：投中2024年度中国最佳创业投资机构TOP100第1名",
       "published_date": "2025-04-18",
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s13",
+      "title": "HSG 官方机构介绍",
+      "url": "https://www.hsgcap.com/about-us/",
+      "supports": "核实全球投资范围、科技／医疗健康／消费三大领域，以及种子、风投、成长、并购、基建和公开股票投资布局。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
-  "checked_at": "2026-11-11",
+  "checked_at": "2026-12-12",
   "organization_type": "investment_firm",
   "targeting": {
     "kind": "editorial_assessment",

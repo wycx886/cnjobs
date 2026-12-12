@@ -75,11 +75,29 @@
         "s04"
       ],
       "notes": null
+    },
+    {
+      "id": "ch-careers-nio",
+      "layer": "official",
+      "platform": "careers",
+      "url": "https://www.nio.com/careers",
+      "purpose": "recruitment",
+      "owner": {
+        "scope": "organization",
+        "name": "蔚来",
+        "role": null
+      },
+      "verification_status": "confirmed",
+      "checked_at": "2026-12-12",
+      "source_ids": [
+        "s06"
+      ],
+      "notes": "蔚来全球招聘页，按岗位类别和地点核对具体机会。"
     }
   ],
   "contacts": {
     "website": "http://www.nio.cn/",
-    "careers_url": null,
+    "careers_url": "https://www.nio.com/careers",
     "recruitment_email": null,
     "other_email": null,
     "other_email_purpose": null
@@ -130,9 +148,18 @@
       "supports": "蔚来2024年营收657.32亿元、交付22.197万辆及NIO/9866/新交所上市身份。",
       "published_date": "2025-03-21",
       "checked_at": "2026-11-03"
+    },
+    {
+      "id": "s06",
+      "scope": "channel",
+      "title": "NIO Careers",
+      "url": "https://www.nio.com/careers",
+      "supports": "蔚来全球招聘页，按岗位类别和地点核对具体机会。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
-  "notes": "未核实到独立招聘页与招聘邮箱；招聘入口见 channels 中的猎聘/BOSS 页面。",
+  "notes": "官网提供全球招聘入口，国内招聘平台见渠道列表。",
   "category_id": "08",
   "focus": "智能电动汽车与自研智能驾驶/座舱",
   "products": "蔚来品牌车型、NIO AD智能驾驶、换电体系、NIO Phone",

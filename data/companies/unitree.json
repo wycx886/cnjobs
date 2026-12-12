@@ -169,7 +169,7 @@
   },
   "contacts": {
     "website": "https://www.unitree.com/",
-    "careers_url": "https://www.unitree.com/position/",
+    "careers_url": "https://www.unitree.com/cn/position/",
     "recruitment_email": "hr@unitree.com",
     "other_email": "sales_global@unitree.com",
     "other_email_purpose": "销售"
@@ -262,6 +262,15 @@
       "supports": "上交所股票列表数据：公司简称“宇树科技”、A股代码688836、上市板块为科创板（LIST_BOARD=2）、上市日期20260819、公司全称“宇树科技股份有限公司”。",
       "published_date": null,
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s11",
+      "scope": "channel",
+      "title": "宇树科技｜招贤纳士",
+      "url": "https://www.unitree.com/cn/position/",
+      "supports": "中文招聘页列出机器人、Agent 和大模型相关岗位要求。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {
@@ -316,6 +325,24 @@
         "s05"
       ],
       "notes": null
+    },
+    {
+      "id": "ch-careers-unitree",
+      "layer": "official",
+      "platform": "careers",
+      "url": "https://www.unitree.com/cn/position/",
+      "purpose": "recruitment",
+      "owner": {
+        "scope": "organization",
+        "name": "宇树科技",
+        "role": null
+      },
+      "verification_status": "confirmed",
+      "checked_at": "2026-12-12",
+      "source_ids": [
+        "s11"
+      ],
+      "notes": "中文招聘页列出机器人、Agent 和大模型相关岗位要求。"
     }
   ],
   "people": [

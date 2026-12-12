@@ -69,7 +69,7 @@
 | 类型 | 记录 |
 | --- | --- |
 | 官网 | 未查到公开信息 |
-| 招聘入口 | 未查到公开信息 |
+| 招聘入口 | [https://iflytekresearch.iflytek.com/career](https://iflytekresearch.iflytek.com/career) |
 | 招聘投递邮箱 | 未查到公开信息 |
 | 其他公开邮箱 | 未查到公开信息 |
 | 其他邮箱用途 | 未查到公开信息 |
@@ -83,6 +83,7 @@
 | Layer 1 官方 | website / general | [入口](https://www.iflytek.com) | 科大讯飞；关联机构／集团入口；目标单元归属待核实 | 2026-11-02 | partial / s02；待核实：页面观察主体为“科大讯飞”；不能作为“科大讯飞苏州研究院”本地团队、法人或岗位归属已确认的证据。 |
 | Layer 2 招聘平台 | liepin / recruitment | [入口](https://www.liepin.com/company/4454894/) | 科大讯飞；关联机构／集团入口；目标单元归属待核实 | 2026-11-02 | partial / s03；猎聘为科大讯飞集团主页，未见苏州研究院单独企业主页。 待核实：页面观察主体为“科大讯飞”；不能作为“科大讯飞苏州研究院”本地团队、法人或岗位归属已确认的证据。 |
 | Layer 2 招聘平台 | boss_zhipin / recruitment | [入口](https://www.zhipin.com/gongsi/b01839ea2a062a5c1n1_3dU~.html) | 科大讯飞；关联机构／集团入口；目标单元归属待核实 | 2026-11-02 | partial / s04；待核实：页面观察主体为“科大讯飞”；不能作为“科大讯飞苏州研究院”本地团队、法人或岗位归属已确认的证据。 |
+| Layer 1 官方 | careers / recruitment | [入口](https://iflytekresearch.iflytek.com/career) | 科大讯飞 | 2026-12-12 | confirmed / s07；讯飞研究院的校招和社招入口，不代表苏州研究院有开放岗位。 |
 
 核验的是公开入口与主体归属，不表示岗位仍开放，也不授权发送或投递。
 
@@ -100,3 +101,4 @@
 | s04 | [BOSS直聘企业主页 · 科大讯飞股份有限公司（集团页；无苏州研究院专页）](https://www.zhipin.com/gongsi/b01839ea2a062a5c1n1_3dU~.html) | 公开企业主页主体：科大讯飞；只核验入口归属，不表示具体岗位开放。 | 未标明 | 2026-11-02 |
 | s05 | [新浪财经公司资料 · 科大讯飞股份有限公司（002230）](https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_CorpInfo/stockid/002230.phtml) | 1999-12-30成立、2008-05-12上市、合肥注册地址及语音软件/行业应用主营。 | 未标明 | 2026-11-03 |
 | s06 | [科大讯飞苏州研究院致力打造全球影响力的人工智能高地](https://jsnews.jschina.com.cn/sz/a/201905/t20190515_2308051.shtml) | 科大讯飞苏州研究院在苏州工业园区人工智能产业园开业，科大讯飞苏州科技有限公司自2018年2月成立，下设苏州研究院和双创中心。 | 2019-05-15 | 2026-11-03 |
+| s07 | [讯飞研究院｜加入我们](https://iflytekresearch.iflytek.com/career) | 讯飞研究院的校招和社招入口，不代表苏州研究院有开放岗位。 | 未标明 | 2026-12-12 |

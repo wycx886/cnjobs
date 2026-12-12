@@ -11,7 +11,7 @@
   ],
   "category_id": "02",
   "focus": "字节跳动火山引擎面向企业的模型服务平台，提供大模型 API、推理服务与模型体验入口",
-  "products": "火山方舟（Ark）官方文档展示模型调用示例（如 doubao-seed-2-1-pro-260915）、API 接入地址与模型列表入口；文档首页同时列出 Doubao Seedance 2.5、Doubao Seed Evolving、Doubao Seedream 5.5 等模型。字节跳动官方新闻稿称 Seedance 2.0 发布后上线火山方舟体验中心，模型 API 计划在 2 月中下旬上线火山方舟。官方未在本轮页面披露平台用户量或收入。",
+  "products": "火山方舟（Ark）提供火山引擎多厂商模型 API。官方公告列出豆包 Seed 2.1 Pro、Seed Evolving、Seedance 2.5 系列及 Seedream 5.5。2026 年 11 月新增豆包 Seedance 2.5 Flash 视频生成和 Seed-Audio 1.5 音频生成模型，12 月新增智谱 GLM-5.4 深度思考模型（glm-5-4-261123）。",
   "locations_text": null,
   "comparison": {
     "kind": "editorial_analysis",
@@ -34,7 +34,7 @@
     "other_email_purpose": null
   },
   "notes": "本条是火山引擎模型服务平台业务单元档案，不重复建字节跳动或火山引擎集团档案。火山方舟产品页为 JS 应用，产品能力取自实际打开的官方文档、Seed 模型页和字节跳动新闻稿；未取得平台独立上线日期、用户量或具名负责人，相关字段留空。招聘入口使用字节跳动集团招聘站，不表示方舟团队岗位单独发布。",
-  "checked_at": "2026-11-13",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -75,6 +75,15 @@
       "supports": "字节跳动官网将火山引擎描述为「字节跳动旗下面向中国市场的云与 AI 服务平台」；支持母平台关系与云／AI 定位。",
       "published_date": null,
       "checked_at": "2026-11-13"
+    },
+    {
+      "id": "s06",
+      "scope": "organization",
+      "title": "火山方舟：模型发布公告",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
+      "supports": "官方公告更新于 2026-12-10，11 月条目列出 Seedance 2.5 Flash 和 Seed-Audio 1.5，12 月条目列出智谱 GLM-5.4，支持多厂商模型供应与新增模态。",
+      "published_date": null,
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

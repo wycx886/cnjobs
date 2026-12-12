@@ -8,6 +8,7 @@ investment_firm,idg-capital,IDG资本（IDG Capital）,ch-47409fc46f22f29d,recru
 investment_firm,jinqiu,锦秋基金 Jinqiu Capital,ch-9f0a59b030b4abd9,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/66690f125ed0154a1XZ43tu4FFY~.html,recruitment,organization,锦秋基金 Jinqiu Capital,2026-10-31,confirmed,s05
 investment_firm,lanchi,蓝驰创投（Lanchi Ventures）,ch-b8e709ba8522c086,recruitment_platform,liepin,https://www.liepin.com/company/13769731/,recruitment,organization,蓝驰创投（Lanchi Ventures）,2026-10-31,confirmed,s07
 investment_firm,mpci,经纬创投（MPCi）,ch-69f825c4e2634210,recruitment_platform,boss_zhipin,https://m.zhipin.com/companys/20e9aef95e9b4c2e0nF62ty-.html,recruitment,organization,经纬创投（北京）投资管理顾问有限公司,2026-11-03,partial,s07
+investment_firm,qiming,启明创投（Qiming Venture Partners）,ch-careers-qiming,official,careers,https://www.qimingvc.com/cn/careers,recruitment,organization,启明创投（Qiming Venture Partners）,2026-12-12,confirmed,s13
 investment_firm,shunwei,顺为资本（Shunwei Capital）,ch-39188568080d248e,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/e1dfa6883ddc3db31Xd63di_.html,recruitment,organization,顺为资本（Shunwei Capital）,2026-10-31,confirmed,s04
 investment_firm,shunwei,顺为资本（Shunwei Capital）,ch-8e211bb508ad38bf,recruitment_platform,liepin,https://www.liepin.com/company/9112220/,recruitment,organization,顺为资本（Shunwei Capital）,2026-10-31,confirmed,s05
 investment_firm,source-code,源码资本（Source Code Capital）,ch-caadf1910c0efefc,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/c9d8b3bf0ec8bbd21Hdz2tq-.html,recruitment,organization,源码资本（Source Code Capital）,2026-10-31,confirmed,s08
@@ -20,6 +21,7 @@ investment_firm,zhenfund,真格基金（ZhenFund）,ch-4e44acca8ed87f0b,recruitm
 operating_organization,01-ai,零一万物 01.AI,ch-d390edf10fb7bd12,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/6604fa28d0b480c11X1y09-6FFc~.html,recruitment,organization,零一万物 01.AI,2026-10-31,confirmed,s04
 operating_organization,01-ai,零一万物 01.AI,ch-82f85d40b09a77ae,recruitment_platform,liepin,https://www.liepin.com/company/13948001/,recruitment,organization,零一万物 01.AI,2026-10-31,confirmed,s05
 operating_organization,4paradigm,第四范式,ch-ac7bc7fa9a1fa6ea,official,website,https://www.4paradigm.com/,general,organization,第四范式,2026-11-13,confirmed,s03
+operating_organization,4paradigm,第四范式,ch-careers-4paradigm,official,careers,https://www.4paradigm.com/about/recruit.html,recruitment,organization,第四范式,2026-12-12,confirmed,s04
 operating_organization,abb-china,ABB（中国）,ch-cd075906f7c9ee14,official,website,https://www.abb.com/,general,organization,ABB,2026-11-02,partial,s02
 operating_organization,abb-china,ABB（中国）,ch-dde7e83f16f284e5,official,careers,https://www.abb.com/careers,recruitment,organization,ABB,2026-11-02,partial,s03
 operating_organization,abb-china,ABB（中国）,ch-d7a6667e30996440,recruitment_platform,liepin,https://www.liepin.com/company/gs25867560/,recruitment,organization,ABB(中国)有限公司上海分公司,2026-11-02,partial,s04
@@ -242,6 +244,7 @@ operating_organization,hypershell,极壳科技 Hypershell,ch-3e36b4c899265d3e,re
 operating_organization,iflytek,科大讯飞,ch-7b8e03cb87358532,official,website,https://www.iflytek.com,general,organization,科大讯飞,2026-11-02,partial,s02
 operating_organization,iflytek,科大讯飞,ch-3e49b3e939c8d54b,recruitment_platform,liepin,https://www.liepin.com/company/4454894/,recruitment,organization,科大讯飞,2026-11-02,partial,s03
 operating_organization,iflytek,科大讯飞,ch-6e1dade7125369a9,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/b01839ea2a062a5c1n1_3dU~.html,recruitment,organization,科大讯飞,2026-11-02,partial,s04
+operating_organization,iflytek,科大讯飞,ch-careers-iflytek,official,careers,https://iflytekresearch.iflytek.com/career,recruitment,organization,科大讯飞,2026-12-12,confirmed,s07
 operating_organization,ikingtec,云圣智能 / iKingtec,ch-1e00dc678ad2eb05,official,website,https://ikingtec.com/,general,organization,云圣智能 / iKingtec,2026-11-13,confirmed,s03
 operating_organization,iluvatar-corex,天数智芯,ch-0571369815bc8329,official,website,https://www.iluvatar.com/,general,organization,天数智芯,2026-11-02,confirmed,s02
 operating_organization,iluvatar-corex,天数智芯,ch-aa77f093d0fc4f55,official,careers,https://app.mokahr.com/social-recruitment/iluvatar/98705,recruitment,organization,天数智芯,2026-11-02,confirmed,s03
@@ -380,6 +383,7 @@ operating_organization,netease,网易 NetEase,ch-f77f883ded443bdc,recruitment_pl
 operating_organization,nio,蔚来,ch-9d23dabebd58194f,official,website,http://www.nio.cn/,general,organization,蔚来,2026-11-02,confirmed,s02
 operating_organization,nio,蔚来,ch-f1279f3889e8883d,recruitment_platform,liepin,https://www.liepin.com/company/8524725/,recruitment,organization,蔚来,2026-11-02,confirmed,s03
 operating_organization,nio,蔚来,ch-31c8534cc60bb5c9,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/c61d023bc6632dd91XZy2dQ~.html,recruitment,organization,蔚来汽车,2026-11-02,confirmed,s04
+operating_organization,nio,蔚来,ch-careers-nio,official,careers,https://www.nio.com/careers,recruitment,organization,蔚来,2026-12-12,confirmed,s06
 operating_organization,noematrix,穹彻智能,ch-45508cc150e3f82c,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/5c10d1143d91fc941Hx50tu7FlA~.html,recruitment,organization,穹彻智能,2026-10-31,confirmed,s04
 operating_organization,noematrix,穹彻智能,ch-dc974fb861486cb3,recruitment_platform,liepin,https://www.liepin.com/company/21172769/,recruitment,organization,穹彻智能,2026-10-31,confirmed,s05
 operating_organization,noiz-ai,Noiz AI（声音动力）,ch-47e463db755cb130,official,website,https://noiz.ai/,general,organization,Noiz AI（声音动力）,2026-11-13,confirmed,s03
@@ -462,6 +466,7 @@ operating_organization,shenkong-zhixu,深空之序 / Syntaxis AI,ch-shenkong-off
 operating_organization,shihang-intelligent,世航智能,ch-857fedb8e6a00b17,official,website,https://seahi.com/,general,organization,世航智能,2026-11-13,confirmed,s03
 operating_organization,shoplazza,店匠科技 / Shoplazza,ch-687e33f527dec131,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/3b06f8258c8d70971nd60ty0EQ~~.html,recruitment,organization,店匠科技 / Shoplazza,2026-10-31,confirmed,s05
 operating_organization,shoplazza,店匠科技 / Shoplazza,ch-8a75f3219d9310a9,recruitment_platform,liepin,https://www.liepin.com/company/9397306/,recruitment,organization,店匠科技 / Shoplazza,2026-10-31,confirmed,s06
+operating_organization,shoplazza,店匠科技 / Shoplazza,ch-careers-shoplazza,official,careers,https://www.shoplazza.cn/pages/join-us,recruitment,organization,店匠科技 / Shoplazza,2026-12-12,confirmed,s08
 operating_organization,shulex,Shulex / 杭州数里行间科技有限公司,ch-653f5c5ca463c4cf,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/32c0cc606c28738a1n1-2d24FVI~.html,recruitment,organization,Shulex / 杭州数里行间科技有限公司,2026-10-31,confirmed,s07
 operating_organization,siemens,西门子（中国）,ch-4be38a29861d9da9,official,website,https://www.siemens.com/cn/zh,general,organization,西门子,2026-11-02,partial,s02
 operating_organization,siemens,西门子（中国）,ch-34faac2fd9223887,recruitment_platform,liepin,https://www.liepin.com/company/33708/,recruitment,organization,西门子,2026-11-02,partial,s03
@@ -544,6 +549,7 @@ operating_organization,united-imaging,联影医疗,ch-e54ee1690a2b2457,recruitme
 operating_organization,united-imaging,联影医疗,ch-67d1e75fe852b962,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/4c056cf0a78424e21X17092_ElM~.html,recruitment,organization,联影医疗,2026-11-02,confirmed,s05
 operating_organization,unitree,宇树科技,ch-0f0668da90c6608b,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/fb3f028badcf880b1nZ409u5FVc~.html,recruitment,organization,宇树科技,2026-10-31,confirmed,s04
 operating_organization,unitree,宇树科技,ch-cd5fb1a53ab554ce,recruitment_platform,liepin,https://www.liepin.com/company/9328741/,recruitment,organization,宇树科技,2026-10-31,confirmed,s05
+operating_organization,unitree,宇树科技,ch-careers-unitree,official,careers,https://www.unitree.com/cn/position/,recruitment,organization,宇树科技,2026-12-12,confirmed,s11
 operating_organization,uzero-intelligence,苏州优智汇,ch-ccb3ab6e2ba372bd,official,website,https://www.uzero.ai,general,organization,uZero,2026-11-02,partial,s02
 operating_organization,vast,VAST / Tripo,ch-cb0872859efcb222,recruitment_platform,boss_zhipin,https://www.zhipin.com/gongsi/027f673ab6c1992e1HJy39q6GFQ~.html,recruitment,organization,VAST / Tripo,2026-10-31,confirmed,s04
 operating_organization,vast,VAST / Tripo,ch-f7dac295a98f0271,recruitment_platform,liepin,https://www.liepin.com/company/21156495/,recruitment,organization,VAST / Tripo,2026-10-31,confirmed,s05

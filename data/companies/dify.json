@@ -9,7 +9,7 @@
   ],
   "category_id": "03",
   "focus": "开源LLM应用开发与Agent编排平台",
-  "products": "Dify Workflow、Agent、RAG、模型管理、企业版",
+  "products": "Dify Workflow、Chatflow、Agent、RAG、模型管理与企业版。社区版 1.21.0 支持通过 MCP 调用 Dify 应用，并可选择启用外部 A2A Agent 编排。",
   "locations_text": "Menlo Park总部、东京、苏州、上海；部分岗位远程",
   "comparison": {
     "kind": "editorial_analysis",
@@ -93,7 +93,7 @@
     "other_email_purpose": "合作伙伴/商务邮箱"
   },
   "notes": "更正原表“苏州总部”：当前官方招聘页标Menlo Park HQ，苏州Engineering、上海GTM；苏州语灵仅是原表中国主体称呼，不能等同全球总部。",
-  "checked_at": "2026-11-11",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -172,6 +172,14 @@
       "supports": "档案自述为 Dify.AI Co-founder / Chief Engineer。",
       "published_date": null,
       "checked_at": "2026-11-11"
+    },
+    {
+      "id": "s10",
+      "title": "Dify 社区版 1.21.0 发布说明",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
+      "supports": "MCP 客户端可调用 Workflow、Chatflow 和 Agent，部署可选择启用外部 A2A Agent 编排",
+      "published_date": "2026-12-11",
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

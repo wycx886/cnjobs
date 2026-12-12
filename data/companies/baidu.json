@@ -9,7 +9,7 @@
   ],
   "category_id": "01",
   "focus": "搜索与智能云等互联网集团；AI 切面以文心／ERNIE 与千帆大模型平台为主",
-  "products": "百度搜索、百度智能云、文心大模型、千帆平台等",
+  "products": "百度搜索、百度智能云、文心大模型、千帆 MaaS 平台、萝卜快跑等。百度于 2026 年 11 月公布 ERNIE 5.5 Flash Preview，并在百度世界大会介绍连接模型服务商与客户的 Token Exchange。",
   "locations_text": "北京；岗位城市以招聘官网为准；上海浦东张江（s10 历史研发中心资料）；当前办公点／团队待核实",
   "comparison": {
     "kind": "editorial_analysis",
@@ -31,8 +31,8 @@
     "other_email": null,
     "other_email_purpose": null
   },
-  "notes": "BOSS 直聘仍未写入：公开搜索至少出现 ab9fdc6f043679990HY~（标题「百度招聘」，职位量很大）与 1fcce9a1d32b4fa61Xd40t28EVM~（亦标「百度」）两套 gongsi 路径，集团级主页未能在无浏览器条件下唯一定位；猎聘采用 Baidu 主页 884492（另有百度网讯 1384197 等实体页，不重复写入）。 地区资料已由 baidu-shanghai 归入本公司 regional_notes；不另计公司，不改变原业务核查日或渠道归属判断。",
-  "checked_at": "2026-11-02",
+  "notes": "BOSS 直聘仍未写入：公开搜索至少出现 ab9fdc6f043679990HY~（标题「百度招聘」，职位量很大）与 1fcce9a1d32b4fa61Xd40t28EVM~（亦标「百度」）两套 gongsi 路径，集团级主页未能在无浏览器条件下唯一定位；猎聘采用 Baidu 主页 884492（另有百度网讯 1384197 等实体页，不重复写入）。 地区资料已由 baidu-shanghai 归入本公司 regional_notes；不另计公司，不改变原业务核查日或渠道归属判断。\n\n2026 年第三季度公告披露，百度 AI 云基础设施（AI Cloud Infra）收入为人民币 82 亿元，同比增长 94%；千帆 MaaS 外部客户 token 用量对应的收入同比增长 1,159%。以上为公司未经审计的内部管理口径（s12）。",
+  "checked_at": "2026-12-12",
   "sources": [
     {
       "id": "s01",
@@ -129,6 +129,15 @@
       "supports": "本次读取企业名称为百度在线网络技术（北京）有限公司，注册地址在北京上地；该页可作集团运营法人线索，不证明上市主体与上海研发团队为同一法人或当前岗位。",
       "published_date": null,
       "checked_at": "2026-11-03"
+    },
+    {
+      "id": "s12",
+      "scope": "organization",
+      "title": "百度投资者关系：2026 年第三季度业绩",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+      "supports": "未经审计的第三季度披露，支持 AI Cloud Infra 和千帆 MaaS 外部客户 token 用量对应的收入数据；同时记录 11 月的 ERNIE 5.5 Flash Preview、Token Exchange 及萝卜快跑运营进展。",
+      "published_date": "2026-11-16",
+      "checked_at": "2026-12-12"
     }
   ],
   "provenance": {

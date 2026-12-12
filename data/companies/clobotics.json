@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "organization_type": "operating_organization",
+  "id": "clobotics",
+  "name": "扩博智能",
+  "aliases": [
+    "Clobotics"
+  ],
+  "category_id": "06",
+  "focus": "风电巡检与零售货架识别",
+  "products": "风机叶片巡检及维修、货架缺货与陈列识别。",
+  "locations_text": "上海静安办公室，新加坡总部",
+  "comparison": {
+    "kind": "editorial_analysis",
+    "summary": "面向现场运营，风机叶片和零售货架提供两类可比较的视觉识别场景。",
+    "peer_names": [
+      "黑湖科技"
+    ]
+  },
+  "investment": {
+    "summary": "本次核查聚焦地点与产品，融资轮次待核。",
+    "verification_status": "partial"
+  },
+  "contacts": {
+    "website": "https://clobotics.com",
+    "careers_url": null,
+    "recruitment_email": null,
+    "other_email": null,
+    "other_email_purpose": null
+  },
+  "notes": "本次核查覆盖公司业务和地点，招聘渠道待核。",
+  "checked_at": "2026-11-27",
+  "sources": [
+    {
+      "id": "s01",
+      "scope": "organization",
+      "title": "Clobotics FAQ",
+      "url": "https://clobotics.com/faq/",
+      "supports": "办公室与总部区分、风电与零售业务。",
+      "published_date": null,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "s02",
+      "scope": "organization",
+      "title": "About Clobotics",
+      "url": "https://clobotics.com/company/about/",
+      "supports": "上海静安办公室。",
+      "published_date": null,
+      "checked_at": "2026-11-27"
+    }
+  ],
+  "provenance": {
+    "original_name": "扩博智能",
+    "original_track": "06",
+    "original_subtrack": "风电巡检与零售货架识别"
+  },
+  "targeting": {
+    "kind": "editorial_assessment",
+    "player_group": "incumbent",
+    "wave": "later",
+    "rationale": "已有具体商业产品并服务企业工作流程。风机叶片巡检及维修、货架缺货与陈列识别。",
+    "source_ids": [
+      "s01"
+    ],
+    "labelled_at": "2026-11-27"
+  },
+  "channels": []
+}

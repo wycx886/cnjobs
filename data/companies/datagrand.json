@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "organization_type": "operating_organization",
+  "id": "datagrand",
+  "name": "达观数据",
+  "aliases": [
+    "DataGrand"
+  ],
+  "category_id": "06",
+  "focus": "金融文档智能审阅",
+  "products": "抽取、比对并审核招股书、募集说明书、年报和合同。",
+  "locations_text": "上海浦东总部",
+  "comparison": {
+    "kind": "editorial_analysis",
+    "summary": "文档审核规则和跨版本一致性检查可用于比较金融文档应用。",
+    "peer_names": [
+      "合合信息"
+    ]
+  },
+  "investment": {
+    "summary": "本次核查聚焦地点与产品，融资轮次待核。",
+    "verification_status": "partial"
+  },
+  "contacts": {
+    "website": "https://www.datagrand.com",
+    "careers_url": null,
+    "recruitment_email": null,
+    "other_email": null,
+    "other_email_purpose": null
+  },
+  "notes": "本次核查覆盖公司业务和地点，招聘渠道待核。",
+  "checked_at": "2026-11-27",
+  "sources": [
+    {
+      "id": "s01",
+      "scope": "organization",
+      "title": "公司概况",
+      "url": "https://www.datagrand.com/about-us/",
+      "supports": "浦东总公司及企业文本智能产品。",
+      "published_date": null,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "s02",
+      "scope": "organization",
+      "title": "智能文档审阅系统",
+      "url": "https://www.datagrand.com/products/idps/",
+      "supports": "支持审核的金融材料与审核规则。",
+      "published_date": null,
+      "checked_at": "2026-11-27"
+    }
+  ],
+  "provenance": {
+    "original_name": "达观数据",
+    "original_track": "06",
+    "original_subtrack": "金融文档智能审阅"
+  },
+  "targeting": {
+    "kind": "editorial_assessment",
+    "player_group": "incumbent",
+    "wave": "later",
+    "rationale": "已有具体商业产品并服务企业工作流程。抽取、比对并审核招股书、募集说明书、年报和合同。",
+    "source_ids": [
+      "s01"
+    ],
+    "labelled_at": "2026-11-27"
+  },
+  "channels": []
+}

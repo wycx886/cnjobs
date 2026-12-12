@@ -1,28 +1,28 @@
 {
   "schema_version": 4,
-  "latest_checked_at": "2026-11-13",
-  "latest_operating_check": "2026-11-13",
-  "latest_investment_firm_check": "2026-11-11",
+  "latest_checked_at": "2026-12-12",
+  "latest_operating_check": "2026-12-12",
+  "latest_investment_firm_check": "2026-12-12",
   "counts": {
-    "organizations": 410,
-    "companies": 410,
-    "operating_organizations": 363,
+    "organizations": 414,
+    "companies": 414,
+    "operating_organizations": 367,
     "investment_firms": 47,
     "first": 213,
     "watchlist": 39,
-    "later": 158
+    "later": 162
   },
   "statistics": {
     "operating_organizations": {
-      "organizations": 363,
+      "organizations": 367,
       "categories": 10,
-      "source_records": 1939,
-      "recruitment_links": 154,
+      "source_records": 1975,
+      "recruitment_links": 157,
       "public_recruitment_emails": 45
     },
     "investment_firms": {
       "organizations": 47,
-      "source_records": 372,
+      "source_records": 376,
       "recent": 7,
       "new_generation": 6,
       "established": 34,
@@ -591,8 +591,8 @@
         "高榕创投"
       ],
       "organization_type": "investment_firm",
-      "focus": "新科技、互联网、消费及医疗等；覆盖智能硬件与出海技术项目。",
-      "checked_at": "2026-11-11",
+      "focus": "布局新科技、AI 与互联网及新消费、医疗健康。官网列出的新科技投资方向包括智能硬件、机器人、自动驾驶、半导体和企业服务与产业升级，并在消费与互联网方向关注 AI 应用与全球化品牌。",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "incumbent",
@@ -621,7 +621,7 @@
         "华兴资本"
       ],
       "prior_firm_case_count": 0,
-      "current_firm_case_count": 3
+      "current_firm_case_count": 4
     },
     {
       "id": "gsr-ventures",
@@ -738,8 +738,8 @@
         "红杉中国"
       ],
       "organization_type": "investment_firm",
-      "focus": "科技、医疗健康、消费；科技投资包括AI及机器人等。",
-      "checked_at": "2026-11-11",
+      "focus": "面向全球投资科技、医疗健康与消费三大领域，科技投资覆盖 AI 和机器人等方向。",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "incumbent",
@@ -760,7 +760,7 @@
       "team_names": [
         "沈南鹏"
       ],
-      "stage": "覆盖种子、风险投资、成长及并购等阶段。",
+      "stage": "股权投资横跨种子期、风险投资、成长和并购，平台同时开展基建与公开股票投资。",
       "previous_platforms": [],
       "prior_firm_case_count": 0,
       "current_firm_case_count": 2
@@ -1753,8 +1753,8 @@
         "真格基金"
       ],
       "organization_type": "investment_firm",
-      "focus": "以人为起点的早期科技投资；AI模型、Agent、机器人、芯片等均有案例。",
-      "checked_at": "2026-11-11",
+      "focus": "以创始人为起点的天使与早期投资。官网披露的 AI 相关早期案例包括月之暗面、Manus、Genspark、地平线和沐曦股份。",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "incumbent",
@@ -1793,8 +1793,8 @@
         "零一万物"
       ],
       "organization_type": "operating_organization",
-      "focus": "产业模型与企业决策AI",
-      "checked_at": "2026-11-12",
+      "focus": "面向企业决策与产业智能体的全栈解决方案，覆盖行业及主权大模型训练与部署。",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "new_entrant",
@@ -2202,7 +2202,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "云侧AI基础设施与模型服务，包括百炼MaaS、模型训练推理与通义模型API",
-      "checked_at": "2026-11-13",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "incumbent",
@@ -2678,7 +2678,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "医疗增强模型与AI家庭医生",
-      "checked_at": "2026-11-11",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "new_entrant",
@@ -2706,7 +2706,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "搜索与智能云等互联网集团；AI 切面以文心／ERNIE 与千帆大模型平台为主",
-      "checked_at": "2026-11-02",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "incumbent",
@@ -3450,6 +3450,31 @@
       "investment_status": "confirmed_disclosure"
     },
     {
+      "id": "clobotics",
+      "name": "扩博智能",
+      "aliases": [
+        "Clobotics"
+      ],
+      "organization_type": "operating_organization",
+      "focus": "风电巡检与零售货架识别",
+      "checked_at": "2026-11-27",
+      "targeting": {
+        "kind": "editorial_assessment",
+        "player_group": "incumbent",
+        "wave": "later",
+        "rationale": "已有具体商业产品并服务企业工作流程。风机叶片巡检及维修、货架缺货与陈列识别。",
+        "source_ids": [
+          "s01"
+        ],
+        "labelled_at": "2026-11-27"
+      },
+      "json_path": "data/companies/clobotics.json",
+      "markdown_path": "data/views/companies/clobotics.md",
+      "category_id": "06",
+      "category_name": "企业与垂直行业软件",
+      "investment_status": "partial"
+    },
+    {
       "id": "cloudwalk",
       "name": "云从科技",
       "aliases": [],
@@ -3698,6 +3723,31 @@
       "investment_status": "confirmed_disclosure"
     },
     {
+      "id": "datagrand",
+      "name": "达观数据",
+      "aliases": [
+        "DataGrand"
+      ],
+      "organization_type": "operating_organization",
+      "focus": "金融文档智能审阅",
+      "checked_at": "2026-11-27",
+      "targeting": {
+        "kind": "editorial_assessment",
+        "player_group": "incumbent",
+        "wave": "later",
+        "rationale": "已有具体商业产品并服务企业工作流程。抽取、比对并审核招股书、募集说明书、年报和合同。",
+        "source_ids": [
+          "s01"
+        ],
+        "labelled_at": "2026-11-27"
+      },
+      "json_path": "data/companies/datagrand.json",
+      "markdown_path": "data/views/companies/datagrand.md",
+      "category_id": "06",
+      "category_name": "企业与垂直行业软件",
+      "investment_status": "partial"
+    },
+    {
       "id": "dealism",
       "name": "Dealism",
       "aliases": [
@@ -3921,7 +3971,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "通用与推理基础模型、开源模型与API",
-      "checked_at": "2026-11-12",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "new_entrant",
@@ -4096,7 +4146,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "开源LLM应用开发与Agent编排平台",
-      "checked_at": "2026-11-11",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "new_entrant",
@@ -6067,7 +6117,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "文档智能、OCR 与商业数据 AI",
-      "checked_at": "2026-10-30",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "unresolved",
@@ -7853,7 +7903,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "多模态基础模型与全球消费应用",
-      "checked_at": "2026-11-12",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "new_entrant",
@@ -8020,7 +8070,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "通用模型、个人助手与代码Agent",
-      "checked_at": "2026-11-11",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "new_entrant",
@@ -8436,6 +8486,31 @@
       "markdown_path": "data/views/companies/odyss-life.md",
       "category_id": "09",
       "category_name": "AI 消费硬件",
+      "investment_status": "partial"
+    },
+    {
+      "id": "oneaix",
+      "name": "壹沓科技",
+      "aliases": [
+        "ONEAIX"
+      ],
+      "organization_type": "operating_organization",
+      "focus": "供应链与国际物流数字员工",
+      "checked_at": "2026-11-27",
+      "targeting": {
+        "kind": "editorial_assessment",
+        "player_group": "incumbent",
+        "wave": "later",
+        "rationale": "已有具体商业产品并服务企业工作流程。小沓 AI 处理询价、报价、订舱和提单校验。",
+        "source_ids": [
+          "s01"
+        ],
+        "labelled_at": "2026-11-27"
+      },
+      "json_path": "data/companies/oneaix.json",
+      "markdown_path": "data/views/companies/oneaix.md",
+      "category_id": "06",
+      "category_name": "企业与垂直行业软件",
       "investment_status": "partial"
     },
     {
@@ -9768,7 +9843,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "跨境独立站与零售商业基础设施",
-      "checked_at": "2026-10-30",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "unresolved",
@@ -10165,7 +10240,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "多模态基座模型与AI终端",
-      "checked_at": "2026-11-11",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "new_entrant",
@@ -10448,6 +10523,31 @@
       "investment_status": "partial"
     },
     {
+      "id": "tezign",
+      "name": "特赞",
+      "aliases": [
+        "Tezign"
+      ],
+      "organization_type": "operating_organization",
+      "focus": "企业营销与用户研究智能体",
+      "checked_at": "2026-11-27",
+      "targeting": {
+        "kind": "editorial_assessment",
+        "player_group": "incumbent",
+        "wave": "later",
+        "rationale": "已有具体商业产品并服务企业工作流程。Atypica 用多智能体模拟群体反馈，MuseAI 辅助创意生产，Clipo 支持短视频生产。",
+        "source_ids": [
+          "s01"
+        ],
+        "labelled_at": "2026-11-27"
+      },
+      "json_path": "data/companies/tezign.json",
+      "markdown_path": "data/views/companies/tezign.md",
+      "category_id": "06",
+      "category_name": "企业与垂直行业软件",
+      "investment_status": "partial"
+    },
+    {
       "id": "tianji-intelligent",
       "name": "天机智能",
       "aliases": [
@@ -10607,7 +10707,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "通用与多模态基础模型、模型服务及个人AI应用",
-      "checked_at": "2026-11-13",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "incumbent",
@@ -11137,7 +11237,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "字节跳动火山引擎面向企业的模型服务平台，提供大模型 API、推理服务与模型体验入口",
-      "checked_at": "2026-11-13",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "incumbent",
@@ -12286,7 +12386,7 @@
       ],
       "organization_type": "operating_organization",
       "focus": "通用基座模型、模型服务与智能体",
-      "checked_at": "2026-11-11",
+      "checked_at": "2026-12-12",
       "targeting": {
         "kind": "editorial_assessment",
         "player_group": "new_entrant",
